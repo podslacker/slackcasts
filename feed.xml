@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:37:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:31:46 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -18,6 +18,20 @@
     </itunes:owner>
     <podcast:guid>5b44e090-4e03-63ed-4ede-1bb642001cee</podcast:guid>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>Data &amp; AI Keynote | AWS re:Invent 2026</title>
+      <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html</link>
+      <description><![CDATA[In the AWS re:Invent 2026 Data & AI keynote, Swami Sivasubramanian, Andy Warfield and Franchesca Vasquez argued that getting agents into production is as much a data infrastructure problem as a model problem. Hannes Mühleisen demonstrated DuckDB on a laptop, while Delta’s Britney Doncaster and Cox…]]></description>
+      <guid isPermaLink="false">ELLEbQ2o83M</guid>
+      <pubDate>Wed, 02 Dec 2026 22:31:37 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_podcast.mp3" length="35277312" type="audio/mpeg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>PodSlacker</itunes:author>
+      <itunes:duration>2204</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_script.txt" type="text/plain" />
+    </item>
     <item>
       <title>AWS re:Invent 2026 - CEO Keynote with Matt Garman</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html</link>
