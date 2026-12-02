@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 03 Jun 2026 04:51:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:16:37 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -19,11 +19,25 @@
     <podcast:guid>5b44e090-4e03-63ed-4ede-1bb642001cee</podcast:guid>
     <podcast:locked>no</podcast:locked>
     <item>
-      <title>Microsoft Build 2026 | Opening Keynote</title>
+      <title>AWS re:Invent 2026 - Developer Keynote</title>
+      <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html</link>
+      <description><![CDATA[At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster…]]></description>
+      <guid isPermaLink="false">4AiKCcx825g</guid>
+      <pubDate>Wed, 02 Dec 2026 20:16:28 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_podcast.mp3" length="28061568" type="audio/mpeg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>PodSlacker</itunes:author>
+      <itunes:duration>1753</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_script.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Microsoft Build 2026 | Satya Nadella Opening Keynote</title>
       <link>https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_page.html</link>
       <description><![CDATA[The Microsoft Build 2026 Opening Keynote, hosted by Satya Nadella and accompanied by prominent figures in the tech industry, delves into the latest innovations and strategic directions of Microsoft. The event underscores the expanding role of AI across various platforms like Windows and Azure, and…]]></description>
       <guid isPermaLink="false">FFMm454fxNA</guid>
-      <pubDate>Wed, 03 Jun 2026 04:51:30 +0000</pubDate>
+      <pubDate>Thu, 04 Jun 2026 01:54:30 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_podcast.mp3" length="5403840" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
