@@ -1,0 +1,2808 @@
+﻿[00:42] Ten 987654321.
+[02:40] Please welcome the CEO of AWS, Matt Garman.
+[03:01] Hello everybody, and welcome to reinvent.
+[03:08] Now, if this is your first time here, welcome.
+[03:11] We are delighted that you could make it.
+[03:13] And you're in for a great week and an extra special welcome to
+[03:17] my parents who are here attending for the first Reinvent ever.
+[03:24] Now, if you're a reinvent veteran and you've been here before.
+[03:27] Great to see you again. We're so excited to have you back.
+[03:31] And for the repeat attendees,
+[03:33] you might notice that things look a little bit different.
+[03:35] There's a new look and feel, a new stage,
+[03:39] and a technology landscape changing faster than anything
+[03:41] we've ever seen before.
+[03:43] But not everything is different.
+[03:46] There's a lot of places that I could start this keynote,
+[03:49] but there is no more important place in my
+[03:51] mind than the one thing that doesn't change,
+[03:54] and it's why we do what we do at AWS,
+[03:57] because the why is behind everything that we're
+[04:00] going to talk about today.
+[04:01] Everything that you're going to see this week,
+[04:03] and it's behind everything that we do as a company.
+[04:06] Our work started 20 years ago,
+[04:08] and it's about you and the builder that's inside of you,
+[04:11] each and every one of you,
+[04:12] from the solo developers to the most ambitious startups to the
+[04:16] most sophisticated enterprises.
+[04:18] You're the heroes of this event for the 15th year now.
+[04:22] We run the Reinvent just a little bit differently.
+[04:25] This isn't a tech sales conference.
+[04:28] We want this week to be about learning for you.
+[04:31] We partner with our customers that are
+[04:33] on the bleeding edge of innovation,
+[04:34] and we bring them here to tell their stories on the biggest stage,
+[04:39] not as a victory lap,
+[04:40] but to show their learnings and to teach how they've been able to
+[04:44] take their ambition and realize their vision and in the process,
+[04:47] hopefully share how their mindset and our services helped them do it.
+[04:52] now. Over the years, you've been able to
+[04:54] hear from organizations like NASA and Disney,
+[04:56] JP Morgan Chase, Sony Anthropic,
+[04:59] and countless others about how they build
+[05:01] on AWS to make the impossible possible.
+[05:05] Whether they were born in the cloud or migrated here,
+[05:08] whether you're a startup or an enterprise,
+[05:09] a private or public sector from all parts of the world,
+[05:12] they've come here to share their stories,
+[05:15] and all of them have one thing in common.
+[05:18] AWS has been their partner to help push the boundaries of technology
+[05:21] and support their biggest ideas.
+[05:24] And many of our critical services and technologies
+[05:26] that they built on were first talked about here at reinvent,
+[05:30] where we all gather to learn from each other about what's next.
+[05:33] And when we think about what's next,
+[05:36] there's no more relevant topic than agents.
+[05:40] Agents are changing how most of us think about almost
+[05:42] every aspect of our business,
+[05:44] and they're opening up entirely new possibilities.
+[05:47] You've probably heard a lot about why agents are so special that
+[05:51] they enable that they enable us to do things that we've
+[05:53] never been able to do before.
+[05:55] Agents flexibility comes from the fact that they're instructed
+[05:58] with intentions and goals.
+[06:00] They have the ability to reason and interact
+[06:02] with data and systems in the world around us,
+[06:04] and they're getting better and better by the day.
+[06:09] They're helping find new life saving medications,
+[06:11] automated automating financial planning and compliance,
+[06:15] predicting and preventing damage from natural disasters.
+[06:18] They're even out there buying our groceries.
+[06:20] All of these are real examples of this technology
+[06:23] that's in production today.
+[06:25] But I also recognize that there's still critical
+[06:28] challenges left to solve.
+[06:30] I'm fortunate to get to talk with many of you and hear about both
+[06:34] what's working well and where you have questions and concerns.
+[06:38] You've told me you're eager to move fast.
+[06:41] You want to build agents on your own.
+[06:42] But data privacy and cybersecurity concerns need to be solved first.
+[06:48] I often hear that the unpredictability of costs becomes
+[06:51] something that prevents you from ever deploying an agent.
+[06:54] So you need ways to understand and control those costs
+[06:57] before these agents ever get deployed out into production.
+[07:00] And at the end of the day,
+[07:02] you have to be confident that you can trust agents with your
+[07:04] most mission critical work.
+[07:07] Look, if we can't trust your agents to behave in the way you expect,
+[07:11] you're only going to ever use them for small,
+[07:12] constrained tasks.
+[07:14] And it turns out concepts like trust,
+[07:16] cost, and security, these aren't new concepts,
+[07:19] but today they take on an entirely new level of importance with agents.
+[07:25] And solving these problems takes reinvention,
+[07:28] built around new patterns about how humans and agents
+[07:31] and software all interact.
+[07:34] Until now, we've all designed and optimized technology primarily for
+[07:38] one familiar interaction model people interacting with software.
+[07:42] But agents change that.
+[07:44] They're the actually the new super users of our services,
+[07:47] and they bring traffic patterns and load that
+[07:49] our existing systems were just never built for.
+[07:52] The implications of this are that the foundations of our software need
+[07:55] to be rearchitected for this future,
+[07:57] and the tools and ways of working that we rely
+[07:59] on need to be reinvented right along with those.
+[08:04] Just look at internet traffic.
+[08:06] Most of the traffic on the public internet today
+[08:09] is already agent driven,
+[08:10] and that share is growing every single day.
+[08:13] We're not just predicting a world where infrastructure and
+[08:16] agents are all intertwined,
+[08:17] we're actually already living it.
+[08:19] Software, AI and cloud now all depend on one another,
+[08:23] and questions like how easily can an agent traverse my website
+[08:26] and my docks and my application?
+[08:28] Those have now emerged as critical design questions.
+[08:33] And this is why you want all of the systems to work together seamlessly,
+[08:36] to be co-designed so that you can achieve the best outcomes.
+[08:40] At AWS, we're building the technological foundation
+[08:43] for the Agentic era,
+[08:45] the foundation that allows you to build anything that you can imagine.
+[08:50] It's a platform that looks a little bit like the following.
+[08:52] It starts with chips and compute infrastructure,
+[08:55] and those underpin all of the world's most ambitious workloads.
+[08:59] It serves as the secure foundation for everything we
+[09:02] and you all build on top of.
+[09:05] Then there's a modern data foundation evolving to provide
+[09:09] the most flexibility and context for your agents,
+[09:12] enabling them to reason across your entire organization's data,
+[09:15] estate and systems,
+[09:16] all without compromising on cost or governance.
+[09:20] Next, there's inference the ability to serve intelligence at any
+[09:24] scale with the right reliability,
+[09:26] the right security,
+[09:27] and the broadest choice of leading models.
+[09:30] You also need an agent platform
+[09:31] with the right building blocks and services that are
+[09:34] purpose built for deploying agents that you can control,
+[09:37] trust and secure.
+[09:40] And you'll want agent applications to help run your enterprise.
+[09:43] Everything from enabling your knowledge workers
+[09:45] to unlocking developers,
+[09:46] to securing your most valuable systems and your assets.
+[09:50] And finally, of course,
+[09:51] all of this is brought to you with industry leading security
+[09:55] and operational excellence that AWS is known for,
+[09:57] and all at a global scale.
+[10:00] All right. I have a lot to share today, so let's jump in.
+[10:10] Infrastructure is the foundation of everything that we build and
+[10:13] everything that you all run,
+[10:15] whether that's for running your mission critical systems or scaling
+[10:18] up an entirely new set of agents,
+[10:20] you need reliable and cost effective compute,
+[10:22] networking, and storage that's ready for whatever you want to build.
+[10:27] For 20 years now,
+[10:28] we've relentlessly innovated at the infrastructure layer,
+[10:30] from chips to power to networking and everything in between.
+[10:35] And now we see that agents are requiring another level
+[10:38] of infrastructure innovation.
+[10:40] It turns out agents are much less tolerant of latency in the system.
+[10:44] But we as people consider 30s to launch an EC2
+[10:47] instance as pretty fast.
+[10:49] Agents want their compute infrastructure
+[10:50] available in milliseconds,
+[10:52] and agent traffic arrives in sharp spikes.
+[10:56] We actually see three times as many agent instances burst to
+[10:59] using over 100 gigabits of network as our general purpose fleet.
+[11:02] And when a network is built for the average agent's
+[11:05] stall at those peaks.
+[11:07] So we have to build for the peaks.
+[11:10] But whether you're running applications or running agents,
+[11:13] there's two attributes of your infrastructure that matter
+[11:15] more today than it ever has.
+[11:18] You need the ability to scale without worrying about capacity.
+[11:21] And you need industry leading security to protect you
+[11:24] from today's threats and the rapidly emerging ones.
+[11:28] Now, both of these have been and frankly,
+[11:30] continue to be, areas where AWS is simply head and shoulders
+[11:33] better than everybody else.
+[11:36] Perhaps the most fundamental and frankly,
+[11:38] maybe underappreciated aspect of the cloud and AI infrastructure
+[11:42] is simply having it available for you to use when you need it.
+[11:47] When it's time to build,
+[11:48] you need confidence that there's capacity available.
+[11:51] Now, capacity in the cloud turns out something traditionally you
+[11:54] haven't needed to worry about.
+[11:56] But today the world is supply constrained across
+[11:58] nearly every dimension.
+[12:01] Infrastructure components and on premise server costs
+[12:04] have gone up nearly three X,
+[12:06] something we all read in the headlines daily.
+[12:09] And often. If you actually even try to go build on your own,
+[12:11] you can't because CPU and memory are simply sold out.
+[12:15] There has never been a more challenging or frankly expensive
+[12:18] time to be managing your own infrastructure on prem.
+[12:22] I would argue, actually, that AWS has one of the most
+[12:24] sophisticated and long term oriented supply chain planning
+[12:27] capabilities of any company,
+[12:29] not just in the cloud or AI companies,
+[12:31] but anywhere in the world.
+[12:33] And the combination of our advanced forecasting
+[12:35] models are deep supply chain partnerships,
+[12:38] and a willingness to make long term investments ahead of demand
+[12:41] are what ensure that you have what you need, when you need it.
+[12:45] We don't accept that short term shortages should impact
+[12:48] our customer experience,
+[12:50] but given the industry landscape out there today,
+[12:52] I know this is a topic that's on top of on top of mind for many of you.
+[12:56] So I thought it'd be helpful to share a couple of the ways that
+[12:59] we're uniquely innovating across our supply chain to ensure that you
+[13:02] have the capacity that you need.
+[13:05] Here's just one example.
+[13:07] Take a compute processor that's being manufactured in a fab.
+[13:11] From the time that a chip comes off of the
+[13:13] fab all the way until it lands in your hands.
+[13:17] Historically, it has taken months,
+[13:18] oftentimes quarters to go through that process.
+[13:20] And this is because there's a lot that goes into it.
+[13:23] Chips are manufactured. They're put onto boards.
+[13:25] They're then assembled into racks, they're validated,
+[13:28] and then they're shipped off to a data center where
+[13:30] eventually they're installed,
+[13:32] powered on, of course, tested again.
+[13:34] and then ultimately made available for you.
+[13:37] We're actually doing this a little bit differently.
+[13:39] We pre ship other parts of the server to the data center
+[13:42] to be validated and wired up ahead of chip availability.
+[13:47] Then as soon as a chip comes off the manufacturing line,
+[13:50] we send it directly to our locations all around the
+[13:52] world and drop them into racks ready to turn on.
+[13:55] This gets capacity into your hands much faster.
+[13:59] In fact, our speed and scale is greater than it's ever been.
+[14:03] We're installing an AI chip in our data centers every 14 seconds.
+[14:08] In a typical week,
+[14:09] we deliver tens of thousands of servers.
+[14:12] No one else can offer you this depth of expertise,
+[14:16] but we're still not satisfied.
+[14:18] We continue to innovate every single day to keep getting
+[14:21] better so that we can deliver more for our customers.
+[14:25] We have a core tenant in AWS.
+[14:27] Everything we do starts with security.
+[14:30] And for us, security is not just something we talk about.
+[14:33] It's built in to the core foundation of the technology that we deliver.
+[14:38] Take, for example, the AWS Nitro system.
+[14:41] Nitro is a collection of hardware and software systems that offload
+[14:44] key tasks from the hardware that's running your workload
+[14:47] to dedicated infrastructure.
+[14:49] Nitro provides high a high performance foundation that anchors
+[14:53] all of our AWS infrastructure with industry leading security,
+[14:56] and it serves as our core root of trust.
+[15:00] Nitro has been standard on every EC2 instance that
+[15:02] we've launched since 2018.
+[15:06] Nitro has also shielded customers from some of the
+[15:09] most extreme vulnerabilities the industry has seen,
+[15:12] including things like hypervisor vulnerabilities or
+[15:14] CPU side channel attacks,
+[15:16] and it enables us to mitigate any new issues that come up with
+[15:20] little to no action required by you as the customer.
+[15:23] This peace of mind is what Nitro provides to you,
+[15:26] and it's what we mean by secure by design.
+[15:29] In fact, one of the most important design principles that's enabled
+[15:32] by Nitro is one that I don't actually think many people fully
+[15:36] appreciate because of the unique isolation that Nitro provides.
+[15:41] Even Amazon employees don't have access to customer data on a server.
+[15:46] We call this zero operator access or ZOA,
+[15:50] and we can provably attest that no other customers,
+[15:54] not AI labs,
+[15:55] not the AWS employees operating our services can access your data.
+[16:00] And this isn't just a policy we have.
+[16:02] It's something that we technically designed into the Nitro system.
+[16:05] We simply cannot access your data.
+[16:08] No other cloud provider has this capability.
+[16:11] Some of the world's most privacy and security
+[16:13] conscious organizations are raising their standards.
+[16:16] They're starting to view ZOA not as just a nice to have,
+[16:20] but something that's increasingly being asked for and required.
+[16:23] Now other providers don't have equivalents to Nitro.
+[16:26] So when you ask about their Z ZOA promises you're told you should
+[16:30] just take their word for it.
+[16:31] But when it's about the security and privacy of your data and workloads,
+[16:35] promises simply aren't good enough.
+[16:38] And we continue to double down on innovating in this area,
+[16:42] like with our recently launched Nitro Sandboxes.
+[16:45] Nitro sandboxes extend the strong isolation of Nitro up the stack,
+[16:50] bringing hardware isolation to every X pod,
+[16:53] every X task, and every EC2 workload.
+[16:56] This is particularly helpful when you're looking to use
+[16:59] any of our compute platforms to run agent sandboxes,
+[17:02] and you want EC2 native performance for customers and partners out there
+[17:07] that run platform teams internally,
+[17:09] we know this is a massive unlock for you.
+[17:13] And today we're rolling out another update to Nitro that continues
+[17:15] to raise the bar on performance.
+[17:18] We're introducing Nitro V7, the seventh generation Nitro card,
+[17:22] which is packed with even more compute and networking to support
+[17:25] your most demanding applications.
+[17:27] Nitro V7 supports up to 1.6 Terabits per second of bandwidth,
+[17:31] which is four times more than V6.
+[17:33] Our last version. We've also improved performance
+[17:36] in areas that are critical to modern ML networks,
+[17:39] like a 50% higher packet per second performance rate and ten
+[17:42] times higher message passing rate.
+[17:46] We continue to innovate at the silicon level to raise the bar and
+[17:49] deliver outstanding security and operational performance for you all.
+[17:54] Nitro is just one of the reasons why so many
+[17:57] security conscious companies run on AWS.
+[18:01] Let's hear from one customer who's particularly security conscious
+[18:05] and for whose security and sovereignty are non-negotiable.
+[18:10] NATO is modernizing our digital infrastructure so 32 nations can
+[18:14] act securely and resiliently coming together to enable our mission.
+[18:23] So the first challenge we had in moving to the cloud was
+[18:27] to raise our understanding.
+[18:28] I call it our cloud IQ.
+[18:30] One of the key milestones was for us to set up a robust
+[18:35] standard that enabled us to label data and bind those labels.
+[18:39] Basically, what that means is that the nations that compose the
+[18:43] alliance are able to share
+[18:44] their data into that environment in a manner where
+[18:47] they understand what it's being used for and where it's going.
+[18:52] Secure cloud is now part of the way we defend the alliance.
+[18:56] Without cloud, we wouldn't be able to move the speed
+[18:58] that we are required to.
+[18:59] If you think about it, our business on one side is diplomatic,
+[19:04] on the other side, it's operational.
+[19:07] Cloud is pervasive across those environments.
+[19:09] If I think about the operational environment,
+[19:11] it enables us to work at scale.
+[19:13] All of the deployed assets that we have ships,
+[19:16] planes, troops we can understand in a single picture what's happening,
+[19:22] our protected business network, or PBN,
+[19:25] is our public cloud environment that enables us to run our
+[19:29] restricted workloads.
+[19:30] We have a groundswell of users who are very,
+[19:33] very keen to get access to the latest and greatest applications.
+[19:37] Our adversaries are moving fast and we need to move faster.
+[19:46] It's really inspiring to see what NATO has been able
+[19:48] to accomplish with AWS.
+[19:51] Now, as many of you know,
+[19:53] EC2 holds a special place in my heart from when I first led
+[19:57] that service many years ago.
+[19:59] AWS is well known for offering the broadest
+[20:01] and deepest selection of compute capabilities.
+[20:04] And this is just as important today for your core and your workloads.
+[20:09] We offer the broadest choice of industry CPU options across Intel,
+[20:13] AMD, Apple, and Nvidia, each ideal for different workloads.
+[20:17] With over 1300 EC2 instances.
+[20:20] We offer more compute choices than anyone else.
+[20:25] This week, we announced several new EC2 instances,
+[20:28] each delivering more performance compared to the last generation.
+[20:31] Customers love that they can rely on AWS to get
+[20:34] access to the latest and best performing CPUs.
+[20:37] But eight years ago,
+[20:39] we made a bet that we could innovate and deliver differentiated value
+[20:43] by building our own custom CPUs.
+[20:47] AWS graviton is our custom server CPU,
+[20:50] and it allows us to offer industry leading price
+[20:53] performance compared to traditional x86 CPUs,
+[20:56] and graviton has been powering everything from web servers
+[20:59] to analytics platforms and increasingly, agents.
+[21:03] In 2018, we were the first to bring ARM CPUs to the
+[21:06] data center at scale.
+[21:07] It was a bet that looked a little bit contrarian at the time.
+[21:10] If you remember, in the data center,
+[21:12] x86 was ubiquitous and ARM was mostly being used in
+[21:15] mobile and embedded devices.
+[21:17] But we saw an opportunity to build differentiated value for customers.
+[21:22] Now, in our fifth generation, graviton is the new normal.
+[21:25] Graviton is used by over 180,000 customers,
+[21:29] including over 98% of our top 1000 EC2 customers.
+[21:34] And ISVs are choosing graviton for the same reason.
+[21:38] They're seeing higher performance,
+[21:39] reduced costs in their products from companies like Salesforce
+[21:43] and SAP and Datadog and elastic and CrowdStrike and more.
+[21:47] The demand for graviton is so extreme that we continue to deploy
+[21:51] more graviton capacity into our data center than all of our other CPUs,
+[21:55] because it's what customers continue to ask for.
+[21:58] And graviton is growing faster today than any time in history.
+[22:02] Using graviton is actually one of the first things I bring up when
+[22:05] customers ask me how they can save money when they move to the cloud.
+[22:10] And the fact that it's been so popular
+[22:12] maybe shouldn't be that surprising.
+[22:14] With better absolute performance and lower price graviton really
+[22:17] helps customers lower their costs.
+[22:19] In fact, in the last 12 months,
+[22:21] graviton has saved our customers an estimated $4.9 billion compared to
+[22:26] what they would have cost to run those workloads on other instances.
+[22:30] And for most workloads,
+[22:31] switching to graviton actually requires little to
+[22:33] no changes in your code,
+[22:35] and you immediately see the benefits.
+[22:37] Take, for example, Supabase,
+[22:39] where one engineer took less than a week to move their
+[22:43] Postgres and their API server workloads over to graviton.
+[22:47] And when they did it,
+[22:48] they saw 28% better performance at a 10% lower cost per instance.
+[22:54] Now, today we're launching a number of new graviton3 based
+[22:57] instances that are faster and more cost effective than ever.
+[23:01] First, we have our ninth generation C instances.
+[23:05] These bring graviton five and Nitro V7,
+[23:08] delivering up to 600 gigabits per second of network bandwidth.
+[23:12] This is the highest absolute networking performance
+[23:14] for any general compute instance in the cloud,
+[23:17] and it's perfectly suited for new classes of AI workloads
+[23:20] that demand more bandwidth.
+[23:22] We're also announcing our new ninth generation EI instances,
+[23:25] with i9 G delivering the best real time storage
+[23:28] price performance amongst any major cloud provider.
+[23:31] And these are also powered by our third generation Nitro SSDs
+[23:34] that are built for extreme data intensive workloads.
+[23:37] Things like your databases, your ETL pipelines,
+[23:39] or your AI training workloads.
+[23:42] And finally, we're also releasing our
+[23:43] ninth generation of ECS instances,
+[23:45] which are designed for the most extreme applications,
+[23:48] things like key value stores and in-memory databases.
+[23:51] And they offer up to three terabytes of memory.
+[23:54] The most powerful version of these, the Z version,
+[23:57] were actually built for our internal chip teams,
+[24:00] who wanted to go even faster with their silicon designs.
+[24:04] In addition to our own team,
+[24:05] we see customers like Marvell and ARM and Nvidia and NXP and others
+[24:09] doing their EDA design in AWS.
+[24:12] So we knew this would be a really popular option.
+[24:15] So we also worked with our partners, the design EDA software,
+[24:18] to co-design this new instance.
+[24:19] And it's now the fastest for running all of their EDA workloads.
+[24:24] As you can see, graviton is a great solution
+[24:27] for a wide variety of traditional workloads,
+[24:29] but it turns out it's also a fantastic option for agents.
+[24:33] As Agentic use cases have started to expand their workloads,
+[24:37] they now involve things like tool use,
+[24:39] data processing, and long running compute tasks,
+[24:41] and it means that the agent systems also need a high performance CPU to
+[24:46] execute on a bunch of these tasks.
+[24:49] Since it turns out these agents are doing things like
+[24:50] using Python to do math.
+[24:52] They're processing data and running analytics.
+[24:55] They're compiling Java code.
+[24:56] And while the architecture of agents may be new,
+[24:59] the underlying hardware is not.
+[25:01] Agents also benefit from the optimizations and specialized
+[25:04] performance tuning that we've been doing for years in graviton.
+[25:09] One customer that leans heavily on graviton
+[25:12] for powering their agents is meta.
+[25:14] Their agent, muse,
+[25:16] which launched just a few months ago,
+[25:18] uses tens of millions of graviton cores to power the
+[25:21] agent workflows behind muse,
+[25:23] enabling them to scale efficiently to billions of people worldwide.
+[25:28] So graviton and core compute is one side of the compute equation.
+[25:32] But as I mentioned,
+[25:33] the use of AI accelerator instances continues to grow
+[25:36] at an incredible rate.
+[25:39] Now training continues to be really important,
+[25:42] but inference is where we're seeing the most growth and specifically
+[25:46] inference to power agent workloads.
+[25:49] Since our first GPU instance launch in 2008 and continuing to this day,
+[25:54] the most popular AI hardware choice is still Nvidia GPUs,
+[25:58] which is why we continue to ensure that AWS is by far
+[26:02] the best place to run them.
+[26:04] Our long standing partnership with Nvidia is what enables many
+[26:07] fundamentally new workloads to be possible in the cloud.
+[26:10] Physical AI is a great example of this.
+[26:13] Simulation, model training and fleet operations all have to
+[26:16] work together and at scale.
+[26:19] One customer, Neurorobotics,
+[26:21] builds humanoid robots for manufacturing,
+[26:23] logistics, and healthcare.
+[26:25] They choose AWS for running their AI infrastructure together with their
+[26:29] compute heavy workloads like their Neurogen that allows them to do
+[26:31] simulation and training for Neura.
+[26:34] It's particularly important that these workloads sit alongside their
+[26:38] data and business critical workloads that they already run inside of AWS.
+[26:43] Now, customers really appreciate the differentiated performance
+[26:45] of GPUs that run in AWS,
+[26:47] and they do it so much that the most common request I
+[26:49] actually hear from customers in this area is, can I get more?
+[26:54] And the answer is yes.
+[26:57] AWS has already built the world's largest fleet of Nvidia GPUs,
+[27:00] and we plan to deploy 2 million more over the next two years.
+[27:04] We are committed to serve this incredible demand that we
+[27:07] continue to see across almost every single customer segment.
+[27:12] And why do so many customers want to run their Nvidia workloads on AWS?
+[27:16] Because there are some things that you can only get here,
+[27:19] like enhanced security through Nitro and a highly consistent
+[27:23] network performance with EFA,
+[27:25] which is our proprietary elastic fabric adapter.
+[27:28] Networking EFA enables GPU
+[27:30] inference workloads on AWS to have leading performance and
+[27:34] network stability compared to other multi-tenant environments.
+[27:37] Alternatives. Customers also tell us that they really prefer
+[27:41] running their GPUs in the same environment as the rest of their
+[27:44] compute and data workloads that they already operate here.
+[27:47] And so doing this gives them much better performance
+[27:49] and better security.
+[27:52] Today, we're taking another step forward to bring you the latest
+[27:55] from Nvidia introducing the new P7 Vera Rubin EC2 ultra Servers,
+[27:59] servers and P7 Rubin EC2 instances, both available today.
+[28:11] With the P7 series,
+[28:12] we're bringing you the highest GPU performance in EC2.
+[28:16] Vera Rubin Ultra servers achieve two and a half times better
+[28:19] inference performance and nearly two times better training
+[28:23] performance than the previous generation GB 300 ultra servers.
+[28:27] And these ultra servers use our latest EFA from our newest
+[28:30] seventh generation Nitro card.
+[28:33] Now, just like the opportunity we saw to innovate in the
+[28:36] general CPU space for you,
+[28:38] we recognized the growing popularity and the specialized
+[28:41] needs for AI workloads.
+[28:43] And six years ago here at Reinvent,
+[28:46] we launched the very first AWS Trainium chip.
+[28:50] Trainium is our dedicated AI chip purpose built for
+[28:53] training and inference.
+[28:55] But these Trainium chips don't operate in isolation.
+[28:59] They're packed into dense, highly optimized ultra servers.
+[29:02] Basically, what you can effectively think of as a large
+[29:04] number of physical servers that are all connected together.
+[29:08] This allows them to behave as one larger ultra server,
+[29:11] and it accelerates training and inference.
+[29:14] Now in its third generation,
+[29:16] Trainium has already been powering training and inference workloads for
+[29:19] the most ambitious organizations.
+[29:21] And the price performance that they're seeing is really incredible.
+[29:26] These are the recent results for Trainium three ultra
+[29:28] servers on inference X,
+[29:30] which is a public benchmark for inference performance
+[29:33] from semi analysis.
+[29:34] Here you can see the outputs
+[29:36] from running the benchmark for the popular open weights model
+[29:39] GLM 5.3 at the same performance and interactivity rates.
+[29:44] We see Trainium delivering more than two times the tokens
+[29:47] per dollar versus GB 300.
+[29:50] And compared to other platforms, we see an even bigger jump.
+[29:55] Today, Trainium powers the majority of customer usage in Amazon Bedrock.
+[29:59] Now the default way that most customers are choosing
+[30:02] to run their inference workloads in production.
+[30:04] In fact, 80% of fortune 100 companies use Trainium powered
+[30:08] models through bedrock today.
+[30:10] Prime video is leveraging Trainium to offer entirely
+[30:13] new viewing experiences,
+[30:15] like their 360 degree views of the most exciting moments for the NBA.
+[30:20] They combined camera arrays spread around the arena with
+[30:23] custom diffusion models that are running on Trainium.
+[30:26] We're also seeing many of the top AI startups now build on Trainium
+[30:29] customers like Odyssey and Descartes and Cartesian and Radix Arc,
+[30:34] and getting started has never been easier.
+[30:36] You simply set your device type to neuron and nearly.
+[30:39] In all cases, your standard PyTorch,
+[30:41] PyTorch training and inference code will just run.
+[30:46] And as we continue to scale Trainium three,
+[30:48] we're really excited about what the next generation will enable as well.
+[30:52] Last year, we announced Trainium four,
+[30:55] and the chip level performance that we're seeing is actually
+[30:57] higher than we projected last year compared to Trainium three.
+[31:01] Trainium four will deliver ten times higher FP four compute five
+[31:06] times more memory bandwidth and twice as much memory capacity,
+[31:09] all while being twice as power efficient as Trainium three.
+[31:14] We expect Trainium for ultra servers to start
+[31:16] landing in production in the second half of 2027.
+[31:19] Now, for those of you who are excited to learn more about some
+[31:22] of the game changing innovations that were included in Trainium four,
+[31:25] please tune in to our Thursday Innovation
+[31:27] keynote for a deeper dive.
+[31:30] Now, that was just a few of the many innovations across our
+[31:34] AWS infrastructure services.
+[31:35] You'll hear a lot more about them throughout the week.
+[31:40] Next, I want to introduce you to a customer that we've been
+[31:43] excited to be working with for more than a decade, DoorDash.
+[31:47] To tell us about how they've built their business on AWS innovations
+[31:51] just like these and how they're scaling into the Agentic era.
+[31:54] Please welcome Tony Xu, co-founder and CEO of DoorDash.
+[32:07] This website, a static landing page,
+[32:10] was where the first order that took place on DoorDash occurred.
+[32:15] It was a website called Palo Alto delivery.com that my co-founders and
+[32:18] I built in under 45 minutes before committing to building a company.
+[32:23] We wanted to see whether or not people would actually
+[32:26] order delivery from places that never delivered before.
+[32:30] After all, delivery was not a new idea.
+[32:32] Yet in 2013,
+[32:34] just about no restaurant or retailer offered delivery.
+[32:38] So we wanted to put that question to the test.
+[32:41] And in just the same amount of time that we shipped the site,
+[32:45] we received our first order.
+[32:47] Someone literally scrolled down that website,
+[32:50] found the Google voice number at the end,
+[32:52] called it, which rang my cell phone,
+[32:55] Owen placed an order for chicken pad Thai and spring rolls.
+[32:59] I then placed a takeout order to that restaurant on his behalf,
+[33:02] picked up the food, drove my green Honda to his
+[33:05] house, and delivered it.
+[33:07] We then took payment from a square card reader attached to
+[33:10] my iPhone and that concluded Doordash's first delivery.
+[33:15] While we always wanted to build a company to help
+[33:18] every physical business,
+[33:20] we had no idea just how far delivery would take us.
+[33:25] Fast forward 13 years later.
+[33:28] DoorDash has certainly grown its reach,
+[33:30] but our mission to grow and empower every physical business to become
+[33:34] a digital one remains the same.
+[33:36] And we are so early in this endeavor.
+[33:41] We know that it's going to take a lot more to enable
+[33:44] every physical business to compete in the modern day era.
+[33:50] This was one of the first emails that we received from AWS.
+[33:54] Someone from the AWS team wrote my co-founder and told
+[33:58] us where we could get our $35,000 of free credits.
+[34:03] Now, I have no idea what AWS budget is today for startups,
+[34:07] but with the AI boom,
+[34:09] I hope it's a bit more than what we received.
+[34:12] That said, 35 grand was a lot of money back then and will
+[34:16] forever be grateful to AWS for getting DoorDash off the ground.
+[34:21] Our relationship with AWS has grown tremendously over the past 13 years.
+[34:26] In fact, when I look at this chart,
+[34:28] it's kind of incredible that the Covid 19 pandemic,
+[34:33] that kind of March 2020 era is just a mere blip in
+[34:37] the middle of the graph.
+[34:39] But I still remember it as almost a deep state of panic,
+[34:42] where we literally couldn't keep up the AWS instances.
+[34:45] And a crew of AWS engineers and DoorDash teammates
+[34:49] had to pull us through.
+[34:51] More recently,
+[34:52] our work at DoorDash has taken us to building autonomous vehicles,
+[34:56] and we're working with AWS and building physical AI, too.
+[35:00] I think that's why Matt asked me to come on stage today to share,
+[35:03] especially to those in the audience building at
+[35:06] the intersection of AI and the physical world.
+[35:09] So I thought this morning I
+[35:10] would share with you three observations of what we've learned
+[35:12] at DoorDash and building our autonomous vehicles in-house,
+[35:16] whether it's DoorDash, air.
+[35:17] That's the name of our drone program or doordash.com,
+[35:21] the world's first commercial robot that drives the road,
+[35:25] the sidewalk,
+[35:26] and the bike lanes optimized for delivery.
+[35:30] The first lesson I tell you is that before you start
+[35:34] writing any software,
+[35:35] it's really critical to understand the end to
+[35:38] end workflow of what you're solving for.
+[35:41] It turns out in the case of delivery,
+[35:43] it's actually not sufficient to just write autonomous software.
+[35:48] Take for example, the first and last ten feet problem.
+[35:52] Unlike robotaxis,
+[35:53] items cannot load themselves into an aircraft or a
+[35:58] vehicle or exit the vehicle.
+[36:01] So in addition to writing software to
+[36:03] avoid collisions with other vehicles,
+[36:05] we also have to figure out how to integrate into merchant
+[36:08] systems and drop off at the exact customer location.
+[36:14] One of the programs that has helped us at DoorDash do this is
+[36:17] we dash where corporate employees perform deliveries every quarter.
+[36:21] In fact, it's a tradition that we've kept since day one,
+[36:24] where we used to do this every single day,
+[36:26] and it has really helped us build the intuition that can fine
+[36:30] tune the autonomous delivery systems that we're building.
+[36:34] Technology at the end of the day is only useful if it solves the
+[36:39] end job better for customers.
+[36:42] So before you or your AI agent writes that first line of code,
+[36:47] I encourage you to start by doing the physical work first.
+[36:52] Perhaps one of the most interesting things of what we're
+[36:55] building in autonomy is our autonomous delivery platform.
+[36:58] That's the decision engine in which is integrating orders into
+[37:03] merchant systems and determining which orders go to which vehicles,
+[37:07] whether that's a DoorDash dot DoorDash air,
+[37:10] a partner autonomous vehicle, or a human Dasher.
+[37:14] Our goal is to equip every physical business with the most advanced
+[37:19] autonomous delivery capabilities,
+[37:21] whether they come through our vehicles or a partner's
+[37:24] program using the exact integrations that merchants
+[37:27] already have with DoorDash.
+[37:30] So especially for those of you in the audience,
+[37:33] building physical AI products or autonomous vehicles,
+[37:36] recognize that DoorDash is a platform that not only
+[37:39] can give you billions of orders of customer demand,
+[37:43] we will also work together with you to solve the operational challenges.
+[37:48] The second thing that we've learned in building physical AI is that
+[37:51] it's critical to build for actual customer use cases versus doing
+[37:56] it purely in research mode.
+[37:59] Unlike LMS,
+[38:01] the physical world actually has very few ways to easily verify
+[38:06] it or to check against it.
+[38:08] Ultimately, you're just going to have
+[38:09] to ship your product and see if it works.
+[38:11] This can actually be helpful to you as an entrepreneur,
+[38:14] as you might identify use cases sooner than you otherwise would
+[38:19] and turn those into businesses.
+[38:22] This doesn't mean that you won't use software.
+[38:24] In fact, you want to create a learning loop to improve your
+[38:27] product as fast as possible.
+[38:30] The way we do this at DoorDash is by running lots of simulations
+[38:34] against actually observed data in each one of our autonomous vehicles.
+[38:39] So behind me is the tech stack that we actually use to run 5.5
+[38:44] million scenarios in simulation to spot regressions to our models.
+[38:49] And the idea is to ship fixes as fast as possible
+[38:54] over the air so that we can improve all of our products.
+[38:58] This simulation environment has taken our regression
+[39:01] spotting down from two weeks to two and a half days,
+[39:04] which means every single week we are shipping new software to each one of
+[39:09] the autonomous vehicles at DoorDash.
+[39:14] The final thing I'd share about building for the physical world
+[39:17] is that demos are really easy,
+[39:20] and scaling is incredibly hard.
+[39:23] Integrating together the hardware, the software,
+[39:26] all of the operations that I just described,
+[39:29] that's tough.
+[39:30] And there are real consequences if you get this stuff wrong.
+[39:33] It's not just a hallucination.
+[39:36] It's lost sales, lost trust,
+[39:40] possibly worse Potholes.
+[39:43] Battery outages. Road construction. Payment failures.
+[39:47] Integrating human routes and autonomous vehicle routes.
+[39:51] Porch steps. High rise buildings. Extreme weather.
+[39:56] These are just some of the fun adventures that we've traveled at
+[39:59] DoorDash and are still traversing.
+[40:01] Because we are so early at actually scaling all of this work.
+[40:06] But we know that it's going to be worth it because if you can remove
+[40:09] the friction out of delivery,
+[40:11] then you can enable more of local commerce,
+[40:14] as we believe autonomous deliveries can be faster,
+[40:18] more affordable, and safer.
+[40:22] If you want to check out DoorDash, Dot, or DoorDash there up close,
+[40:26] please come see us at the Customer Showcase.
+[40:30] Thanks, everybody,
+[40:31] and thank you to the AWS team for being partners
+[40:33] with us since day one.
+[40:35] Let's keep building.
+[40:44] Thanks so much, Tony.
+[40:46] I love seeing what your team has been working on and how they
+[40:49] continue to transform the customer experience of food delivery.
+[40:52] It's been an honor for us to help DoorDash since
+[40:54] their very earliest days,
+[40:56] and it's really incredible to see how far you've come since
+[40:59] operating from your apartment.
+[41:00] I think it's also super inspiring for many of the early
+[41:03] startups that are out there watching and listening today.
+[41:07] All right, let's turn our attention to data.
+[41:10] Getting data insights is a capability that agents are
+[41:13] particularly talented at.
+[41:14] And because of this,
+[41:16] we're actually seeing agents are becoming the super users of data.
+[41:21] As it turns out, humans and agents work pretty differently with data.
+[41:24] People work with data in a linear way.
+[41:27] They'll submit a query, they look at a dashboard,
+[41:30] and then they understand the insights.
+[41:31] And once they process what they've learned,
+[41:33] they might submit a follow on query and dive a little bit deeper.
+[41:37] Now your system has to work to process all those queries,
+[41:40] but it sits idle while the person is reviewing the dashboard and
+[41:43] thinking about the insights.
+[41:45] Agents are a bit different here.
+[41:48] They work in an exponential manner,
+[41:50] firing off dozens of parallel requests,
+[41:52] and the follow up is immediate as they
+[41:55] reason over the data at machine speed.
+[41:57] Ask dozens of follow up questions literally every second.
+[42:01] As more analytics workloads become dominated by agents,
+[42:04] we need to find ways to evolve how our systems can serve them as well.
+[42:08] At AWS, we always listen to our customers and in this case,
+[42:13] the agent is an important new customer that we're
+[42:16] listening close to now.
+[42:19] We took a deep look at these query patterns that we were
+[42:22] seeing with agents and their ability to work at machine speed,
+[42:25] and we came up with four things that would help
+[42:27] define an ideal data foundation for them.
+[42:31] The first is agents really want a simplified and consistent
+[42:34] way to do data querying.
+[42:36] When agents are firing off requests across many
+[42:38] parts of your data estate.
+[42:40] Errors in any one of those parallel requests requests
+[42:43] can slow everything down.
+[42:45] The less agents fumble over multiple interfaces or languages
+[42:48] that they have to query,
+[42:49] the better they can work.
+[42:52] Second, agents disproportionately benefit from fast responses.
+[42:56] Your agents work at machine speed,
+[42:57] so they need answers in milliseconds, not minutes.
+[43:00] Third, agents really do want to be efficient.
+[43:03] When agents are working with data,
+[43:05] you actually have to think about efficiency on two
+[43:07] different dimensions,
+[43:08] both token efficiency for your models,
+[43:10] as well as the query costs for your analytics systems
+[43:13] and agents query much more frequently than people do.
+[43:16] So it's important that they're running on a
+[43:18] cost effective platform.
+[43:20] And fourth, agents need to have a way to understand your data.
+[43:24] In this case, agents are kind of like people.
+[43:26] They need a way to understand the semantic meaning of how
+[43:28] different pieces of data relate to one another.
+[43:31] This is ultimately how insights get created.
+[43:35] Now, beyond identifying these needs,
+[43:37] we also just wanted to see what the numbers told us.
+[43:40] So we looked at what analytic tools were being used most by agents.
+[43:44] Here's a graph of monthly downloads from PyPI,
+[43:47] the public package repository for Python.
+[43:51] Now, spark has historically been the most popular analytics engine for
+[43:54] human and agent driven analytics.
+[43:56] So it's no surprise to see that it has so
+[43:59] many downloads and that it continues to grow.
+[44:02] But we saw that recently.
+[44:05] There's been something that's been even more popular than spark,
+[44:09] and that's something is called Duckdb.
+[44:12] With the rise of agents over the past year,
+[44:14] we've seen a very strong correlation with the rapid adoption of Duckdb.
+[44:19] In fact, in a very short period of time,
+[44:20] Duckdb has managed to overtake spark in monthly downloads,
+[44:24] skyrocketing in usage,
+[44:25] particularly over the last 12 months.
+[44:28] At AWS, when we see a trend like this,
+[44:30] we like to dive deep and really understand why.
+[44:33] So we wondered if spark has been so popular for so long,
+[44:38] why aren't agents choosing spark?
+[44:41] Well, it helps to understand a bit more about spark and its origins.
+[44:46] Spark is a big data analytics engine.
+[44:48] It first came onto the scene around 2010,
+[44:51] really improving on the speed and efficiency
+[44:53] over previous big data engines like MapReduce.
+[44:56] Now, both of these were ways to accelerate analytics at a time when
+[45:00] the size of the data sets and
+[45:02] the compute power necessary to query them were growing
+[45:05] and outpacing what a single machine could reasonably do.
+[45:09] Scaling out across a large number of servers was the
+[45:11] only way to process data that customers needed to work with,
+[45:14] and this meant that for the last decade,
+[45:16] analytics has effectively been inseparable from the notion
+[45:19] of big distributed systems.
+[45:22] But the world changes over time. Hardware got better a lot better.
+[45:28] In fact, EC2 has seen a 50 times increase in the amount
+[45:31] of cores and memory that you can get from a single instance.
+[45:36] And when you factor in how much more performant a single core is today,
+[45:39] the effective compute capability of a single server is roughly 200 times
+[45:43] better than when it was in 2010.
+[45:46] That is a big difference.
+[45:48] And with agents,
+[45:49] the traffic pattern that analytics systems need to be
+[45:51] need to serve is also changing.
+[45:53] Agents are sending a much greater volume of these small bursty.
+[45:56] Your queries. So the system demands are very different.
+[46:00] The cost of getting high throughput in a powerful engine like spark made
+[46:04] sense in a world of less capable hardware and human based access.
+[46:08] But with today's hardware and agents as the super users of data,
+[46:12] it simply doesn't make as much sense as it used to.
+[46:15] The way agents want to query data and what the hardware is capable
+[46:18] of today begs for a new solution.
+[46:22] Given this, it's not a surprise that agents are moving
+[46:24] away from tools like spark and toward something else.
+[46:28] Now, agents will usually pick the tool for the job that gets them
+[46:31] the solution most efficiently,
+[46:33] and they love duckdb.
+[46:35] The data shows they're picking it more than anything else.
+[46:39] So why is that? To give you more insight,
+[46:41] I'd like to introduce you to a special guest.
+[46:44] Please welcome the co-creator of Duckdb and founder of Duck Labs,
+[46:48] Hans Nielsen.
+[46:57] Hello, everybody.
+[46:58] It is amazing to see all of you here.
+[47:01] We would have never imagined that our tiny little project
+[47:04] on GitHub would ever lead to something like this.
+[47:09] I started in professional life as a database academic.
+[47:14] Typically an academic in this field writes research
+[47:16] papers on databases that maybe a dozen people read.
+[47:20] My co-founder, Mark,
+[47:21] and I learned all the things that science
+[47:23] knew about making a good database system.
+[47:28] We then did something quite unusual for database researchers.
+[47:32] We actually talked to data practitioners.
+[47:34] They told us that they avoided databases because they were clunky.
+[47:41] And by all conventional wisdom, they were right.
+[47:44] Databases were built to run on a server,
+[47:46] looked after by an administrator.
+[47:48] But nobody really wants to set up a server to
+[47:51] answer a question about data in a spreadsheet.
+[47:54] There had to be a better way.
+[47:58] We asked a simple question what if an analytical database
+[48:01] system were as easy to use as an app on your phone?
+[48:05] It would live right next to you on the computer that
+[48:08] you are currently using.
+[48:10] That was the whole idea and we decided
+[48:12] to name it Duckdb after my pet duck,
+[48:14] Wilbur, which is maybe a story for another time.
+[48:19] We honestly thought a few thousand people would use
+[48:22] Duckdb if we were lucky.
+[48:24] Mostly other academics may be partly out of politeness to us.
+[48:31] That turned out to be a slight underestimate.
+[48:34] Duckdb now gets more than 100 million downloads each month.
+[48:39] It's. I still don't fully believe this,
+[48:41] and the best part has been seeing what people do with it.
+[48:46] So there are people running serious data analysis in S3 straight from a
+[48:50] laptop without a warehouse in sight.
+[48:54] There's duckdb running directly in the browser,
+[48:57] driving dashboards at video game refresh rates,
+[49:01] and Duckdb runs inside gigantic industrial equipment showing
+[49:05] live telemetry without the data ever leaving the factory.
+[49:11] And then about two years ago, a new kind of users showed up.
+[49:14] Agents. They are now our biggest group of users.
+[49:19] We didn't design for agents.
+[49:20] We designed for people who were impatient and wanted
+[49:23] to get going immediately.
+[49:26] And it turns out that describes agents quite well, too.
+[49:30] An agent can install Duckdb into its workspace in seconds.
+[49:34] No route, no dependencies. It just works.
+[49:40] So some things we built to create a good experience
+[49:42] for humans translate translate well to agents.
+[49:46] Our SQL dialect is friendly, so when a query breaks,
+[49:49] the error message tells the agent how to fix it.
+[49:52] The agent does not have to go read the manual.
+[49:54] They can summarize any table with a single command,
+[49:57] or they can query parquet or CSV files with no schema
+[50:00] to write or a load step.
+[50:02] And duckdb is fast.
+[50:04] That's something both humans and agents love.
+[50:08] But agents don't always need the same things as people.
+[50:11] Our last release, Duckdb 2.0, ships with agent mode,
+[50:15] where we automatically detect that Duckdb is being used by an agent,
+[50:19] for example, cloud code Then Duckdb adapts its behavior,
+[50:23] for example by changing the output format.
+[50:26] It looks uglier to us,
+[50:27] but it's better for the agent because fewer tokens are processed.
+[50:31] We also built a different way to report progress and estimate costs
+[50:34] so the agent can cancel early.
+[50:36] Or if it realizes it's gone about, it's about to pull a terabyte.
+[50:43] But at every talk that I've given the last seven years,
+[50:46] somebody at the back puts up their hand and asks,
+[50:48] but does it scale?
+[50:51] It's so funny. We even had t shirts made.
+[50:53] I've also had people tell me that Duckdb is useless for
+[50:56] us because it doesn't scale.
+[50:58] Thank you. As an academic, I'm used to harsh reviews.
+[51:03] I gave the same answer we are never going to do distributed.
+[51:06] Never. And for most analytics, a single node is all you need.
+[51:11] Most queries are quite small 95% or more of real world queries run
+[51:17] on less than Then 300GB of data.
+[51:20] The median query reads 100MB of data.
+[51:24] I can email that to you.
+[51:27] But because most data sets are so small,
+[51:30] we focused on building for simplicity.
+[51:32] No fancy distributed systems, no multi-node setup.
+[51:36] As a clever man once said, you can get a second computer.
+[51:41] Once you have shown you know how to use the first one.
+[51:47] But the other 5% of data is important.
+[51:50] If you count query volume, it's tiny, but if you count cost,
+[51:53] it's huge because those are your biggest jobs like event
+[51:56] data and transaction history.
+[51:58] The workloads that really do need more than one machine today.
+[52:03] That usually means a second engine, a second SQL dialect,
+[52:06] and a second way of doing everything.
+[52:10] But to our surprise,
+[52:11] people like Duckdb so much they wanted it to scale
+[52:14] to meet those demands.
+[52:16] So we asked ourselves,
+[52:18] what if Duckdb could scale without losing?
+[52:22] What makes it duckdb the same engine,
+[52:26] the same SQL, the same install it, and query.
+[52:32] So today I'm very happy to announce Duckdb scales.
+[52:44] Even though I'm also slightly embarrassed to contradict myself
+[52:49] for what I said for years on stages like maybe this Duckdb
+[52:53] scales are scales for short.
+[52:56] Let's one Duckdb query run across many machines for the workloads
+[53:00] that do exceed a single node.
+[53:03] It's duckdb but distributed many ducks.
+[53:08] So Duckdb splits the work across a fleet,
+[53:11] runs each piece on a regular Duckdb, and puts the results back together.
+[53:16] It's not a new product. It's not a fork.
+[53:18] And it's even not even AWS.
+[53:20] It is open source and it ships as part of Duckdb.
+[53:23] You don't install a new engine.
+[53:25] You don't learn a new dialect or set up a cluster.
+[53:27] If you can write the query on your laptop,
+[53:30] you can run it at scale.
+[53:34] And because all of this happens in parallel,
+[53:36] why do something with ten computers when
+[53:39] we when we could do it with a thousand.
+[53:41] Much faster. Same simplicity.
+[53:43] So to the many people who asked,
+[53:45] does it scale now I can confidently say duckdb
+[53:49] scales, but does it.
+[53:52] Scale isn't the only question I've been asked lately.
+[53:57] When our labs team joined AWS a few months ago,
+[54:00] they also asked what changes the important things don't Duckdb stays
+[54:05] open source and we keep leading it from Amsterdam with the same small,
+[54:09] slightly stubborn team.
+[54:11] What changes is reach?
+[54:12] AWS puts Duckdb in front of far more builders than we'd ever find alone,
+[54:17] and lets us work with many of you on your hardest problems.
+[54:21] That's how we build a better duckdb. We're excited about what
+[54:24] is ahead. Back to you, Matt.
+[54:36] Thanks, Hans. We're so honored to have the Duck Labs team
+[54:39] as part of working with AWS.
+[54:42] And Duckdb is central to what we consider as
+[54:44] the next generation of analytics on AWS,
+[54:47] a data foundation that works great for people and great for agents.
+[54:52] Let's take a look at exactly what that means.
+[54:55] First, we're making Duckdb SQL, the universal SQL dialect,
+[54:59] and duckdb the universal engine for storage and analytics across AWS.
+[55:05] You'll see it integrated across our AWS Service
+[55:08] Portfolio Analytics service portfolio over the next year.
+[55:12] This turns out to be a huge simplifier
+[55:13] for agents and all of our customers,
+[55:16] because it provides broad access through
+[55:18] one query language and a consistent dialect.
+[55:21] Exactly what customers and agents need.
+[55:24] And because it now scales,
+[55:26] it means that the same query that works on your laptop now works
+[55:29] across all of your different analytic services in the cloud.
+[55:33] And the first place we're bringing it to you is in Amazon.
+[55:37] Amazon Athena.
+[55:38] Today, I'm excited to announce the new Amazon Athena powered by Duckdb.
+[55:48] We've integrated the latest from Duck Labs
+[55:51] into a fully managed AWS analytics service,
+[55:53] so that you can easily experience the speed and
+[55:56] simplicity of Duckdb all at AWS scale.
+[56:00] This new version makes Athena faster and lower cost.
+[56:05] We tested the new Athena service on Tpc-ds,
+[56:07] an industry standard benchmark for assessing big data
+[56:11] processing performance.
+[56:12] It's a common one for analytics workloads,
+[56:14] and the results are game changing.
+[56:16] We see huge performance gains up to twice as fast as they were before.
+[56:21] And for large queries, say, 100GB or more,
+[56:24] where the cost to run your query is often the most important dimension.
+[56:27] We see up to a 50% reduction in the cost on Athena.
+[56:31] With Duckdb and with Duckdb scales,
+[56:34] Athena can now process tens of terabytes of data in seconds.
+[56:38] You get the same Athena, but now faster and at a lower cost.
+[56:43] And that's just the beginning.
+[56:45] Throughout the next year,
+[56:46] we're bringing Duckdb to the rest of our services where your agents
+[56:49] want to perform analytics as well.
+[56:51] We know you're going to want duckdb in your large
+[56:53] data processing cluster,
+[56:55] so we'll bring Duckdb to native support to EMR.
+[56:58] And of course, we'll want to support your data warehouse as well.
+[57:02] So we'll also be bringing Duckdb directly into Amazon Redshift.
+[57:06] We're really excited about the speed and price performance that
+[57:10] a new engine like Duckdb brings.
+[57:12] But we also know that the engine is just one aspect of performance
+[57:16] when you're looking at analytics.
+[57:18] And that's why I'm happy to announce two additional things.
+[57:21] The first is we're bringing graviton to AWS glue,
+[57:25] delivering up to 30% faster performance and 30% lower cost
+[57:29] compared to x86 based workers.
+[57:32] And then second,
+[57:33] we're bringing almost instant provisioning to redshift serverless.
+[57:37] Now you can run SQL within seconds with no
+[57:40] networking to set up and no compute to configure.
+[57:43] This is also really great for agents that want to
+[57:46] query your data instantly.
+[57:48] Now for. Those that are very excited about that.
+[57:57] For even more of the new things that are
+[57:58] going to be happening with analytics on AWS,
+[58:01] I encourage you all to check out our data and AI keynote,
+[58:04] which is scheduled for tomorrow morning.
+[58:07] All right. Let's look back at our checklist for the ideal
+[58:10] data foundation for agents.
+[58:13] One dialect for a simplified querying with Duckdb SQL check
+[58:19] fast performance across the board.
+[58:21] The combination of duckdb,
+[58:23] graviton and faster provisioning across AWS analytics services.
+[58:27] Check. Improved query and token efficiency through ducts.
+[58:32] Agent specific improvements like agent mode.
+[58:34] Check. But there's still one last thing to be solved,
+[58:38] and that's helping agents understand your data and how
+[58:41] it relates to your business.
+[58:44] And why is this important?
+[58:46] When agents don't understand how various sources of data
+[58:49] across your company relate to each other and to your business,
+[58:52] they can't work effectively.
+[58:54] They scan everything looking for an answer.
+[58:57] And when they can't easily find it, they often fall back on their broad,
+[59:00] general knowledge that misses the nuance of how your
+[59:03] business actually works.
+[59:05] And sometimes the sheer scale
+[59:07] of your data and systems means that those agents never
+[59:10] actually find the answer that they were looking for at all.
+[59:13] Now, as a result,
+[59:14] agents often can't autonomously complete analytics tasks,
+[59:17] or when they do, it takes longer and costs more than it really should.
+[59:22] And when they finally do figure out how to connect all of your
+[59:24] data together in the right way,
+[59:26] that learning doesn't carry forward,
+[59:28] and your agent has to start over from scratch
+[59:30] the next time that you want to do something.
+[59:33] Building shared agent understanding and getting agents to improve
+[59:36] on their own is actually really hard to do this today.
+[59:40] I see customers trying all sorts of different techniques.
+[59:43] This includes loading agent skills, saving markdown files,
+[59:47] guiding your agents through prompts,
+[59:49] creating steering files or arag index,
+[59:50] even building your own knowledge graph.
+[59:52] Now, these approaches all require a lot of work to set up,
+[59:56] and they're usually isolated to individual teams that are
+[59:59] trying to innovate on their own.
+[60:01] They don't scale across your organization.
+[60:04] And these approaches don't easily enable a lot of different agents
+[60:07] to share their learnings so that you can improve over time.
+[60:10] Customers have told us that they need a better way.
+[60:13] And this is why earlier this year, we announced AWS context.
+[60:18] Context helps your agents understand how your business works and where
+[60:23] to find the information they need.
+[60:25] Agents are far more accurate when they understand the details of
+[60:28] your business and of your data.
+[60:31] But your knowledge is spread across all your databases and
+[60:34] your documents and your apps and your code and your people.
+[60:38] Let me show you a quick example.
+[60:41] Take, for example,
+[60:42] an agent doing research or compiling reports.
+[60:45] When you ask the agent a question like how many
+[60:48] active customers did we have last quarter?
+[60:50] It often has to guess what active means or where are
+[60:54] the right numbers live.
+[60:55] And as a result of having to guess,
+[60:57] we've all seen agents come back and answer
+[60:59] confidently as they hand you the wrong answer.
+[61:03] The agent sees raw table and column names,
+[61:05] and it has to infer what active customer or net revenue means.
+[61:09] It guesses on the join paths and sometimes might
+[61:12] pick a deprecated table.
+[61:13] Now the query usually runs,
+[61:15] but the numbers can be wrong and you don't have anything to flag it with.
+[61:19] AWS context. Things are different.
+[61:22] In addition to the raw data, there's now a semantic layer.
+[61:24] Business terms that are mapped to governance metric
+[61:27] definitions and tables.
+[61:28] And they're linked to their sources and to the valid join keys.
+[61:32] Context can also hold which queries your analysts
+[61:34] have previously trusted.
+[61:36] Now, in an example like this last one,
+[61:38] your agents can start from the same playbook that your
+[61:41] finance team already uses.
+[61:43] So now the agent starts from approved definitions and joins,
+[61:47] which means it writes correct SQL in fewer attempts.
+[61:50] This saves on retries and warehouse compute costs,
+[61:54] and the responses are more accurate.
+[61:56] With the agent even able to show how each figure was derived,
+[61:59] which makes its output auditable and trustworthy.
+[62:03] And the context graph actually improves over time with use.
+[62:07] When one agent learns something,
+[62:09] or when a human expert corrects an agent's mistake,
+[62:12] like making the wrong association between documents,
+[62:15] that information is actually shared back to the graph.
+[62:18] This allows every agent to benefit versus having to
+[62:20] learn from the same mistake.
+[62:23] Today, I'm excited to announce the general availability of AWS context.
+[62:34] And we've made getting set up with context super simple.
+[62:37] You just go into the console,
+[62:39] select which data sources that you want to include,
+[62:41] and will immediately index all of your data from across all
+[62:44] of those AWS data services.
+[62:47] We think context is actually so critical.
+[62:49] We're making it available for free for you to create and store context
+[62:53] graph across all of your AWS data analytics services and S3 tables.
+[63:01] I encourage all of you to go and give it a try.
+[63:04] Now, over the past few months,
+[63:06] we've been working with customers in the preview,
+[63:08] and they've asked us to extend context to even more data sources,
+[63:12] specifically data that's sitting in third party data catalogs.
+[63:16] So today we're launching support to natively include
+[63:19] snowflakes and Databricks data in your AWS context graph.
+[63:25] And we'll be rapidly adding additional
+[63:28] sources throughout the rest of 2027.
+[63:31] Let me show you a couple of examples of how context is
+[63:34] already changing what's possible.
+[63:37] The first example I have is actually from inside of Amazon.
+[63:41] Now we we've run actually an internal version of context at
+[63:43] Amazon for more than a year now.
+[63:45] And it maps our structured data across our systems,
+[63:48] including data sets and dashboards and topics.
+[63:52] Now at scale,
+[63:53] this graph encompasses over 9 million nodes and over a million
+[63:57] dashboards and data sets.
+[63:59] It powers millions of queries every day on behalf of Amazonians,
+[64:02] everything from business line reporting to operational dashboards,
+[64:05] internal knowledge, search, etc.
+[64:08] and we actually did an experiment
+[64:10] on our running our internal agentic search process because we wanted
+[64:13] to see what the results would be with and without using context.
+[64:17] When agents were able to use the internal context graph,
+[64:20] we saw a massive improvement with agents providing an
+[64:23] accurate answer 40% more often.
+[64:27] And here's another example from one of our preview customers,
+[64:30] BBVA, a global financial services company they're using agents to
+[64:35] take today to help assess applicant default risk during loan processing.
+[64:41] Now, when they gave agents their raw data to work with,
+[64:44] the agent only got what they considered to be a correct
+[64:46] answer 54% of the time.
+[64:49] However, when they started to use context to map all
+[64:52] of their data sources with their own data definitions,
+[64:54] their own topologies,
+[64:56] or their own policies and their own ontology.
+[64:59] To add in their own specialist information,
+[65:02] their agent success rate rose to 89%.
+[65:05] And when their specialists caught agents making
+[65:08] mistakes and corrected them,
+[65:09] those learnings got fed back into the context graph
+[65:12] to improve future flows.
+[65:13] And their success rate is now testing up to 97%.
+[65:19] We built AWS context to help agents more easily navigate and
+[65:23] make better use of your data.
+[65:26] And as a result,
+[65:27] you can see that it's delivering incredible early results.
+[65:31] But we also started to see something else.
+[65:34] It turns out context was incredibly powerful,
+[65:37] and it was a powerful building block for agent
+[65:39] software development as well.
+[65:42] With the right context on how parts of your code relate to
+[65:45] other parts of your code base,
+[65:46] and how your entire application integrates interacted with
+[65:50] systems across your company.
+[65:52] We found that agents are actually able to make much better decisions
+[65:55] around building software than they otherwise would have.
+[65:58] I'm excited to announce that coming early next year,
+[66:00] context will also support code repositories.
+[66:09] This will enable your software development
+[66:11] agents to more easily reason over your code,
+[66:13] understand how your applications work,
+[66:15] what they are, how they operate,
+[66:17] and how the dependencies interrelate with each other.
+[66:20] I think this is going to be a key capability towards
+[66:22] unlocking even more autonomous software development.
+[66:27] All right, so looking back about what we
+[66:28] know agents need from our data foundation,
+[66:31] we've got all four checked.
+[66:33] Simple data querying fast,
+[66:35] efficient and an understanding of how it all fits together.
+[66:40] This is the data foundation for the next generation
+[66:42] of analytics with agents,
+[66:44] a next gen analytics platform made possible by Duckdb and AWS
+[66:50] Analytic Services and AWS context,
+[66:52] providing the new primitive for agents to be able to build an
+[66:56] understanding of your data and with compound learnings over time.
+[67:01] All right. With your data foundation in place,
+[67:04] let's move on to talk about inference.
+[67:07] Now, during my keynote in 2024,
+[67:10] I talked about how I saw inference as the
+[67:13] new building block for applications.
+[67:15] Fast forward two years to today,
+[67:17] and inference is unquestionably becoming one of the world's largest,
+[67:21] most important workloads.
+[67:22] And it's a key component to
+[67:24] building almost any application right alongside your core
+[67:27] compute and your storage and networking and databases.
+[67:30] We see inference volume growing exponentially because of agents.
+[67:33] As agents become more capable,
+[67:35] customers are tasking them with bigger goals over
+[67:37] longer time horizons.
+[67:40] And when you think about running inference at scale,
+[67:42] there's four key aspects to consider.
+[67:45] First, you want to make sure that your data is secure
+[67:47] and remains private to you.
+[67:49] You want choice between the widest selection of top models,
+[67:52] so that you can use the right model for the right job.
+[67:55] You want great performance,
+[67:56] which means better throughput and lower latency.
+[67:59] And all with the right observability,
+[68:01] governance, and cost controls so that you can operate in
+[68:03] a production environment.
+[68:06] Amazon Bedrock brings all of these attributes together in one service.
+[68:10] It's increasingly actually the service that every customer is
+[68:13] turning to when they want to start running their inference
+[68:15] workloads in production today.
+[68:19] Over 300,000 customers are using bedrock,
+[68:22] and it is growing like crazy.
+[68:24] In fact, bedrock is the fastest growing multibillion dollar
+[68:27] service in the history of AWS.
+[68:30] Usage is growing across all types of customers,
+[68:32] from startups to governments to enterprises.
+[68:36] If we just focus on the fortune 500 companies,
+[68:39] bedrock usage is up nearly seven times
+[68:42] compared to where it was just a year ago.
+[68:45] Now to support this range of customers,
+[68:47] we know that bedrock has to offer the absolute best in class privacy,
+[68:52] model choice, performance, and cost controls.
+[68:55] And I want to start by talking a bit about why we consider
+[68:58] data privacy so critical here.
+[69:02] I'm not sure you can have a conversation about AI
+[69:05] today without talking about data privacy.
+[69:08] Your data is your unique and differentiable IP.
+[69:12] In many cases, it's your customer's most valuable asset.
+[69:16] And if your data gets out of your control,
+[69:18] you can't get it back.
+[69:20] With bedrock, your data never leaves your VPC.
+[69:23] It's never seen by model providers.
+[69:26] And by default, even AWS operators can't access your data.
+[69:30] No other major inference provider or cloud can make this promise.
+[69:34] It's something that's totally unique to bedrock.
+[69:37] It's why when companies look to launch their inference
+[69:40] workloads in production,
+[69:41] we see that the vast majority of them are doing it through bedrock.
+[69:46] Now, after data security,
+[69:47] model choice is usually the next aspect that
+[69:50] customers care most about.
+[69:52] When you're building an agent,
+[69:53] you want to have access to the absolute best models for
+[69:56] whatever your needs may be.
+[69:58] One of the defining aspects of bedrock is the broad choice
+[70:01] of industry leading models.
+[70:03] And as agents continue to tackle a wider variety of workloads,
+[70:06] model choice becomes even more important.
+[70:10] And this is why we continue to invest deeply in bringing you a
+[70:13] diversity of models in bedrock.
+[70:15] We continue to offer the latest frontier models from anthropic and
+[70:18] OpenAI and the top performing open weights models including Kimi,
+[70:23] Mistral, GLM, Nimatron and others.
+[70:27] One of the providers that I was personally most excited
+[70:29] about adding to bedrock this past year was OpenAI.
+[70:32] And judging by the strong customer uptake,
+[70:35] it's something that all of you were excited about as well.
+[70:38] I have regularly heard from customers that are
+[70:40] moving their workloads to OpenAI models on AWS,
+[70:43] that they're really appreciating the better stability,
+[70:46] privacy, and performance that they're seeing on bedrock
+[70:49] compared to where they used to have to run them.
+[70:53] And they're excited that they can run their inference where their
+[70:56] data and infrastructure resides.
+[70:59] But even with these incredible third party selections that we offer
+[71:03] together with our amazing partners,
+[71:05] customers constantly tell us, you know,
+[71:08] we would love if Amazon continued to invest
+[71:11] developing in a great first party model.
+[71:14] Here to give you more insight into what we're doing on that front.
+[71:17] Please welcome Peter DeSantis.
+[71:25] Thank you. Good morning. Thank you Matt.
+[71:28] Well, it's been a year since we've released the model and
+[71:32] it's getting a little awkward.
+[71:33] I'm getting a lot of questions.
+[71:35] Is Amazon still going to build models?
+[71:37] Are we working on a new model.
+[71:39] And I'm not going to leave you in wait for long.
+[71:43] We are. And as Matt said, we have a new model.
+[71:46] So this morning I'm excited to announce,
+[71:49] ergo, a new Agentic reasoning model designed to help
+[71:53] you get real work done.
+[71:59] Now, as I'll show you in a minute.
+[72:01] Ergo is designed to be the fastest,
+[72:04] lowest cost model for enterprise agents and agentic
+[72:07] software development.
+[72:09] But let's start where folks normally start when talking about models.
+[72:13] And that's benchmarks.
+[72:15] So here you can see how ergo performs on some
+[72:18] key agentic benchmarks.
+[72:20] This is the sort of work that we would expect ergo to be good at.
+[72:24] And these are good benchmark results.
+[72:27] But by now,
+[72:28] most of you are probably aware that benchmarks are
+[72:32] helpful but imperfect.
+[72:34] It's pretty easy to see from this slide which
+[72:36] models won't work for you?
+[72:38] But benchmarks don't always translate to what
+[72:42] you see in the real world.
+[72:44] You see, benchmarks thing is a thing.
+[72:47] We didn't set out to ace the benchmarks or do the
+[72:50] coolest AI party tricks.
+[72:52] We set out to build the fastest,
+[72:54] most cost effective model for doing real work.
+[72:58] So how do we measure that?
+[73:01] Well, it may surprise you to hear Amazon does more
+[73:04] than cloud computing.
+[73:06] In fact, Amazon has a staggering breadth
+[73:09] of businesses from retail to chip design.
+[73:11] And each of these businesses provides us with test cases
+[73:16] to help us understand how our model works on real problems.
+[73:20] We call these hold back evals because they're produced from
+[73:24] the private data that we intentionally hold back from
+[73:27] our model during training,
+[73:29] and we don't teach to these evals.
+[73:31] We don't teach to the test because if you teach to the test,
+[73:35] you end up with a model that performs less well on real work.
+[73:41] So we actually do the opposite.
+[73:43] We go to great lengths to make sure that we hide
+[73:45] the test from our model,
+[73:47] and it hasn't learned the test or the answers.
+[73:50] And because our model and really no model has access to the problems
+[73:54] that we use in our holdback emails,
+[73:57] these evals provide an objective measure of how we should expect
+[74:00] our model to perform on real problems from very diverse areas,
+[74:05] like the ones that we expect all of you to be using our models for.
+[74:09] And our holdback evals are our yardstick as we're building our
+[74:13] model to tell us how is our model going to do on real work?
+[74:17] So what is our yardstick? Tell us?
+[74:21] Well, quite simply,
+[74:23] our holdback evals tell us that ergo is a very capable model.
+[74:27] In fact, ergo performs better than every open weight model
+[74:31] that we tested these evals on.
+[74:33] And if we compare it to the very best proprietary
+[74:36] closed weight models,
+[74:38] ergo holds its own here too.
+[74:40] Ergo is not quite as good as the latest generation
+[74:43] closed weight models.
+[74:44] But it's close, and it's ahead of the best models
+[74:47] from just a few months ago.
+[74:50] So you can see that ergo is a very capable model.
+[74:53] But why should you use ergo?
+[74:56] Well, one of the things that matters a lot when choosing a
+[74:59] model is cost and performance.
+[75:03] And this is where ergo stands out.
+[75:07] Ergo has been optimized to run on Trainium three in bedrock at
+[75:12] speeds of 400 tokens per second.
+[75:15] That's incredibly fast for a model as capable as ergo.
+[75:19] Similar models would offer maybe half of this performance.
+[75:24] And ergo, cost $1 per million input tokens and $3
+[75:28] per million output tokens.
+[75:30] That's a fraction of the cost of models of similar capabilities.
+[75:35] And this is an introductory pricing. It's not a promotion.
+[75:38] This is our price.
+[75:39] Until we find a way to reduce your AI costs even further.
+[75:45] Now token speed and token cost are interesting sticker stats,
+[75:51] but what really matters is the time it takes the model to execute
+[75:54] your task and the cost it takes the model to complete your tasks.
+[75:59] And what we're looking at here is the per task metrics in our
+[76:04] development hold back evals.
+[76:06] That's the real work yardstick I talked to you about a moment ago,
+[76:09] and now it's easier to see why we're so excited about
+[76:12] ergo on these real evals.
+[76:15] Ergo gets the job done for less and significantly faster.
+[76:23] For example, compared to Kimmy K 3.1 Pro,
+[76:27] a very capable open weights model ergo completes the tasks 50%
+[76:31] faster and at 10% lower cost.
+[76:34] That means you get 50% more work done while saving money.
+[76:41] And with opus 5.5, the gaps even wider,
+[76:44] with ergo completing 3.5 times faster and at a 10th the cost.
+[76:50] That means you can get ten X the work done.
+[76:53] Think about what you and your business can
+[76:56] get done with more time and more money.
+[77:00] Well, that's what ergo gives you.
+[77:04] Now we hear a lot about frontier AI,
+[77:06] and the frontier of AI is not simply raw intelligence that matters,
+[77:11] but the frontier is a combination of model
+[77:14] intelligence and capability models,
+[77:16] speed and cost.
+[77:19] And ergo, provides a frontier leading combination that we believe
+[77:23] hits the sweet spot of what most customers are using AI for today.
+[77:28] So how do we achieve this?
+[77:30] Well, it's not a single thing that gets you results like this.
+[77:34] You need to invest in every level of the stack.
+[77:38] Everything starts with a disciplined model science and engineering.
+[77:42] You can't make a weak model perform fast
+[77:45] and efficiently on hard problems.
+[77:48] And that's why we took this last year to reinvent our
+[77:51] model building pipeline.
+[77:53] Ergo is the first of our new models from this investment.
+[77:57] And while you can't make a weak model strong by
+[78:00] optimizing inference,
+[78:02] you can make a strong model remarkable.
+[78:05] And that's exactly what we did by optimizing ergo on Trainium three.
+[78:11] Our belief is that when systems like models,
+[78:13] hardware, and software are co-designed,
+[78:16] you can achieve entirely new things.
+[78:19] And if ergo doesn't convince you of this already,
+[78:22] let me share one more thing we're working on.
+[78:25] We asked ourselves what would the optimal infrastructure
+[78:28] be for running frontier models at ultra high speeds?
+[78:33] To understand that,
+[78:34] I need to explain a bit about how inference works.
+[78:39] Inference is actually a couple of distinct workloads
+[78:42] working in tandem.
+[78:43] The first workload is called Prefill,
+[78:45] and this is where the model reads the entire prompt and
+[78:49] builds a working representation of the conversation.
+[78:54] Pre-fills compute intensive.
+[78:55] So it benefits from trainium threes high compute capacity.
+[79:00] Now, once the prefill is done,
+[79:02] the working memory gets handed off to a second workload.
+[79:05] This is called decode or token generation,
+[79:08] and decode puts entirely different demands on the AI hardware.
+[79:13] For every token that's generated,
+[79:15] the model has to read the weights plus the conversational memory
+[79:19] to generate the next token.
+[79:22] So decode speeds depend on how fast you can move data around in memory,
+[79:27] not how much compute you have.
+[79:29] You essentially go from being compute bound to
+[79:33] memory bandwidth bound.
+[79:36] That's why high end chips like Trainium use HBM or
+[79:41] high bandwidth memory.
+[79:43] HBM is much faster than traditional memory.
+[79:46] But even the fastest HBM still limits how quickly
+[79:50] you can generate tokens.
+[79:52] That's where Sram or on chip memory comes into play.
+[79:57] Sram largely removes the memory access bottleneck,
+[80:01] but Sram costs more and takes up space on your chip.
+[80:06] So if you put too much Sram on your chip,
+[80:10] you end up compromising those other workloads like
+[80:12] Prefill or model training.
+[80:15] Now, Trainium three already has an immense amount of Sram
+[80:21] for an AI accelerator chip,
+[80:22] and we use that Sram to achieve those speeds
+[80:25] that I mentioned to you a moment ago.
+[80:28] But we asked ourselves, what if we had more Sram?
+[80:32] A lot more, and that's why we built Trainium three SR,
+[80:38] a brand new Trainium instance with specialized Sram based AI chips.
+[80:44] And this allows us to further optimize the token
+[80:46] generation workload.
+[80:48] Trainium three SR is built from specialized Annapurna hardware,
+[80:52] including a new Sram based chip that works in conjunction with
+[80:56] Trainium three to offload the decode phase of the inference workload,
+[81:02] and this allows us to speed up token generation significantly.
+[81:06] All of it runs on one fully integrated inference stack,
+[81:10] two chips, one scale out network EFA,
+[81:14] and one software development kit.
+[81:17] So what does Trainium three SR enabled.
+[81:21] Meet the new frontier of speed.
+[81:24] Ergo, turbo provides 2200 tokens per second.
+[81:29] That's more than five times faster than our normal speed model.
+[81:34] Now, ergo, turbo is not a new model.
+[81:37] It's ergo, running in a new mode on bedrock
+[81:40] using Trainium three and Trainium three.
+[81:43] SR Ergo turbo is available today as a limited preview,
+[81:49] and we'll be adding more capacity as we scale out
+[81:51] our Trainium three SR capacity in the new year.
+[81:55] We'll also be optimizing other models for Trainium free SR,
+[81:59] so you can run all of your favorite models,
+[82:01] whether those built by Amazon or by our
+[82:04] partners at these incredible speeds.
+[82:08] Okay, now I hope you're excited to try.
+[82:11] Ergo, we think it can deliver the capability and speed and
+[82:15] cost that you're looking for.
+[82:17] But we know there's one more thing you're looking for.
+[82:20] You're looking to control your AI.
+[82:25] This is one of the reasons customers are
+[82:27] increasingly excited about open weight models.
+[82:30] Whether you want to run it on your hardware or customize
+[82:33] it with your own data,
+[82:34] having access to the model weights puts you in control of AI.
+[82:39] And increasingly,
+[82:40] customers are looking to move their workloads to open weight models.
+[82:45] But as we just saw,
+[82:46] for the type of work most of our customers are doing,
+[82:49] this really means moving to a small number of models provided
+[82:53] by a small number of companies,
+[82:55] most of which are based in China.
+[82:58] And this creates some concerns for customers.
+[83:02] Customers are worried about continuity of supply security,
+[83:06] new regulations,
+[83:08] and customers have told us that they want a competitive open
+[83:11] model from a partner they trust.
+[83:13] And that's why I'm excited to tell you.
+[83:16] Ergo is an open weights model.
+[83:26] Now, I bet when you got up this morning,
+[83:28] you didn't think you'd be going home with brand new weights.
+[83:31] But starting immediately,
+[83:32] you can access ergo model weights on Hugging Face.
+[83:36] And we've worked with VLM and G lang.
+[83:38] So there's containers available today for you to
+[83:41] run on your own hardware.
+[83:43] And of course we have ergo available on Amazon SageMaker to
+[83:47] make it easy for you to customize and host the model on AWS.
+[83:52] Download ergo, run it on your own agents, post,
+[83:56] train it if you wish, and judge it on your own work.
+[83:59] We think you're going to find it the most capable open weights
+[84:02] model for real world workloads and software development.
+[84:07] It's been a very exciting morning for us,
+[84:09] and I can't wait to hear from you all on how ergo is
+[84:12] helping you do real work.
+[84:13] I'm going to leave you with one final thought.
+[84:16] We did go quiet for a little while without releasing any new models,
+[84:20] and that's because we needed some time to retool,
+[84:23] to be ready to move at the pace that we know is important to be
+[84:26] a part of your model selection.
+[84:28] We're ready to do that now,
+[84:31] and ergo is a first step on this new journey.
+[84:33] You should expect to see a lot more before I join
+[84:36] you here again next year.
+[84:38] So we look forward to going on this journey with you.
+[84:40] Thank you. Back to you, Matt.
+[84:47] Thanks, Peter. That is awesome.
+[84:50] Who's excited to get their hands on ergo.
+[84:57] I know a lot of you out there have been anxiously waiting
+[84:59] for there to be a great US built open weights model,
+[85:02] and now you have it.
+[85:03] I'm really excited for everybody to get their hands on ergo and
+[85:06] see what you all build with it.
+[85:08] Okay, we've covered data privacy, model choice, and performance.
+[85:13] The next thing that I hear from customers about is
+[85:16] concern about their costs.
+[85:18] And based on how agents behave,
+[85:20] inference can have a high variability and
+[85:22] your costs can end up rapidly accelerating.
+[85:25] Fear of runaway costs can stop a production deployment in its tracks.
+[85:31] I've actually heard over and over again over the past six
+[85:33] months that cost concerns is amongst the biggest blockers
+[85:37] to moving Agentic workloads into full production today.
+[85:40] I've seen customers put pauses on promising new Agentic deployments
+[85:44] simply because they don't have a way to be confident about costs.
+[85:48] Now, when you really dig in to controlling what costs means,
+[85:52] it's multifaceted.
+[85:54] There's the cost of inference across your entire company.
+[85:58] Then folks look at cost that's specific to each of your different,
+[86:01] different AI workloads, some of which are agents, some aren't.
+[86:06] And then you have personal agents that are helping your
+[86:08] employees that are running,
+[86:10] helping them to run their own personal productivity.
+[86:13] Now, and you may want those budgets and limits to be set
+[86:15] differently person by person.
+[86:17] For example, you may want your researchers in your
+[86:19] R&D department to have a pretty high inference budget,
+[86:22] but you'd optimally love to set a much lower limit for your interns.
+[86:27] And then there's the question of what happens when a cost gets hit.
+[86:30] For some workloads,
+[86:31] you actually might want to shut it off.
+[86:33] But for others, you may want to fall back to a less expensive model,
+[86:37] or maybe even just receive an alert.
+[86:39] Ultimately, you need the ability to tailor
+[86:42] your cost controls to your unique use cases.
+[86:45] And today, we're launching several new capabilities to give you
+[86:48] that flexibility and control.
+[86:51] It starts with the new bedrock gateway.
+[86:54] Now, I know some of you have built your own gateway or
+[86:57] put third party software in the path of every prompt,
+[87:00] just in order to get control over who's using AI and what
+[87:04] it costs and where it runs.
+[87:05] But you really don't want another piece of software,
+[87:09] particularly one that you have to update and maintain that sits
+[87:12] between your application and every single inference call.
+[87:16] The Bedrock gateway is built directly into bedrock,
+[87:18] so there's no need to provision anything new.
+[87:22] With Bedrock Gateway,
+[87:23] you connect IAM or the identity provider that you already use,
+[87:26] like Okta or Entra,
+[87:28] and we will automatically track every request back to the person
+[87:32] or application that made it.
+[87:34] And if your application passes through,
+[87:36] your end user sign in information will help you track usage
+[87:39] coming from each of your individual end users as well.
+[87:43] Every model in bedrock works with the gateway.
+[87:46] We also support non bedrock models,
+[87:49] including ones that use Self-host on AWS,
+[87:52] even ones that you in other clouds.
+[87:55] So that next year you'll be able to manage all of your
+[87:57] inference from one place.
+[88:01] Now tracking usage is step one,
+[88:04] but next comes enforcing those budgets.
+[88:07] The gateway lets you choose which teams can use which models,
+[88:11] and gives each user and group or application a dollar budget
+[88:15] that's enforced before a request ever gets to the model.
+[88:19] For inference in bedrock,
+[88:20] you can see your token spend within minutes,
+[88:22] broken down by model, model provider, and IAM principal.
+[88:27] Then you can set budgets that alert you or stop the bedrock spend in all
+[88:30] your accounts when a limit is hit.
+[88:34] This is bedrock,
+[88:35] providing you with inference at scale.
+[88:37] The data security model choice, the performance,
+[88:41] and now the cost controls to run agents in production confidently.
+[88:47] We recently sat down with a few of our most ambitious customers
+[88:51] to see what they've been up to and how they're innovating today.
+[88:54] Let's hear what they said.
+[88:56] Two years ago, the industry standard was to run a security test,
+[89:00] perhaps once a quarter, often only once a year.
+[89:04] That is no longer acceptable.
+[89:09] We've built in access to transform how businesses make predictions.
+[89:13] We architect intelligence that learns from and interacts with
+[89:16] the world the way humans do.
+[89:18] Dedalus labs is as much a infrastructure company
+[89:21] as it is a research lab.
+[89:23] The world is building robotics foundation model
+[89:26] for human level dexterity.
+[89:28] Expo is an autonomous system that finds and
+[89:31] exploits vulnerabilities before the bad guys do.
+[89:35] In physical AI, reality is the hardest benchmark.
+[89:39] The problem is the latency.
+[89:41] We think every agent deserves a computer that
+[89:43] is persistent and fast.
+[89:45] So we ended up building a virtual machine that boots
+[89:47] up in under 50 milliseconds.
+[89:49] Our client's most valuable data cannot leave their own environment.
+[89:52] We are able to bring a model to their data through
+[89:55] confidential compute.
+[89:57] Really pushing the frontier on this is critical for being able to build
+[90:00] systems that will grow up with us,
+[90:02] have experiences with us.
+[90:04] We run on AWS bedrock because it gives a choice of all the latest
+[90:08] frontier models with the guarantees that our customers demand.
+[90:12] Most people will never know that their agent is running on a DLM.
+[90:16] All they know is that their agent is fast.
+[90:18] It's on call whenever they want it to be,
+[90:20] and that it's really cheap.
+[90:21] Now we can solve our inference within 20 milliseconds only.
+[90:25] We reduce the forecasting error by over 30%.
+[90:29] We build Nexus on AWS because of trust.
+[90:32] Compared to other hyperscalers,
+[90:34] AWS is actually uniquely well suited to build your virtual
+[90:37] machine product on with AWS.
+[90:39] We were able to take this journey and deliver those
+[90:43] outcomes for the real industry.
+[90:44] Now anyone can have the power to predict.
+[91:00] So cool. I'm always so inspired
+[91:03] when I get to see what our customers can do when they think
+[91:06] big and when they're armed with the right capabilities.
+[91:10] Now, once your foundations are in place across infrastructure,
+[91:14] data and inference,
+[91:15] you need the right tools to build and operate agents securely.
+[91:19] Just like applications need building blocks, so do agents.
+[91:23] These building blocks need to be purpose built so that they're
+[91:26] exceptional at what they do,
+[91:28] while also being able to be easy to configure together.
+[91:32] And this is why we launched Amazon Bedrock Agent Core last year.
+[91:36] Agent core provides the most comprehensive way to
+[91:38] build and scale agents with a secure runtime,
+[91:41] agent memory, and gateway that helps you manage your tool use
+[91:45] and access to other systems,
+[91:46] your agent policies, and more.
+[91:48] Agent core has enabled customers to transition their agents from proof
+[91:52] of concept phase into doing real,
+[91:54] meaningful work in production.
+[91:56] Today, tens of thousands of customers are building
+[91:58] their agents with Agent Core and it's accelerating.
+[92:01] In fact, using Agent Core,
+[92:03] customers have deployed twice as many agents in the
+[92:06] past three months as in the prior nine months combined.
+[92:10] Now, building agents is one thing, but trusting them,
+[92:14] that is another thing.
+[92:16] I commonly hear from customers that agent trust is what stops them from
+[92:21] putting agents into production.
+[92:23] Now, trust is a multifaceted concept,
+[92:25] but in this case, it really comes down to just one thing.
+[92:28] Can you confidently sign off on allowing your agents to do complex
+[92:32] work and to do it autonomously?
+[92:36] Now, let's step back for a second and think about how agents work.
+[92:40] Agents operate in a loop,
+[92:41] repeating a step hundreds or thousands of times as they work
+[92:44] towards accomplishing a goal.
+[92:47] But because agents are non-deterministic,
+[92:49] they sometimes make a mistake.
+[92:51] Now, let's say your agent goes down the path that you
+[92:54] intended 99.9% of the time.
+[92:57] That seems pretty great,
+[92:59] but with even a very small error rate running over and over and
+[93:02] over again in an agentic loop,
+[93:05] the math turns against you.
+[93:07] A 0.1% error rate across a thousand loops equates to
+[93:11] about a 35% success rate.
+[93:14] Now, agents regularly run in thousands of steps or
+[93:17] more to complete a task,
+[93:19] and I don't think any of us would say we can trust an
+[93:21] agent to run autonomously across high stakes work,
+[93:24] with only a 35% chance of being right.
+[93:28] Now, to address this issue today,
+[93:31] companies will often have humans approve agent steps as
+[93:34] they go along the way to help them course correct as they go.
+[93:38] Now, this does lead to a much higher success rate,
+[93:41] but the speed and efficiency goes way down,
+[93:43] defeating much of the benefit that you would have hoped to get by
+[93:46] doing an agent in the first place.
+[93:48] So if putting an agent in the loop isn't the answer,
+[93:52] we need to find a better way to trust agents to
+[93:54] do very complex work.
+[93:58] Our answer is a framework that we call trust in depth,
+[94:01] because it turns out there's no one silver bullet to this problem.
+[94:05] This builds on the layered methodology that security
+[94:07] teams have used for decades around defense in depth,
+[94:10] but it applies to agents through four independent
+[94:13] layers that we call scope,
+[94:15] know, bound, and observe.
+[94:17] At a at a glance,
+[94:19] scope limits the access of the agent to only what
+[94:22] the job requires with the right permissions.
+[94:25] Know means understanding which agents took which actions so
+[94:28] that each action can be traced back to who authorized it.
+[94:32] Bound involves the creation and enforcement of rules outside
+[94:36] of the agent's reasoning,
+[94:37] so that they hold.
+[94:38] Even if your agent is buggy or being manipulated.
+[94:42] And observe grants visibility into the agent's actions so
+[94:45] the teams can investigate,
+[94:46] learn and improve over time.
+[94:49] Each layer plays an important role so that organizations
+[94:52] can give agents more and more autonomy as evidence builds.
+[94:57] Our goal with this approach is to help you maximize the
+[95:00] utility of your agents,
+[95:02] all while staying in control.
+[95:04] So let's talk about what this approach looks like in practice.
+[95:08] It starts with scope.
+[95:11] Scope involves defining and ensuring that your agent has all of the
+[95:16] necessary access to the tools and systems that it needs to accomplish
+[95:19] its task, but nothing more.
+[95:22] Today, because often there isn't a better option.
+[95:25] The most common pattern that I see is people giving their
+[95:27] agent their own personal credentials to get tasks done.
+[95:31] But this turns out to have some real drawbacks.
+[95:34] One, it gives agents way more access than they should have,
+[95:37] and it gives agents persistent access versus just the time bound
+[95:41] access for when they need it.
+[95:42] And when people and agents share credentials,
+[95:45] you can't determine which actions were taken by
+[95:47] the human and which ones were taken by the agent.
+[95:50] Now, despite all these drawbacks,
+[95:51] people are doing this because frankly,
+[95:53] there isn't a better option.
+[95:56] So when we saw this,
+[95:57] we knew that agents needed a new permission and tracking solution
+[96:00] that aligns to how they work,
+[96:03] not retrofitting permissions that were designed for people
+[96:06] or traditional software.
+[96:08] And that's why I'm excited to announce today we're launching AWS,
+[96:12] IAM for agents.
+[96:19] It's a new capability that gives each
+[96:21] agent a verifiable identity of its own.
+[96:24] Agent identities are generated dynamically at runtime,
+[96:27] and they're cryptographically verifiable,
+[96:29] and they easily scale with all your workloads.
+[96:32] These new identities add a verifiable identity layer on
+[96:36] top of your existing IAM role,
+[96:37] policies, roles, and policies.
+[96:40] So in addition to using your IAM roles to scope
+[96:43] what your agent can do,
+[96:44] you can now attribute actions to the specific agent,
+[96:47] then took them I am for agents issue.
+[96:50] Standard industry standard credentials,
+[96:53] which also then makes it easy for agents to authenticate
+[96:55] with services outside of AWS.
+[96:57] So you can use that same verifiable identity
+[96:59] that follows them wherever they act.
+[97:03] Next, we move to know.
+[97:04] This means knowing what actions and what
+[97:07] access attempts your agent has taken.
+[97:09] That way, if something does go wrong,
+[97:11] you can know exactly what happened and so you can stop it
+[97:14] and correct it for next time.
+[97:16] Today, your AWS API calls are recorded in AWS CloudTrail for
+[97:20] compliance and auditing purposes.
+[97:22] But with CloudTrail now working with Agent Identity,
+[97:25] the systems will automatically help you capture the data
+[97:28] from agent actions as well.
+[97:31] So once tagged by Agent Identity,
+[97:33] you'll be able to see the details of exactly who authorized
+[97:38] your agent to do work and what it was authorized to do.
+[97:42] This gives both your security
+[97:43] team and your compliance team full agent level auditability and
+[97:46] traceability attribution at a level that was never before possible.
+[97:52] Okay, let's move to bound.
+[97:55] You want certainty around how your agents will behave when they run.
+[97:59] You want to know that your agent will do exactly
+[98:02] what it's meant to do,
+[98:03] but nothing else.
+[98:05] That it will never move money without approval.
+[98:07] That it will never share customers personal data that
+[98:10] will never access data that it doesn't have permission to.
+[98:13] If you had this certainty,
+[98:15] you could trust agents to do a lot more complex work.
+[98:19] But it turns out that ensuring the certainty of Agentic behavior,
+[98:23] while still allowing them to work dynamically is actually
+[98:26] a really hard problem.
+[98:28] To understand why this is challenging,
+[98:30] it actually helps to take a look at how humans work.
+[98:34] Now, humans very successfully manage complex work autonomously because
+[98:38] they're supported by clear rules.
+[98:41] People have business processes that define their
+[98:44] ways of working principles,
+[98:45] priorities, best practices,
+[98:48] everything from an employee code of conduct to standard writing,
+[98:51] standard operating procedures,
+[98:53] things like we never share customer data with external partners.
+[98:57] People also have clear security boundaries to
+[99:00] ensure the integrity of their workplace.
+[99:02] This includes things from their physical facility
+[99:04] to digital procedures to system restrictions.
+[99:07] Employees have to scan your badge to access the office
+[99:10] in order to ensure a safe and private environment.
+[99:13] Your work files can only be opened if your device
+[99:16] passes a compliance check.
+[99:17] And importantly, actually,
+[99:18] your workplace itself enforces these boundaries.
+[99:21] So even ill intended employees get restricted by your system and
+[99:26] people benefit from compounding institutional knowledge.
+[99:29] Wisdom and learnings accumulate over time.
+[99:32] And so if something does go wrong,
+[99:34] new rules are put into place to prevent it from
+[99:36] ever happening again.
+[99:38] Now, it turns out that agents need these same things,
+[99:42] but applied to a way that agents work rather than how people work.
+[99:47] Agents need to follow rules.
+[99:49] They need to know what they can do and what they can't do.
+[99:52] Especially when it comes to safety.
+[99:54] Critically, these rules need to be deterministic,
+[99:57] meaning that while agents still have to have the freedom to figure
+[100:00] out how to accomplish the task in a variety of different ways,
+[100:05] the rules need to be guaranteed that they're
+[100:07] enforced each and every time,
+[100:09] and agents need to be able to learn over time from that feedback.
+[100:13] Introducing bed rules that limit the number
+[100:16] of required escalations that go up to humans.
+[100:20] Let me show you an example.
+[100:22] Let's say you're running an airline and you have
+[100:26] an agent that manages automated flight Rebookings.
+[100:29] Suddenly, there's a family of four that's
+[100:32] looking to cancel and rebook their flight.
+[100:34] Let's say it's two parents and two small kids,
+[100:37] one of which is an infant.
+[100:39] The agent needs to ensure that all four end up on the same flight.
+[100:44] After all, you don't want to leave your kids behind.
+[100:47] Now, this sounds simple,
+[100:49] but when you start to layer on all the other requirements,
+[100:51] it gets a bit more challenging.
+[100:54] You need the agent to make sure that specific members of your group
+[100:57] are seated next to each other.
+[100:59] Unless, of course, you want a stranger dealing with your
+[101:01] toddler the whole flight.
+[101:04] Well, honestly, you might like that better,
+[101:05] but the stranger probably won't,
+[101:07] so it's probably not a great outcome.
+[101:09] And there's other small things that you want to ensure,
+[101:11] like your frequent flyer status is applied,
+[101:13] like your paid bags get transferred, your seating preferences,
+[101:16] the layover limits are withheld, things like that.
+[101:20] There's a million edge cases in a situation like this,
+[101:23] and there are edge cases that a human representative can reason
+[101:26] over to guarantee an outcome.
+[101:28] But it's hard for an agent to reliably do that
+[101:31] today with millions of combinatorial scenarios.
+[101:35] A non-deterministic system makes it really hard to ensure
+[101:38] that you get an outcome that meets all of your constraints.
+[101:42] Now, one technology that's great at solving a really complicated
+[101:46] system of constraints is called automated reasoning.
+[101:51] Automated reasoning is a field of computer science and AI that uses
+[101:54] mathematical logic and algorithms to prove or disprove and analyze
+[101:58] statements and systems of behavior with absolute certainty.
+[102:03] Now, this is different than reasoning by testing like you
+[102:05] might do with traditional software tests or reasoning
+[102:08] through statistical probability,
+[102:09] like you might do with an LM.
+[102:13] Let's take, for example,
+[102:15] a simple math problem like x plus y equals y plus x.
+[102:19] Now, if you were to exhaustively test every possible value to
+[102:23] see if this is always true,
+[102:25] it would of course take forever.
+[102:27] You would actually never complete it on any computer, of course.
+[102:30] But if you could reason over this like a logic puzzle,
+[102:34] suddenly this is a problem that almost any high school
+[102:36] math student could solve.
+[102:38] Now this is what automated reasoning can do.
+[102:41] It creates these logical representations of problems,
+[102:44] and then it verifies those properties at machine speed.
+[102:47] But of course, for much larger and more
+[102:48] complicated problems than this one at AWS,
+[102:52] we've leveraged automated reasoning for more than a decade,
+[102:55] applying it at cloud scale to prove key parts of AWS work as intended.
+[103:01] It's how IAM access analyzer tells you exactly who can reach which
+[103:06] resources in your AWS account.
+[103:08] It's how S3 block public access.
+[103:10] Knows if a bucket is open to the internet through
+[103:13] any possible access path.
+[103:16] And it's a big reason why banks and governments trust AWS with
+[103:19] their most sensitive workloads,
+[103:21] because we can prove that our controls work as intended.
+[103:26] It turns out AWS has the highest concentration of top
+[103:30] automated reasoning researchers anywhere in the world.
+[103:33] Now, a couple of years ago,
+[103:35] a few of our top senior researchers on the team had this thesis.
+[103:38] We should be able to use automated reasoning to evaluate all of the
+[103:43] states that an agent can get to,
+[103:45] and how it could move between them.
+[103:47] And if we could do that,
+[103:49] we could definitively control what agents can and cannot do.
+[103:53] We asked ourselves if we could combine these two
+[103:55] powerful technologies,
+[103:57] LLMs and Automated Reasoning.
+[103:59] Could we make non-deterministic systems like agents follow a
+[104:02] deterministic set of rules?
+[104:05] So 18 months ago,
+[104:07] our automated reasoning researchers sat down with a few of
+[104:10] our own leading AI scientists to see if this was possible.
+[104:14] And they've been hard at work collaborating
+[104:15] ever since to try to answer that question.
+[104:18] After a bunch of hard work, it turns out the answer is yes.
+[104:23] And that is why today I'm excited to announce AWS Green Light.
+[104:33] Green Light is the first of its kind,
+[104:35] automated reasoning service that keeps your agents definitively
+[104:39] within bounds and on task.
+[104:42] With AWS greenlight,
+[104:43] you can define and enforce rules that
+[104:45] your agents can't work their way around.
+[104:48] Here's how it works. First,
+[104:50] greenlight helps you define and reconcile the rules
+[104:53] that you want to set.
+[104:55] Greenlight starts with a set of baseline rules to prevent
+[104:57] things like data sharing or privilege escalation.
+[105:00] And then it looks across
+[105:01] your business data and your business processes and your
+[105:04] standard operating procedures and your security policies,
+[105:06] even your pathogenetic traces,
+[105:08] and will use those to recommend the right set of additional rules
+[105:11] for your specific application.
+[105:15] Then it looks across all of those rules that you've
+[105:19] defined for your agent,
+[105:20] and it understands how all those rules interact and where they might
+[105:24] possibly contradict each other.
+[105:26] To find any possible scenarios in which rules could be broken.
+[105:30] This allows you to determine if you have a set of rules that will get
+[105:34] you the outcome you're looking for,
+[105:35] or if you need to go, make further refinement.
+[105:39] Once you have all the rules defined, you need a way to enforce them.
+[105:43] Greenlight deploys agent rules to an enforcement
+[105:45] engine that runs outside of your agent's harness,
+[105:48] whether that's attached to a gateway or a sandbox,
+[105:51] so that the rules can't be tampered with by your agent.
+[105:55] One of the ways that we easily enable this is through Strands Box,
+[105:58] a secure, open source sandbox for agents
+[106:01] that we released a couple of weeks ago.
+[106:03] Strands box manages the agents harness inside of a secure
+[106:07] sandbox while managing policy enforcement in a separate
+[106:10] built in Enforcement Engine,
+[106:13] greenlight rules can be automatically applied to a
+[106:15] strand box where that policy is separate and isolated.
+[106:19] This means that your agent will have no
+[106:21] access to potentially manipulate your rules.
+[106:24] And finally, greenlight helps you improve your rules over
+[106:27] time as your agent interacts with real world scenarios.
+[106:31] AWS greenlight looks at the agent traces and agent
+[106:33] actions to recommend improvements to your rules,
+[106:37] so that you can steer your agent more effectively and
+[106:39] efficiently in the future.
+[106:42] All right, let's go back to that airline example.
+[106:44] And by the way, this isn't a hypothetical scenario.
+[106:47] Delta Airlines is actively working on this with greenlight.
+[106:51] Delta aims to give their people better tools and
+[106:54] their customers a more reliable experience.
+[106:57] As Delta looks ahead,
+[106:58] greenlight will help make sure
+[107:00] that every rebooking follows their policies and sets up the right
+[107:03] rules and puts the right choices in front of customers for rebooking,
+[107:07] giving Delta's people and their customers better
+[107:09] tools when plans change.
+[107:12] So now, using greenlight,
+[107:14] a family of four can confidently rebook their flights knowing that
+[107:17] they're all on the same new flight,
+[107:19] dad gets the aisle seat to stretch out his legs.
+[107:22] Your bags all got transferred successfully,
+[107:24] and you won't have to ask a stranger to help take care of your infant,
+[107:28] who mistakenly got seated in a couple rows behind you.
+[107:33] Early customers and partners are already excited about
+[107:36] their ability to confidently deploy agents with greenlight.
+[107:39] ServiceNow is another great example.
+[107:41] They're bringing AWS greenlight
+[107:43] to more than 500 enterprises by integrating greenlight into
+[107:46] their Superintelligence Control Tower governance platform.
+[107:50] One of the enterprises using this is Entergy.
+[107:53] They provide electricity to more than 3 million customers and must
+[107:57] ensure that their AI agents follow strict regulatory requirements,
+[108:01] especially in critical moments like a power outage.
+[108:04] With ServiceNow in greenlight,
+[108:05] Entergy will be able to confidently let their AI agents handle
+[108:09] customer interactions in these critical moments because they
+[108:12] know before the agent is deployed that their policies will work,
+[108:16] even in situations that no one thought to test.
+[108:20] Our partners are also creating custom rule
+[108:23] packs to help you easily get started.
+[108:25] Accenture, for example,
+[108:27] is developing automated reasoning services with AWS greenlight.
+[108:31] Their teams are turning the regulations and policies and
+[108:34] procedures that run their client's businesses into rule
+[108:37] packs that can easily be implemented from greenlight.
+[108:42] AWS greenlight is truly unlike anything else out there today.
+[108:46] It's the result of bringing together many
+[108:48] unique things we have here at AWS.
+[108:51] It took combining some of the leading minds in
+[108:54] automated reasoning and agentic development.
+[108:56] It includes our proprietary automated reasoning engine built
+[109:00] to evaluate and enforce rules in real time and at cloud scale.
+[109:04] And it leverages our unmatched learnings from over a decade
+[109:08] of experience hardening our technology on the AWS systems
+[109:11] that the world already trusts.
+[109:14] I am incredibly excited to bring this unique and valuable
+[109:17] capability to AWS to bear for all of our customers.
+[109:21] I really do think greenlight is just going to immediately expand the
+[109:24] number of use cases that you all feel comfortable putting autonomous
+[109:28] agents into production for,
+[109:30] and I can't wait for you to try it out.
+[109:32] And we know this is just the beginning.
+[109:35] We're already looking for more ways to use automated reasoning to extend
+[109:38] the domain of trust for your agents,
+[109:41] like project C2,
+[109:42] which we talked about in last night's developer keynote,
+[109:45] where we're using automated reasoning to help you validate
+[109:48] properties of your own code base.
+[109:52] Okay. The final area of trust in depth is observe.
+[109:56] The right observation and governance systems are
+[109:58] required to demonstrate to yourself and to others,
+[110:01] like regulatory bodies or your board of directors,
+[110:04] or even your customers,
+[110:05] that your agents are working in production the
+[110:08] way you intended them to.
+[110:11] For observability,
+[110:12] many of our customers are already using Amazon CloudWatch Ami
+[110:15] to see AI agents alongside their applications and their
+[110:19] infrastructure across AWS,
+[110:20] but also on premise and in other clouds.
+[110:24] How many modders, monitors, agent reasoning, traces,
+[110:28] tool calls and model interactions on any framework,
+[110:32] showing latency and errors and token usage and quality
+[110:35] scores all together so that your teams can root,
+[110:37] cause and fix bad agent responses quickly for
+[110:41] compliance and governance.
+[110:43] Most companies out there already have a way to govern
+[110:45] your traditional software.
+[110:47] You decide who can change it.
+[110:50] You test every change before it ships into production.
+[110:53] Or at least I hope all of you do.
+[110:55] And when your auditors come,
+[110:57] you show them what's running alongside where and who approved it.
+[111:01] This is a very well understood category.
+[111:05] But your agents also need to be governed.
+[111:08] But it turns out an agent can change how it behaves without
+[111:10] anyone ever touching its code.
+[111:13] You swap in a new model, you rewrite a prompt,
+[111:15] or you add a new tool,
+[111:16] and the agent can act differently than what was originally approved.
+[111:20] but you must still be able to show your auditors and
+[111:23] regulatory and regulators that your rules still apply.
+[111:27] To do this today, compliance teams will often chase your
+[111:29] engineers around for screenshots.
+[111:31] You'll copy settings and put them into spreadsheets.
+[111:33] You'll stitch all the evidence together by hand.
+[111:35] This approach can take months, and by
+[111:37] the time it's done, it's out of date.
+[111:39] Because all of you out there and their
+[111:41] teams are shipping new agents all the time.
+[111:44] And that's why today I'm excited to announce AWS assurance.
+[111:53] Assurance helps you stay audit ready every day.
+[111:56] It scans your AWS environment, collects and versions the evidence,
+[112:00] and maps it to more than 15 compliance frameworks as well as
+[112:04] your own assurance records how each agent is set up, what it can reach.
+[112:09] So when an auditor asks whether an agent meets a requirement,
+[112:12] the answer is already there.
+[112:15] So that's the trust and depth strategy and the new solutions
+[112:19] that will help you trust putting your agents into production.
+[112:29] Now AWS is delivering the platform that you need
+[112:32] to confidently build and run agents safely,
+[112:34] securely, all in production.
+[112:36] And when you look at all of the agents that your organization
+[112:40] is likely to interact with,
+[112:41] I expect that most of you are going to build a lot of them yourselves,
+[112:46] because you're going to want to support the unique
+[112:47] needs that you have.
+[112:49] But I'm also guessing that you probably won't build all of them.
+[112:52] You likely will want to buy agents that others have developed as well,
+[112:56] which is why we have over 6000 agents and
+[112:58] tools available in the AWS marketplace today.
+[113:02] And we're. Amazon has unique expertise.
+[113:05] We are building agents that we think you can get a ton
+[113:07] of value from as well.
+[113:11] This includes helping you to get work done with
+[113:13] quick customer experience.
+[113:15] Agents from connect agents from migrating and modernizing with
+[113:18] transform agents for building and verifying software with
+[113:21] Cairo and agents to secure your organization with continuum.
+[113:26] In each of these areas,
+[113:27] we're applying expertise and hard won lessons from running at scale in
+[113:32] production across Amazon before we ever bring it to you, our customers.
+[113:36] Now, I won't talk about all of these today,
+[113:38] but I do want to spend a few minutes on two areas.
+[113:41] Quick and continuum. Let's start with quick.
+[113:45] Quick gets AI into the hands of every one of your employees.
+[113:49] It's backed by the security and privacy of AWS.
+[113:52] So you and your employees know that you can trust it with all of your
+[113:56] sensitive business information.
+[113:58] Now, earlier I talked about business context.
+[114:01] It turns out this is the backbone that quick delivers.
+[114:04] It knows who you are, who you work with,
+[114:07] what projects you're working on.
+[114:09] It knows your files and your chats, your calendar, and more.
+[114:12] And with all of this understanding quick can
+[114:15] proactively surface what matters to you.
+[114:18] It notifies you of changes and it looks around corners for you.
+[114:22] It can even work on your behalf where you want it to.
+[114:25] Quick recognizes that work happens in teams.
+[114:29] So it's really easy to share insights and projects with others.
+[114:33] We're seeing customers do
+[114:34] incredible things with quick across almost every department
+[114:37] and job function marketing teams are automating campaigns.
+[114:42] Finance teams are automating billing processes,
+[114:44] legal teams are building risk detection systems,
+[114:47] and analysts are generating advanced research reports.
+[114:49] These are all things that used to take hours or days,
+[114:52] and they're now done in minutes and all without huge support teams.
+[114:56] I've actually seen this firsthand within Amazon.
+[114:59] Within Amazon quick has rapidly become the
+[115:02] way work gets done across the company.
+[115:06] Now, as customers have embraced quick,
+[115:08] we've seen them increasingly prefer to actually stay inside of quick
+[115:11] to get their work done versus shifting back and forth across
+[115:15] multiple different applications.
+[115:17] So to enable this,
+[115:18] yesterday we announced that we're launching the ability to
+[115:21] create and collaborate in docs,
+[115:23] spreadsheets, and slides natively inside of quick.
+[115:33] So whether you want to start from this format or choose it
+[115:35] after iterating on an idea,
+[115:37] these capabilities are all now just included as native
+[115:40] capabilities in quick.
+[115:42] I'm so excited for everyone to get to experience how quick can
+[115:45] change the way you work that.
+[115:46] I'm pleased to announce that everyone attending Reinvent
+[115:49] will receive access to six months of AWS quick for free.
+[115:57] Just scan the QR code and claim it.
+[115:59] I can't wait to see how quick we'll help you.
+[116:03] Another company who's been getting a ton of value from using quick is.
+[116:07] Aliens. Aliens is the world's largest insurer.
+[116:12] And here to tell us how they're putting agents to work in
+[116:15] one of the most regulated industries in the world.
+[116:17] Please welcome Barbara Rosella, chief operating officer of Allianz.
+[116:38] Berlin 1890. Our founders made a promise.
+[116:42] If something goes wrong, a fire, a flood, an earthquake,
+[116:47] you will not face it alone.
+[116:49] Today we state this promise in four words.
+[116:52] We secure your future. This promise is not a small thing.
+[116:59] It takes enormous scale and some of the most sophisticated financial
+[117:03] instruments in the world to honor this promise to a single person.
+[117:07] This promise that must be kept five, ten, 50, 100 years from now.
+[117:14] And Italians,
+[117:16] we make and keep this promise to 19 7 million customers around the
+[117:21] world in almost 70 countries.
+[117:27] See this counter?
+[117:28] It started counting when I started talking.
+[117:33] It hasn't stopped and it won't.
+[117:35] It's the number of customer problems solved in the last 20s.
+[117:41] There's a cyclist in an accident.
+[117:44] There's a mobile phone that dropped into a swimming pool.
+[117:47] And are the screens of a company that
+[117:49] went black because of a cyber attack?
+[117:52] In all these moments, Allianz is there.
+[117:57] So now imagine Monday morning and you are responsible for operations
+[118:04] and technology at Allianz.
+[118:06] Hundreds of legal entities, dozens of languages,
+[118:10] and a different regulator in every country.
+[118:13] On top, you have new regulation in Europe for AI and for
+[118:18] operational resilience.
+[118:20] And of course, everybody wants to adopt AI.
+[118:24] So every day somebody walks in the office with a pilot.
+[118:30] And as we all know, every pilot works.
+[118:33] Works beautifully. No customer, no auditor.
+[118:38] No on call rota. The hard days, the day after.
+[118:43] When it comes to the people who need to scale that thing.
+[118:47] So here comes my question.
+[118:50] How do you turn size into an advantage when you
+[118:54] still have also legacy it and this complexity.
+[118:58] My answer. Great people at Allianz and a great partner.
+[119:04] Now. Our partnership journey with AWS started ten years ago.
+[119:10] First we bought we bought off the shelf
+[119:14] a few workloads compute front ends.
+[119:17] No data yet.
+[119:19] We didn't even have a dedicated AWS account manager.
+[119:22] But then one engagement led to another,
+[119:25] and soon a massive transformation was underway,
+[119:29] starting with customer portals, then databases.
+[119:32] As of now, 80% of Alliance runs in the cloud.
+[119:36] With AWS as a key cloud provider
+[119:39] and our core insurance platforms run on AWS to support our
+[119:44] alliance goal to have efficient and resilient technology.
+[119:50] Then Chennai, I arrived.
+[119:53] And first we built our own Alliance AI conversational tool.
+[119:58] But then we realized that
+[120:00] AI developments are so fast And we did not just want to
+[120:04] buy another tool and we did not want to skate it alone.
+[120:08] So AWS engineers were sitting down with other hours,
+[120:12] and together we built what didn't exist yet.
+[120:16] For instance, to catch confidential data before it is shared with AI.
+[120:22] And we keep adding new features as we go
+[120:25] and we deploy every couple of weeks.
+[120:29] Why is this partnership working?
+[120:32] Because we have a shared purpose and passion for AWS and for
+[120:37] Alliance is the customer,
+[120:39] and we trust each other because we have grown up together and
+[120:44] we keep pushing each other.
+[120:46] And what I'm most proud of,
+[120:48] we are democratizing access to AI because the more people use it,
+[120:54] the better we can understand where the real value creation is.
+[120:58] So indeed, at Alliance, we teach everyone,
+[121:01] not just the usual experts.
+[121:03] Our flagship program, the AI run,
+[121:06] has now reached more than 150,000 colleagues,
+[121:11] and our roll out 2.0 had two major benefits.
+[121:16] The first one was intentional because we
+[121:18] wanted to give time back to our people,
+[121:21] to spend it with and for the customer.
+[121:24] As our CEO says,
+[121:26] smart growth comes with competence and resilience,
+[121:29] and customer growth comes with care.
+[121:33] So imagine a colleague in Portugal. Tuesday morning, a coffee in hand.
+[121:39] She builds a small AI agent on AWS,
+[121:42] quick to help her to do the research,
+[121:45] which usually lasted a morning.
+[121:48] She did it in a couple of minutes. Now, what happened to the morning?
+[121:52] Well, it's for the customer.
+[121:55] The second benefit was a surprise because our people
+[121:59] started building together.
+[122:01] So already Friday, Raphael, a colleague in Brazil,
+[122:05] is using this AI agent that she has built in Portugal.
+[122:10] And now also he has more time for the customer.
+[122:13] This connectivity is turning us from a cooperation into a collaboration.
+[122:20] And how does it work?
+[122:24] We have one single front door, one entry point to our knowledge,
+[122:28] our AI agents and guardrails.
+[122:32] And by being fast under four months to global launch,
+[122:37] because AWS quick and the partner were already there.
+[122:40] And third, by being decisive access by default,
+[122:44] every alliance colleague has it.
+[122:46] As of now, 100,000 colleagues use it,
+[122:49] which makes us one of the largest AWS
+[122:52] quick deployments outside of Amazon.
+[122:55] And I, I use it daily myself to analyze documents.
+[122:59] It makes me so much faster.
+[123:02] But to be very clear, open doesn't mean uncontrolled.
+[123:08] Behind the door there's Amazon Bedrock,
+[123:11] our conductor for everything that sits on AWS.
+[123:15] Models. Agents. Guardrails.
+[123:19] One place our data sits in our environment and
+[123:23] the model providers don't see our prompts.
+[123:27] Before any AI agent acts, we ask two questions.
+[123:31] First, what exactly is it allowed to do?
+[123:34] And second, can we prove it to an auditor?
+[123:38] If you can't answer both, you don't have an AI agent.
+[123:42] You have a liability.
+[123:43] Because a prompt is not a control, but a policy is.
+[123:49] And believe me, as an insurer,
+[123:51] we know a thing or two about policies.
+[123:54] And the reason I care is because Alliance is a
+[124:00] global leader in trust.
+[124:02] Our customers care about responsible AI and we deliver it.
+[124:07] So our guardrails are non-negotiable.
+[124:10] Our own encryption keys and approval step an audit trail.
+[124:16] But once it is on the platform,
+[124:19] all the alliance entities have access.
+[124:22] And this is how we can move fast and with confidence and
+[124:26] use AI to empower our people,
+[124:29] our sales agents, our brokers, and above all, our customers.
+[124:35] So if you were where we were, this is what I would tell you.
+[124:40] First, trust is capital protected.
+[124:44] Second, empower everyone, invest in learning.
+[124:48] And third, choose a partner who understands what you value most.
+[124:55] Now look at the counter again.
+[124:59] Every number on it is someone on their worst day.
+[125:03] They lost a car, a home, a loved one.
+[125:07] And they will never know about AWS or Amazon Bedrock
+[125:12] or a decade of cloud work.
+[125:14] They will only know that someone showed up and cared.
+[125:19] That is how we secure your future. Thank you Matt.
+[125:26] Thank you AWS.
+[125:35] That was great. Thanks, Barbara.
+[125:37] As you just heard,
+[125:39] a big part of why Allianz trusts AWS is because security is in our DNA.
+[125:44] And that brings us to the final topic that I want
+[125:47] to cover today, security.
+[125:50] To say that security is a foundational element at
+[125:53] AWS is an understatement.
+[125:55] Nothing matters more to us than security,
+[125:57] and we are uncompromising about how we prioritize
+[125:59] and deliver on security,
+[126:01] both for ourselves and for our customers.
+[126:03] It's why the most regulated companies on earth trust us with
+[126:06] their most sensitive workloads.
+[126:09] Now, we've all seen the security landscape change dramatically
+[126:12] over the last nine months,
+[126:14] starting with when anthropic announced their
+[126:16] mythos model in April.
+[126:18] With new frontier models rapidly finding previously
+[126:21] unknown vulnerabilities,
+[126:23] the pace of discovering and responding to security threats
+[126:26] is fundamentally different.
+[126:28] Because of this,
+[126:29] the security tools and practices that you used 12 months ago
+[126:34] are no longer sufficient for today's landscape.
+[126:37] You need a new security approach. Let me put this in perspective.
+[126:42] In 2020,
+[126:43] there were 18,000 new vulnerabilities logged
+[126:46] across the entire tech industry for the year.
+[126:50] at the current rates that we're seeing.
+[126:52] New issues come up.
+[126:54] We see about that same number reported every single month.
+[126:57] And it's accelerating with the number of public CVEs more than
+[127:01] doubling since the last year.
+[127:03] And it's not just the volume of issues that's changed the time
+[127:07] between when a vulnerability is discovered and when an attacker
+[127:10] can successfully exploit it has collapsed for months,
+[127:13] down into minutes.
+[127:15] Let me make this real for you.
+[127:17] Amazon's security team runs a system that we call Mad Pot,
+[127:20] where we intentionally place vulnerable code,
+[127:23] code and applications in isolated environments just to see how
+[127:27] attackers will go after them.
+[127:29] Recently, when a new vulnerability was disclosed,
+[127:32] one of our Mad Pot environments saw an exploit attempted within 90s.
+[127:38] That's how fast security breaches are moving today.
+[127:41] So it's not just that
+[127:42] more vulnerabilities are being discovered.
+[127:44] You also have to respond to them at machine speed.
+[127:49] Now, when you're facing this scale and speed of security attacks,
+[127:52] the only viable solution is to leverage the latest frontier
+[127:55] AI cyber models and agents to defend your organization.
+[128:00] However, access to the most powerful security models is restricted.
+[128:04] So unless you're in one of you're one of the few companies that are
+[128:07] included in the limited access programs like Glasswing or Daybreak,
+[128:11] you don't even have access to these specialized models.
+[128:15] And this is why we built AWS continuum.
+[128:18] Continuum is an agentic security service.
+[128:21] Our vision is to drive complete security automation
+[128:24] at machine speed,
+[128:25] enabling you to continuously discover,
+[128:28] prioritize, validate,
+[128:29] and remediate security risks across your entire software lifecycle.
+[128:34] Now, as we build continuum,
+[128:36] we knew we needed to bring AWS unique security
+[128:39] capabilities to bear,
+[128:40] and we did it in three important ways.
+[128:43] First, continuum is built to use the most advanced models under
+[128:47] the hood to get the job done.
+[128:49] Such as the latest models from anthropic and OpenAI.
+[128:52] Including those models that are not generally available.
+[128:56] Second, continuum is powered by a massive
+[128:59] set of security signals from Amazon.
+[129:01] AWS has a global network of
+[129:03] security signals that we get from our advanced threat detection
+[129:06] network that processes over 200 billion requests a minute.
+[129:11] These signals provide incredible insight and learning continuum,
+[129:15] then takes these learnings and combines them with your own
+[129:17] organization's context data to identify root causes and
+[129:21] propose protections based on your specific architecture.
+[129:24] Now, because we understand the details of your deployment,
+[129:27] we know what might be vulnerable or if you have compensating
+[129:31] controls to prevent issues from being exploitable.
+[129:34] Third, continuum focuses on reducing the signal to noise ratio of all of
+[129:39] the security alerts that you get.
+[129:41] We do this by validating any discovered vulnerabilities
+[129:44] to determine what's actually exploitable,
+[129:46] before flagging it as an issue to address.
+[129:49] As security teams out there know,
+[129:50] there is a very high cost to false alarms,
+[129:53] particularly given the volume that we're all
+[129:55] seeing to determine what's a real threat.
+[129:58] Continuum takes the detected issue,
+[130:00] and it puts it in a sandbox to test if the potential
+[130:03] vulnerability is real.
+[130:05] By literally running it in a controlled environment,
+[130:08] we we can quickly determine what's real versus not,
+[130:12] and then only flag what needs to be addressed because of
+[130:15] these unique capabilities.
+[130:16] Continuum recently scored higher than any other solution out there
+[130:20] for accuracy of findings in a popular security industry benchmark.
+[130:24] Now Continuum guard this past October.
+[130:27] And already we're seeing many of our largest customers use it to
+[130:31] defend against these new threats.
+[130:33] Folks like Infor and Luminate data and IBM are all seeing how
+[130:36] continuum dramatically accelerates their ability to identify,
+[130:40] validate, and remediate security issues.
+[130:44] We want continuum to provide autonomous security throughout your
+[130:47] entire software product life cycle.
+[130:49] And we think about this in those three main areas.
+[130:52] The first is securing what's being built.
+[130:55] The second is securing what's live in your production environment.
+[130:59] And lastly, challenging and testing more effectively to ensure that
+[131:03] your protections are robust.
+[131:05] Let's start first with the build phase.
+[131:08] The easiest way to stop vulnerabilities is to shift
+[131:11] left and catch them before they ever get deployed as you build.
+[131:15] Earlier this year,
+[131:17] we brought code vulnerability discovery to continuum.
+[131:20] It finds vulnerabilities in your code and confirms they
+[131:24] exist by reproducing them.
+[131:25] Then it hands you a mergeable PR so that you can remediate the issue.
+[131:30] But when you think about the code that powers your applications,
+[131:34] securing the code that you write is just the beginning.
+[131:37] Your software is also built on thousands of open source components,
+[131:41] from operating systems to packages from public registries.
+[131:46] You didn't write them,
+[131:47] but your application depends on them and inherits any
+[131:50] vulnerabilities they might have.
+[131:52] So for us, helping you secure the code means securing all of it,
+[131:56] including open source code that you use.
+[131:59] Most people will refer to this as their software supply chain.
+[132:02] Every day, your developers pull in new packages and updates and
+[132:06] deploy them across your company.
+[132:08] And if just one of those has an unpatched vulnerability,
+[132:11] you're exposed and the integrity of your enterprise could be at risk.
+[132:16] And this isn't just hypothetical.
+[132:17] We saw this recently with the big PHP issue,
+[132:20] where a long standing vulnerability was discovered
+[132:23] and it allowed for remote code execution once it was discovered,
+[132:27] rather than risk being compromised.
+[132:29] A lot of organizations actually took their business completely
+[132:32] offline for hours while they worked to patch their software.
+[132:36] Now, for those customers,
+[132:38] This was probably the right decision,
+[132:39] but that is obviously incredibly expensive.
+[132:42] And as more vulnerabilities come to light and I expect we
+[132:46] will see a lot more of them.
+[132:48] You can't afford to go offline for multiple hours every time you need
+[132:51] to patch your open source software.
+[132:54] We need a way to still count on open source software without being
+[132:58] exposed to unpatched or malicious software supply chain components.
+[133:02] At Amazon, we know this area well.
+[133:05] AWS is actually the single biggest contributor to finding vulnerable
+[133:08] packages in open source code.
+[133:11] Our behavioral detection engine has contributed to finding 82% of
+[133:15] all malicious packages in the Open Source Security Foundation dataset,
+[133:19] which is more than all other contributors combined.
+[133:22] So we knew we could help by extending this expertise and our
+[133:26] technology to our customers.
+[133:28] And that is why today,
+[133:29] I'm excited to announce the preview of continuum
+[133:32] for software supply chain.
+[133:38] Continuum assesses the images and libraries that your team pulls in
+[133:43] and automatically validates which ones are malicious or exploitable.
+[133:48] We've made it easy for you to configure continuum to
+[133:50] scan all these packages.
+[133:52] Simply put a proxy in front of your public package repository or use
+[133:56] a plugin for your favorite IDE.
+[133:58] By pulling continuum right into the context of where you work,
+[134:02] it can check packages before they ever reach your developers
+[134:04] or your code or your agents.
+[134:06] And it blocks them. If the detection engine flags that
+[134:09] any of them are malicious.
+[134:12] And of course, we all know that security doesn't stop when you're
+[134:15] done building your application.
+[134:17] You also need to monitor your running applications
+[134:20] as new vulnerabilities are found every day,
+[134:23] you need faster ways to continually secure secure your
+[134:26] production systems as well.
+[134:28] One of the most interesting and challenging types of
+[134:30] applications to secure is actually agents themselves.
+[134:34] with agents, customers face a few unique security challenges.
+[134:38] The first is as agents proliferate across your whole organization,
+[134:41] there's no scalable way to even identify what's there.
+[134:45] Second, you're going to want to understand the permissions that
+[134:47] each of them is given and scope them to only what's needed.
+[134:50] And last, you're going to want to identify any vulnerabilities
+[134:53] that may be affects them and patch them quickly.
+[134:57] And that's why today we're excited to announce the preview
+[135:00] of continuum for agents.
+[135:06] Continuum for agents helps you answer questions like
+[135:09] what agents do I have?
+[135:10] What are they supposed to be doing and what can they actually do?
+[135:13] And how do I govern them?
+[135:15] Continuum automatically finds all of your running agents across
+[135:18] AWS or Azure or Google Cloud,
+[135:21] and shows each agent's model, framework, tools and identity,
+[135:25] plus the evidence that was used to classify it.
+[135:28] It determines what each agent is designed to do,
+[135:31] and it creates a security finding if it thinks that
+[135:34] agents permissions might be broader than they should be.
+[135:37] And for agents running in AWS,
+[135:39] we can go further by registering your
+[135:41] agents automatically in your agent registry,
+[135:43] helping you shape policies with AWS greenlight,
+[135:46] and adding prompt protection and connecting you to
+[135:49] AWS governance tools.
+[135:51] But we know that despite all your best efforts,
+[135:55] issues still happen.
+[135:57] We see times where misconfigured or vulnerable environments
+[135:59] or vulnerable environments result in real damage,
+[136:03] such as abusing stolen credentials or disrupting the
+[136:06] stability of live systems.
+[136:08] And that is why I'm also excited to announce the preview of
+[136:12] AWS continuum for threats.
+[136:19] Continuum for threats.
+[136:20] Stops attacks in real time,
+[136:22] helping you keep up with the pace of AI powered attacks.
+[136:26] Continuum Threat Management monitors your live applications to identify,
+[136:30] investigate and respond to threats autonomously,
+[136:33] providing recommended containment actions in minutes.
+[136:36] And because continuum can reason over your full security footprint,
+[136:40] including your IAM policies and your infrastructure,
+[136:43] your configuration, and your business context,
+[136:45] it can provide resolutions that are adapted to your
+[136:48] individual environment.
+[136:50] And the third and final focus area for us is challenging
+[136:53] the design of your systems.
+[136:55] Here we release continuum for pen testing.
+[136:58] Now, usually teams will run pen testing infrequently,
+[137:01] so issues introduced between tests go unseen until an
+[137:05] attacker finds them.
+[137:06] Continuum runs pen test continuously assessing new
+[137:09] exposures as soon as they ship,
+[137:11] validating which ones are exploitable and surfacing
+[137:14] fixes to developers.
+[137:17] So there you have it.
+[137:18] AWS Continuum Autonomous Security at machine speed,
+[137:23] bringing together powerful capabilities into one unified
+[137:27] agentic Solution that puts AWS depth of security
+[137:30] expertise at work for you.
+[137:32] And this spans across code vulnerabilities and your software
+[137:34] supply chain and threat management and agents and pentesting.
+[137:40] All right. Now,
+[137:41] I'd like to invite a special guest and close partner to the stage
+[137:45] to share with you a bit about what we're building together.
+[137:48] Please welcome CEO of OpenAI, Sam Altman.
+[137:58] Awesome.
+[137:59] Awesome. Sam, welcome and thanks for being here.
+[138:01] Thanks for having me.
+[138:03] Cool. Well, I knew, as I mentioned earlier,
+[138:06] I knew that people would be incredibly excited to access
+[138:08] OpenAI models on bedrock when we launched them,
+[138:11] but I didn't realise quite how much they would be excited.
+[138:13] Tell us a little bit about what you're seeing.
+[138:15] It's been amazing to see the reaction.
+[138:17] We knew there would be a lot of demand.
+[138:19] I don't think we knew it was going to be this much,
+[138:20] but we've been so enthusiastic to see
+[138:22] the reaction from your customers.
+[138:23] Yeah, it's been really cool.
+[138:25] And to see some of the most exciting customers be able
+[138:29] to do some cool things.
+[138:30] One of my favorite use cases is actually JPMorgan Chase,
+[138:34] and I know they're doing a lot with AWS and open AI on bedrock.
+[138:37] And if you want to talk a little bit about that use case.
+[138:39] Yeah, JPMorgan Chase is a great example.
+[138:42] Their security team is using our new cyber models on bedrock to find
+[138:46] weaknesses in the bank's software.
+[138:48] And they've talked about how important
+[138:49] that is to what they're trying to do,
+[138:50] given the magnitude of the challenges
+[138:52] you were just talking about.
+[138:53] Yeah, that is cool.
+[138:54] And, um, actually, you know,
+[138:57] and I love seeing all these regulated customers that come and
+[139:00] they love the security that you guys provide with your cool models.
+[139:03] And the security of bedrock is really cool.
+[139:05] But actually, I heard this one story.
+[139:07] I just wanted to run it by you and see what you thought of this.
+[139:09] But when your team started first working with us,
+[139:12] kind of earlier this year,
+[139:14] one of the cool stories I heard was your engineers,
+[139:17] as they were kind of moving some of their workloads over to AWS,
+[139:19] thought it was broken because it was actually the workloads were
+[139:22] running faster than they expected.
+[139:24] And it turns out that when they were running on graviton,
+[139:27] the workloads just ran faster.
+[139:28] Tell us a little bit about that.
+[139:30] Yeah. So we're thrilled to be able to offer our services on bedrock.
+[139:34] We are also thrilled to be an AWS customer.
+[139:36] The graviton story is is really amazing.
+[139:39] People did think it was just something that was broken,
+[139:42] but the fact that we were able to get that much of a speed up running
+[139:44] such critical workloads was great.
+[139:46] Another example is training agents.
+[139:48] I think we've been able to train in some cases about ten times faster,
+[139:51] and we have seen again and again that if we can increase the
+[139:55] speed that our researchers can go from an idea to trying it,
+[139:58] getting that iteration loop as tight as possible,
+[140:01] we can get much bigger ideas to work.
+[140:03] So that's been really wonderful.
+[140:05] That's really great. I don't know if you heard,
+[140:07] but I was just talking a little bit about security and it's I'm sure
+[140:10] it's a conversation that you have frequently with your customers.
+[140:12] It's one that we have with many of our customers out here.
+[140:16] And I know that that you're really optimistic
+[140:18] that AI can help improve our customer security.
+[140:22] I'd love if you can just talk a little bit about how we're helping
+[140:24] customers find and fix any vulnerabilities that they may have.
+[140:28] So this is probably the single most the single top issue on
+[140:33] customers minds right now.
+[140:35] Um, and people are very nervous about what's coming,
+[140:38] but there are some encouraging signs and the fact that the
+[140:42] new models are so good at not only finding vulnerabilities,
+[140:46] but quickly going,
+[140:47] helping the security team go
+[140:48] from finding a weakness to figuring out a fix and deploying
+[140:51] it is something that we do see as a ray of sunshine here,
+[140:56] and it's something that we'd like to make
+[140:57] a lot more teams be able to do quickly.
+[140:59] Yeah. That's great. And I think one of the things we've been
+[141:02] talking about also is we just,
+[141:03] we just kind of walked through continuum and how we're making AWS
+[141:07] continuum and open AI kind of daybreak models work together and
+[141:10] work so that we can help customers work on that and love to get
+[141:14] your thoughts there and how we think that can continue to help
+[141:16] a broader set of customers.
+[141:18] Yeah, I think this is a great example of two technologies
+[141:20] coming together and being much more than the sum of the parts.
+[141:23] If you run a security team and a model finds a long
+[141:26] list of issues in your code,
+[141:28] and each time a new model comes out, it finds more and more issues.
+[141:31] You need to be able to know which ones to prioritize first.
+[141:35] And knowing what's actually running and where the vulnerabilities
+[141:39] are exposing real things is makes a big difference.
+[141:41] So there can be two issues that look about the same severity,
+[141:45] but one is in an application that's exposed in an important way.
+[141:48] And we really want the developers to know that and find out quickly.
+[141:50] Yeah. Awesome. All right.
+[141:52] Now, the people that are here, they like to hear new announcements.
+[141:56] Okay.
+[141:56] And so I wondered if
+[141:58] there's anything that you could share with us today,
+[142:00] maybe around security and bedrock.
+[142:01] We do have a couple of things.
+[142:03] Uh, number one,
+[142:04] GPT six cyber is available to eligible eligible customers
+[142:08] in bedrock starting today.
+[142:10] And. And our goal going
+[142:16] forward is to release all of our cyber models on OpenAI
+[142:19] and bedrock on the same day.
+[142:21] So we're planning to release GPT 6.2 cyber soon.
+[142:25] Same day availability for bedrock customers.
+[142:27] Um, these, we think are the strongest cyber models in
+[142:29] the world now and can really help people secure their
+[142:32] systems quickly to that end.
+[142:34] We're going to offer up to $25 million in AWS credits for
+[142:38] eligible AWS customers to use these cyber models in bedrock.
+[142:41] And if you're interested, you can come find us at OpenAI booth.
+[142:44] We would love to help you get get started as fast as possible.
+[142:48] That is awesome. Uh. Very cool.
+[142:55] Now, look,
+[142:56] I know together we're working to help customers go faster.
+[142:58] And I think when it comes to security,
+[143:00] there is no time to waste.
+[143:01] And one of the things that I've found is most successful,
+[143:04] in addition to delivering the most powerful models.
+[143:07] And thank you for announcing the new model today,
+[143:09] is we actually help get on the ground with customers working.
+[143:12] And this new. We announced a new joint forward deploy
+[143:15] engineered offering together.
+[143:17] Talk a little bit about how you've seen
+[143:18] that help customers get going quickly.
+[143:20] So this has been a really surprise on the upside for us.
+[143:24] Our engineers know the models.
+[143:25] AWS engineers know how to get applications running in AWS.
+[143:30] Well, and your team, of course,
+[143:31] knows what's actually important to you.
+[143:33] So with this offering, with this joint PhD offering,
+[143:36] all three teams sit down together.
+[143:38] We get it working on your code and put it
+[143:40] into production on your AWS account.
+[143:42] And we've seen really promising
+[143:43] results from the early teams getting going with this.
+[143:46] Fantastic. Thank you. Great.
+[143:54] All right. Now I know you have to run,
+[143:55] but before you go, you have a view unlike anybody else.
+[143:58] And I think some of the folks here would just like to know,
+[144:01] what do you see going forward in 2027,
+[144:04] and what are some of the things that you think kind of seem out
+[144:06] of reach today that you think are going to happen in the next year?
+[144:09] Yeah, the rate of change has really been astonishing in this field.
+[144:13] It was four years ago yesterday that ChatGPT launched.
+[144:15] Wow. So like four years ago, the world.
+[144:17] Still mostly thought AI was out of reach.
+[144:20] At the beginning of this year,
+[144:21] there were some people using models for coding in some ways,
+[144:24] but it was not a mainstream thing.
+[144:26] And it was not. It was not sort of being used to
+[144:28] create entire applications.
+[144:30] Certainly very few people thought we would be knocking down the
+[144:33] hardest problems in math,
+[144:34] discovering new knowledge,
+[144:35] revolutionizing scientific discovery.
+[144:38] Um, and if you think about not just the trajectory of the four years,
+[144:42] but how much it accelerated this year and thinking about
+[144:45] accelerating again next year,
+[144:47] and you think about what we'd be talking about at the end of 2027.
+[144:51] I, what we expect AI to do will just have totally changed.
+[144:55] Um, as we look towards launching our next class of models,
+[144:59] I am really struck by the fact that this is going to be
+[145:02] like the smartest thing we know about in the universe,
+[145:04] and it'll be able to help us push the frontiers of human knowledge
+[145:08] to help us be able to engineer,
+[145:09] build new things,
+[145:10] discover new science people that have an idea that would have
+[145:15] taken years and a whole team,
+[145:16] or maybe they wouldn't have been able to do.
+[145:17] We'll just do it. Even if that means you have to discover new science,
+[145:20] the model will say, okay,
+[145:21] or do very complicated engineering model will say, no problem.
+[145:25] We're seeing these.
+[145:26] These startups do what feels to me like years worth of work,
+[145:29] what have felt a few years ago in a weekend or an afternoon,
+[145:33] and it does feel like a new renaissance.
+[145:36] People are just sort of bringing together all these different fields.
+[145:39] Progress is going super fast everywhere,
+[145:41] and people are figuring out incredible new ways to
+[145:43] be useful to each other and to create new value.
+[145:46] And I think in 2027,
+[145:48] we are going to see people realize that
+[145:52] if you can come up with a good idea,
+[145:54] and if you can learn how to work with an AI effectively,
+[145:56] you can do things, you can build things,
+[145:58] you can create things, you can discover things that are
+[146:00] just totally astonishing.
+[146:02] Super awesome. Thank you, Sam, so much for joining us.
+[146:04] We really appreciate it. Thank you for the partnership.
+[146:17] Really love the deep partnership that we've built with OpenAI.
+[146:19] And thanks, Sam. It's really incredible to
+[146:22] hear his vision about where we're headed,
+[146:24] and I'm excited that we can
+[146:26] jointly help customers get building quickly with the new
+[146:29] capabilities and resources that we're providing together.
+[146:33] All right. Well, there you have it.
+[146:35] Hopefully this has given you a glimpse of the foundation that we're
+[146:38] building for the next generation.
+[146:40] And this is just a slice of some of the new things
+[146:42] that we're talking about throughout this week.
+[146:45] Our goal is to deliver innovation at every level that enables you to
+[146:49] build in a more open and future proof way than ever before.
+[146:52] And of course, technology is a big part of how we help you,
+[146:56] but it's not enough on its own.
+[146:58] So to that end,
+[146:59] I want to go back to where we started today with all of you.
+[147:04] You're the reason we build what we do and you're why we build.
+[147:08] It's been your feedback that's inspired each and every one
+[147:11] of our product innovations.
+[147:12] And you're why we're all here today.
+[147:15] When you leave this keynote,
+[147:16] I encourage you to get hands on across the sessions and
+[147:18] workshops and learn how to turn your ambition into action.
+[147:22] And after you get back home and you're
+[147:24] ready to start on the next big idea,
+[147:26] just remember we're here for you.
+[147:28] Our partners are here for you, and the AWS heroes are here to help.
+[147:32] In fact, the AWS heroes so embody the spirit of reinvent.
+[147:37] I've asked them to join us up here on stage.
+[147:49] All right. Thank you to all of us for joining us here today.
+[147:52] There's truly never been a more exciting time to be a builder.
+[147:55] So get out there and start building. Hope you all
+[147:58] enjoy reinvent. Thank you.
