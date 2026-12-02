@@ -11,6 +11,12 @@
 | [3min Vlog - 5 things you can do to improve yourself](https://podslacker.github.io/slackcasts/3 Minute Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_page.html) | 2026-05-22 | [📄 Download](https://podslacker.github.io/slackcasts/3 Minute Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_transcript.txt) |
 | [How to Reduce Client Churn Insurance: Tips for Renewing Policies Effectively](https://podslacker.github.io/slackcasts/3 Minute Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_page.html) | 2026-05-22 | [📄 Download](https://podslacker.github.io/slackcasts/3 Minute Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_transcript.txt) |
 
+## AWS reInvent 2026
+
+| Video | Published | Transcript |
+|-------|-----------|------------|
+| [AWS re:Invent 2026 - Developer Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html) | 2026-12-02 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_transcript.txt) |
+
 ## Google Cloud Next 2026
 
 | Video | Published | Transcript |

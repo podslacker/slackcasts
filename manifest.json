@@ -407,5 +407,23 @@
     "voice_host1": "af_heart",
     "voice_host2": "am_michael",
     "episode_number": 21
+  },
+  "AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html": {
+    "title": "AWS re:Invent 2026 - Developer Keynote",
+    "video_url": "https://www.youtube.com/watch?v=4AiKCcx825g",
+    "published_at": "2026-12-02T20:16:28.5551083+00:00",
+    "hosts": 2,
+    "host1_name": "MIKE",
+    "host2_name": "JORDAN",
+    "num_frames": 6,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "onyx",
+    "voice_host2": "nova",
+    "audio_url": "https://podslacker.com/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_podcast.mp3",
+    "audio_file_size_bytes": 28061568,
+    "audio_duration_seconds": 1753,
+    "episode_summary": "At the AWS re:Invent 2026 Developer Keynote, AWS\u2019s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster\u2026",
+    "episode_number": 21
   }
 }

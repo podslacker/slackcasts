@@ -1,0 +1,1145 @@
+﻿[01:08] >> Ten, nine, eight, seven, six, five, four, three, two, one.
+[01:34] >> We believe in you. Not the polished version of
+[01:40] you. Not the resume version. The real you. The
+[01:49] one with the idea. You can't shake the question.
+[01:52] You keep circling. We believe in the Spark you
+[01:57] feel when something clicks. In, the instinct that
+[02:04] tells you, I can do this. We believe in what you're
+[02:10] building, and we're here ready to help. Because we
+[02:17] believe the world moves forward. When people like
+[02:21] you decide to begin. AWS is where ambition builds.
+[02:28] >> Please welcome Vice President and
+[02:30] distinguished engineer at AWS, Marc Brooker.
+[02:50] >> Good evening everybody. Welcome to everyone here
+[02:54] in the room and to everyone joining us online
+[02:56] around the world. It's a new year and a new
+[03:00] re:Invent. And you'll notice we're doing things
+[03:02] a little differently. I couldn't be more excited.
+[03:09] Tonight I want to start with a question. What can
+[03:14] one developer do? Most of us have looked at
+[03:19] something and thought, I could build that. Then we
+[03:24] start adding up the work. The parts we know how to
+[03:29] build, and the parts we'd have to figure out. We
+[03:34] start digging in and think, oh no, what have I gotten
+[03:40] myself into? And somewhere in there, we remember we
+[03:45] already have a job along the way. We get pretty
+[03:50] good at knowing what we can take on. But the way
+[03:57] we build is changing quickly, and so is what
+[04:01] one person can do. And we're all on a journey
+[04:05] right now, relearning what we can build and how we
+[04:10] build it. I want to tell you a little about my own
+[04:15] journey and where I've been relearning. Between
+[04:22] 2006 and 2008. I was working at the University
+[04:24] of Cape Town on my PhD project, building, signal
+[04:28] processing and simulation code for radar systems. We
+[04:33] were aiming to improve aviation safety and fight
+[04:37] poaching across Africa. When I graduated, I felt
+[04:41] like I had written a huge amount of code. Turns out
+[04:48] it was only about 11,000 lines of code. Over three
+[04:54] years. Ten years later, in 2016, I was at AWS leading
+[05:03] the team building AWS Lambda. At the time, it
+[05:07] felt like the most prolific year of my entire
+[05:11] career. I was writing code on core parts of Lambda
+[05:16] every day. That year, I wrote about 77,000 lines
+[05:23] of code all by hand. This year, working with coding
+[05:31] agents like Kira, I produced over 300,000
+[05:34] lines of code on projects including strands, box,
+[05:39] dogwood, and Strands Decider. Now, absolute
+[05:46] lines of code are not a good way to measure that a
+[05:49] developer or their impact. But what struck me was the
+[05:54] relative size of the project that I'm now able
+[05:56] to tackle. Because how I work has changed so much
+[06:02] in just the past year. 2016 me would not be able
+[06:07] to recognize what one developer can build today.
+[06:12] And a lot of that change came from the tools. A few
+[06:18] years ago, I was still getting used to. AI
+[06:22] suggesting the next line of code in my IDE. Then I
+[06:27] started asking questions about my code in chat and
+[06:31] having it generate whole methods. As the models
+[06:35] improved. I started handling handling larger
+[06:38] pieces of work to agents like entire classes or
+[06:42] modules. Each of these steps felt like a modest
+[06:46] gain in how much I could get done. Then I put those
+[06:52] agents in loops where they could test a change and
+[06:56] try again without waiting for me. That's where it
+[07:00] changed for me. Once I could hand an agent a task
+[07:05] and walk away, I went from feeling a little faster,
+[07:09] taking on a little faster to taking on projects I
+[07:14] wouldn't have started before. Most days now I
+[07:19] have 2 or 3 of these loops running at once. Each of
+[07:23] these steps handed more of the work to the agent, and
+[07:27] took me a little further out of the loop. My path
+[07:34] isn't unusual. Everyone in this room is somewhere on
+[07:38] this journey right now. Some of you are using AI
+[07:43] completions in your editor every day, and some of you
+[07:46] have agents working overnight while you sleep.
+[07:53] The next step on this journey is one that I'm
+[07:57] still learning myself. Software factories. A
+[08:00] software factory is a system of agents that
+[08:04] builds ships and maintains software, and keeps
+[08:10] learning from failed tests, from code review comments,
+[08:14] and from production incidents. Teams like
+[08:18] strands and AWS Quick have built software factories
+[08:21] using a mix of testing and validation techniques to
+[08:24] make sure that the software is high quality.
+[08:29] What I do is focus on the what and the why. Deeply
+[08:34] understanding the problem to be solved and the big
+[08:37] decisions needed to solve it. Tonight we're going to
+[08:43] tackle the blockers, the things that stop you from
+[08:46] moving forward or slow your progress on this
+[08:48] journey. Eric Johnson will show you how to go from an
+[08:52] idea to a running app, and how to build agents of
+[08:55] your own. Martin Beeby will talk to you about
+[08:59] frontier engineering and how to use harnesses to
+[09:03] build more efficient agents. Neha Rungta will
+[09:07] show you how to keep an agent inside its
+[09:10] boundaries, even when models are making the
+[09:12] wrong decision. And I'll be back to show you how
+[09:16] agents can help you raise the quality bar on what
+[09:19] you build in between. We'll share what teams
+[09:23] across Amazon have learned about changing how they
+[09:26] work with agents. Prior to the Atlantic era. To build
+[09:35] anything you needed to know everything databases,
+[09:40] cloud security, the list goes on. But agents are
+[09:43] changing that today. You can find code in
+[09:46] application in minutes. Agents can unlock your
+[09:50] ability to build anything you can imagine, but code
+[09:57] isn't an application until it's live and getting from
+[10:00] working code to a live app is still challenging. Even
+[10:06] if your idea is simple, it still needs a database to
+[10:11] store information and a way for people to sign in.
+[10:16] Each piece you add has dozens of options, and
+[10:19] they often come from different providers. That
+[10:22] means more accounts, more bills, and more places for
+[10:26] something to break or out of control usage to go
+[10:30] unnoticed. And the app keeps growing. You add
+[10:34] features and users, and when it takes off, you
+[10:38] want to scale easily. Building should be easy
+[10:44] whether you want to use the CLI or your favorite
+[10:47] coding agent. Going from code to a live app should
+[10:50] not be complex. That's why I'm excited to announce
+[10:57] the new AWS amplify. It puts everything you app
+[11:08] needs in one place. You go from code to a live app in
+[11:14] minutes with the coding agents you already use.
+[11:18] Every change can be previewed first, and you
+[11:21] can roll back in seconds, so it's safe to let agents
+[11:24] ship. Your app grows on the same service with all
+[11:29] of AWS within reach when you need it. And my
+[11:33] favorite part? It's free to start to see it in
+[11:38] action. Please welcome to the stage Principal
+[11:42] developer advocate at AWS, Eric Johnson.
+[11:54] >> Thank you Mark. Welcome developers. Today you can
+[12:00] vibe to just about anything you can imagine.
+[12:03] In fact, a few weeks ago I built a racing app and my
+[12:07] kids have been kicking my butt in it ever since. But
+[12:10] that's not the point, right? The point is what
+[12:14] happens next? Like Mark said, turning that code
+[12:17] into a live app can be challenging, right? If I
+[12:20] wanted to take my racing app and make it something
+[12:22] that I could share with all of you, I can't just
+[12:25] run it on my laptop, right? I need a local development
+[12:28] environment so I can set up test users and stage it
+[12:31] for deployment. Then I need to deploy and wire up
+[12:34] all the back end systems and databases. And then
+[12:37] there's all the things we have to do but don't like
+[12:40] to do right. Like set up monitoring and audit logs.
+[12:45] But amplify makes this really easy. And I can use
+[12:49] the tools I already like to work with, right. Like
+[12:53] the CLI and cloud code. So I'm not having to learn
+[12:57] anything new. So we're going to set this up. I'm
+[13:01] going to show you how this works by creating a local
+[13:04] development environment. So the first thing I'm
+[13:06] going to initialize my app with amplify. I'm going to
+[13:08] have cloud wire up the DB and the auth. And then I'm
+[13:11] going to create a user and start it up. And after
+[13:14] that I'll show you my racing skills. So buckle
+[13:17] up. All right. So the first thing we're going to
+[13:21] do is we're going to initialize our app. So I'm
+[13:23] in the folder right now. And that's just a simple
+[13:26] amplify Gen three local init. And this is going to
+[13:29] copy the files that we need. Download the
+[13:32] dependencies. And because I put type full stack it's
+[13:34] going to give us that Postgres database and the
+[13:37] auth that we want. So the next thing I'm going to do
+[13:39] is I'm going to jump over to cloud. I'm going to use
+[13:43] this agent to actually wire up the database and
+[13:45] configure auth for email and password. I can do
+[13:47] other options and make it invite only. Now the
+[13:51] really cool thing here is, you know, we develop agent
+[13:55] first. I don't have to tell Claude how to do this.
+[13:59] I don't know what the connection string thingy
+[14:02] is, right? I don't know how to configure the auth,
+[14:06] but Claude does because it comes with a skill that
+[14:09] works with any agent. Claude Cairo, any of them.
+[14:13] Right. So it's set up. Okay, so now that Claude
+[14:16] wired that up for us, let's jump over and start
+[14:19] the app. All right. That's as simple as amplify Gen
+[14:22] three local run. And this actually grabs the
+[14:25] container that I need. And then it's going to start
+[14:28] some services. So first of all it's going to run our
+[14:31] app. And then it's going to run the Postgres
+[14:33] database that we need. It's going to run several
+[14:35] other things. And it gives us a local console so we
+[14:38] can see what's going on. So let's go ahead and jump
+[14:41] over that. Okay. So like I said, Claude actually
+[14:45] wired up the database for us. So we're going to go
+[14:48] ahead and jump in here. And you can see it created
+[14:51] a file from a schema already had. And then when
+[14:53] we started the service, it actually ran the migration.
+[14:56] Now if you're not familiar with the migration,
+[14:57] migration actually allows you to programmatically
+[15:00] change the structure of your SQL database and it
+[15:04] goes throughout the different environments.
+[15:05] It's a great way to track it. So the other thing
+[15:08] that Claude did for us is it actually set up the
+[15:10] authentication. And so amplify provides this for
+[15:12] us. So let's go ahead and create a user. So I'm
+[15:16] going to go over here and here's my user@ej.com. You
+[15:20] are welcome to email me there. That's not my real
+[15:22] email address. So I'm sorry for whoever that
+[15:24] does belong to. My bad. All right. So we create
+[15:28] that user and there we go. We have a local
+[15:31] development environment that's working. So let me
+[15:34] show it to you here. So we'll go to localhost and
+[15:37] bring it up. And here's my racing app. I've erased
+[15:41] all my kids scores. And let's go ahead and log in
+[15:45] here. All right. When I sign in. All right. You
+[15:51] ready? Here we go. All right. Yeah. Okay. So
+[15:56] here's the trick to the corners is to use the
+[15:59] drift and avoid the walls. Okay. That's obvious. Now
+[16:02] you'll notice Pixel and Hank down there talking
+[16:04] about me. These are AI commentators, and they are.
+[16:08] They were built with strange harness, and I'll
+[16:10] show you that later. Okay? I'm hitting the walls.
+[16:12] Everybody close their eyes. Okay. Yeah. 19.067. That
+[16:17] is under 20s. Thank you. Now come on. That's not
+[16:21] too bad for no thumbs. Right? Okay, so let's look
+[16:26] at what matters, right? So the first thing is we go
+[16:30] to the board here. You can see my name on here. But
+[16:33] what we really want to do is we want to know that it
+[16:36] went to the database. Is our local development
+[16:38] environment working. So we can actually jump over to
+[16:40] our SQL editor, go to our runs database and we hit
+[16:43] run. And there it is. It's all lined up. Okay, so
+[16:47] think about what we just did, right? We created a
+[16:52] local development that matches production,
+[16:55] including a local database, auth logs, monitoring, and
+[16:59] more. And I'd like to point out that so far I
+[17:02] haven't needed an AWS account that's a fully
+[17:06] supported local development environment.
+[17:10] Ready to go. All right. So what's next, developers?
+[17:18] Let me ask you a question. Right. How many of you are
+[17:22] still deploying your apps using hand-rolled scripts
+[17:24] that end in copying to an S3 bucket? No. Just me.
+[17:30] All right. This is a room full of liars. Okay. All
+[17:34] right. Well, amplify gives you a full deployment
+[17:38] strategy. That's what we want, right? And it
+[17:40] provides you more than just a cross your fingers
+[17:43] reliability. So I'm going to show you this. I'm
+[17:45] going to do a deploy and I'm going to deploy our
+[17:47] local application from the CLI. And then I'm going to
+[17:50] hop over to the console and I'll show you
+[17:52] automation configuration gradual deploys and
+[17:55] rollbacks. So let's get started. So the first
+[17:59] thing we need to do is we're going to go ahead
+[18:01] and stop our local server. And then we'll deploy.
+[18:05] That's a simple command. AWS Amplify Gen three
+[18:08] deploy. And what this does is it says, hey, does this
+[18:11] app already exist? And in our case, it does not. And
+[18:14] so it's going to create our first environment,
+[18:17] which is going to be our preview environment. Then
+[18:19] it's going to upload the files, create the IAM
+[18:21] roles and give us a link that we can look at the
+[18:24] deploy. So let's go ahead and jump to that link
+[18:29] button here. There we go. All right. So you can see
+[18:32] in here there's several things going on. But I
+[18:34] told you I wanted to show you the automation. So
+[18:36] we're going to jump over to our settings and to
+[18:39] have I'm sorry. I'm going to jump over to my baked
+[18:41] app. So on this one we show the deployment going
+[18:44] and it's got it set up. So go over to our baked app.
+[18:47] And there we go, AMP racer. And we're going to go to
+[18:50] our settings. And you can see here that I've already
+[18:53] wired up my GitHub repo. And to do that it gave me
+[18:57] a wizard and it allowed me to set up my production
+[19:00] environment as well. And it connected that to main
+[19:02] and my preview. I could connect to everything but
+[19:04] main, which gives me the ability to see PR builds
+[19:07] and things like that. So now that we have that set
+[19:10] up, we can now set up gradual deployment. So
+[19:13] I'll actually go in here to the deployment settings
+[19:15] for production. I'm going to change all at once to
+[19:17] gradual deployments. I'm going to switch this to be
+[19:20] let's say 30 minutes Canary 10%. And we'll save
+[19:23] that. And you may say, Eric, why would I do that?
+[19:26] Well, I know you developers and a lot of
+[19:29] times we'll say something like, yeah, the code's
+[19:31] ready, but let's start. Let's try it on a small
+[19:34] sample first. But it'll work, I promise. Well,
+[19:36] this is the way you do that with canary
+[19:39] deployments. Okay. So if it doesn't work well, then
+[19:42] we want to be able to roll back. We want to be able
+[19:45] to roll back fast. So we go to our deployments and
+[19:48] our overview, and it actually gives us in our
+[19:50] deployment here. Scroll up our instant rollback
+[19:52] button. So like Werner says, everything breaks
+[19:55] all the time. Eric's code breaks all the time. And
+[19:57] so we want to roll that back and we can do that
+[20:00] here. Okay. As for the rest of the stuff, it's
+[20:03] all there. The monitoring, the security, things like
+[20:05] that. And I'd love to step through it all with you,
+[20:08] but I'm going to leave something for the breakout.
+[20:10] But before we leave, I want to show you what goes
+[20:14] on under the hood. Okay, so this is a small glimpse,
+[20:18] and this is the architecture of an
+[20:19] appraiser, right? So first of all, you get a firewall
+[20:23] and not all platform providers provide this,
+[20:25] right? You get our expertise and our best
+[20:27] practices out of the box for routing and server
+[20:30] side compute. Amplify spins off one or more of
+[20:32] the new AWS Lambda web functions, giving you
+[20:36] multi concurrent compute that still scales to zero.
+[20:38] And it gives you amplify Bedrock integrations that
+[20:41] use web functions to connect to our app to
+[20:44] haiku on Amazon Bedrock. And that local database
+[20:47] we're using becomes Aurora serverless Postgres that
+[20:51] we manage and you do not. And of course, all the
+[20:54] important metrics to tell the story of your app are
+[20:57] saved to Amazon CloudWatch. Okay, what you just saw is
+[21:03] how quickly you can take an idea and turn it into
+[21:07] an app that people can actually use, right? It
+[21:09] changes how quickly and easily we can build our
+[21:12] own apps. But it also raises a question as these
+[21:16] tools can do more of the work, how do we decide
+[21:20] what to hand over and where we still need to
+[21:23] stay involved? To tell you more, please welcome
+[21:27] Martin Beebe, principal developer advocate at AWS.
+[21:37] >> Thanks, Eric. And remind me never to get in
+[21:40] a car with you. And earlier, Mark said that
+[21:44] we're all on a journey. And I think the hardest
+[21:46] part of this journey isn't really the AI coding tools.
+[21:50] It's changing your habits and habits. I mean, how
+[21:55] you work every day. We open the editor, we make
+[22:00] changes, we run the tests if we're being good, when
+[22:04] we the build breaks, we roll up our sleeves and we
+[22:06] fix it. Now, those are good habits, but they're
+[22:10] hangovers from when we wrote every line ourselves,
+[22:13] working well with agents. Well, that takes new
+[22:16] habits. At Amazon, we call this way of working
+[22:19] frontier engineering, and an increasing number of
+[22:22] internal teams have been practicing it since last
+[22:24] year. Frontier engineering is the practice of
+[22:29] designing how agents build software so that they can
+[22:31] take on more of the work, while you remain
+[22:34] responsible for the outcomes. Instead of
+[22:36] building the software by hand, you develop the
+[22:40] setup that builds it. The clearest example I've seen
+[22:43] comes from Amazon stores. Now they've been measuring
+[22:47] how frequently code changes reach customers in
+[22:51] production. When teams are using AI, AI, coding tools.
+[22:56] Some of the teams we studied wanted to go as
+[22:58] fast as possible. Right away. They adopted I o
+[23:02] tools, but the way that they work, it kind of
+[23:06] stayed the same. And this is exactly how I kind of
+[23:10] originally approached this too. And when I took this
+[23:13] approach, I only saw about 10 to 30% improvement in
+[23:16] my productivity depending on the task. The other
+[23:20] teams we studied well, they set out to change
+[23:23] their habits. In almost every one of those teams,
+[23:26] velocity dropped. At first. Developers spent a month
+[23:30] or two, sometimes longer, learning what made agents
+[23:33] successful and what tripped them up. They
+[23:36] wrote down the context that used to live inside
+[23:38] of their heads, improved error messages,
+[23:41] restructured the code so that agents could find
+[23:43] their way around the code base, and they built a new
+[23:46] habit every time an agent got something wrong.
+[23:49] Instead of fixing the code themselves, they asked
+[23:52] themselves what the agent was missing, and they
+[23:54] fixed that. Those teams saw a medium of forex
+[23:59] improvement, and today, dozens of teams release
+[24:01] code at least ten X faster than they did in 2025. The
+[24:06] slow start is kind of hard to accept, and I've been
+[24:09] guilty of this myself, asking teams, look, you've
+[24:11] got these new tools, why aren't you going faster?
+[24:14] New habits? Well, they take time to build the
+[24:18] time that took the time, the teams that sort of
+[24:21] took that time initially. Well, they're the ones
+[24:23] that ended up the fastest. We went looking around
+[24:27] Amazon for more patterns like this, to try and
+[24:30] identify the principles of what those teams did so
+[24:33] that other teams could be successful and learn from
+[24:36] their success. Now, we've written down ten
+[24:41] principles of frontier engineering. Each one
+[24:44] describes a new habit. Now you don't switch overnight.
+[24:48] You start small. You build trust in the new habit and
+[24:51] rely on an agent more. As that trust grows. Now I
+[24:57] want to walk you through three of these principles.
+[25:01] Principle two is maximizing agent time.
+[25:05] Minimize your involvement. Now, one of the hardest
+[25:09] habits to break is watching every action your
+[25:13] agent takes. It's the right place to start. Give
+[25:17] your agents like small bounded tasks and see what
+[25:20] they do so you can learn where they go wrong. But
+[25:25] this habit is why many teams never see a big jump
+[25:29] in productivity. If you're watching every step, you
+[25:34] can only keep one agent busy at a time because you
+[25:37] can't clone your attention. Once you hand over longer
+[25:43] tasks like implementing an entire feature, the agent
+[25:47] can work for an hour or two without you. That's
+[25:50] when you start running at several agents at once,
+[25:53] and you start to see significant productivity
+[25:57] multipliers. That changes how you break down work to
+[26:00] you. Stop sizing a task by what one person can write
+[26:03] by hand in a sprint, and start sizing them by what
+[26:06] an agent can validate without you. Principle
+[26:11] four give agents a fast feedback loop. For an
+[26:18] agent to just work without you. It has to be able to
+[26:21] tell on its own whether its work is right now, how
+[26:24] well an agent can validate its own work, decides how
+[26:27] much work you can hand it, and how far you can step
+[26:31] away. For most of us, the feedback loop has been,
+[26:34] well, ourselves. We run the code, we look at what
+[26:38] happened, and we decide to fix with an agent that
+[26:41] happened. That habit turns into checking each result
+[26:45] by hand, copying error messages back into the
+[26:48] chat. And if you're if you're kind of in the
+[26:52] feedback loop, then you're the bottleneck. The new
+[26:58] habit is giving the agent the same check that you
+[27:01] used to use yourself. Linters unit tests a
+[27:04] browser to check the UI integration tests. If you
+[27:07] use a tool to check your own work, then your agent
+[27:10] should be able to use it too. Those checks also
+[27:14] become how you tell the agent what you want.
+[27:16] Instead of spelling out how to write the code, you
+[27:19] describe the behavior behavior that you expect
+[27:22] in a form that the agent can run. And it keeps
+[27:25] trying, failing, and fixing its work until the
+[27:27] behavior is right. Principle six treat code
+[27:32] as disposable. Think about how your team makes
+[27:37] decisions, how they make decisions on what to build.
+[27:41] Now there's always more than one way, one solution
+[27:45] to a problem. When building took months or a
+[27:48] year, our habit at AWS was to argue through the
+[27:51] options on paper and build only the one, because
+[27:56] being wrong was expensive. But now if you've got an
+[28:02] idea or three, well, you can build them all.
+[28:05] Choices that used to be settled by debate can be
+[28:08] settled by prototypes and evidence from real
+[28:12] customers. Make it a habit to put working versions in
+[28:15] front of small groups of customers, measure what
+[28:17] they actually do, and then ship the one that wins.
+[28:23] Now, another old habit many of us share is
+[28:26] holding on to the code for just too long. Throwing it.
+[28:29] Throwing away used to be hard because code felt
+[28:34] personal. You spent months writing it and starting
+[28:37] over meant months. Months more. Most of us have a
+[28:43] redesign that we've wanted for years, but it keeps on
+[28:45] losing out to that new shiny feature. Starting
+[28:49] over doesn't take months anymore when code isn't
+[28:52] working for you. Maybe because the architecture
+[28:54] has grown too complex to change safely or current
+[28:57] the current design, you can't get the performance
+[28:59] that you need. Well, just throw it away. Let your
+[29:03] agent rebuild it with tests and just show that
+[29:05] new version still does the job. But remember, as a
+[29:09] developer, you still own the outcome. How we
+[29:14] practice these frontier engineering principles
+[29:16] will keep changing as models improve. We're
+[29:20] early in this journey and we're learning as we go
+[29:23] now. My advice to all of you is just pick one of
+[29:26] these principles and use it to change your habits.
+[29:30] Now, I'd like to welcome back to the stage, Erik,
+[29:33] to show you how his habits are changing.
+[29:39] >> Thank you Martin. So when I last left you, we
+[29:45] had just finished building our racing app. Right. But
+[29:48] as you know, the job doesn't end once you
+[29:51] deploy. In fact, I remember with my racing
+[29:55] app, my family, when I let them play it, they had all
+[29:58] kinds of ideas on things I should fix on it. So the
+[30:01] truth is you have to maintain your app. You
+[30:03] have to respond to issues. You have to continue to
+[30:06] make it better. To help me do this. I'm going to use
+[30:11] Cairo now. Cairo is a software engineering agent
+[30:14] for developers and teams. And specifically, I'm
+[30:17] going to use the new app we added this year called
+[30:20] Cairo Crew. To make it easier. Crew is a
+[30:25] persistent development workspace that allows me
+[30:27] to coordinate across lots of bots crews of bots.
+[30:34] Bots are long running agents that become
+[30:37] specialized for specific tasks, and what they do is
+[30:40] give you a new way to structure and drive agent
+[30:43] work. And they're pretty cute, right? I said, you
+[30:47] get you get to give them names and avatars, but
+[30:50] they do some serious work. And each one is has its
+[30:54] own memory and runs its own sessions. So you stop
+[30:57] tracking them one by one. Let's take a look. Another
+[31:04] question for the crowd here. How many of you
+[31:07] struggle with issues and PRS? Is that just me? I
+[31:12] really struggle staying on top of them and
+[31:14] prioritizing them. So let's create a bot to do
+[31:18] it. So I'm in Cairo crew here and I've got a new
+[31:22] bot that I'm making. So we'll go ahead and give it
+[31:25] a name. It's going to be Repo watcher. And of
+[31:28] course we got to make it cute. So I'm going to
+[31:31] choose the puppy. I like the puppy ghost here. And
+[31:34] then yellow of course we hit apply. And then I
+[31:37] create my bot. Now what this is going to do is
+[31:40] it's actually going to give me an area where I
+[31:43] can start looking at creating a dashboard, get
+[31:45] some ideas and >> Layout, but it's going
+[31:47] to introduce itself. Hello, I'm repo watcher. What
+[31:50] goal do you want me to work on for you? This is
+[31:53] how you create a bot. You give it a goal. Our
+[31:56] specific goal is going to be check the status of the
+[31:59] issues on, and I'll give it the repo and then do it
+[32:04] every five minutes. So once I give it a goal, it
+[32:08] goes to work. Now we'll go ahead and pop up over to
+[32:10] another one because this will take a minute. But it
+[32:13] looks like this, right? It says, I'll check the
+[32:15] issues and then do it every five minutes. It
+[32:18] gives me some ideas of what we've got. So let's
+[32:21] take this to completion. Let me show you the
+[32:24] completed bot. This is AMP racer crew chief. Now it's
+[32:29] the same bot, but you know, thematically I gave it a
+[32:33] name that fits and and empress or crew chief. Its
+[32:36] job is to stay on top of my PRS and my issues for
+[32:40] me, but it filters them and gives me a bird's eye
+[32:43] view that I can look at that and go, what needs to
+[32:46] be merged? What's not picked up yet, what's
+[32:48] running? And so, and it takes that cognitive load
+[32:51] on trying for me, trying to figure that out. Then I
+[32:55] gave it a secondary goal. I said, I want you to take
+[32:58] one bug a day and assign it to worker. So it
+[33:01] maintains a fleet. You know, that they're doing
+[33:03] all this work and it monitors it until it's
+[33:05] done or it needs me. And this removes the pain of
+[33:09] deciphering this flood of, of issues from my family.
+[33:12] Right? So here's another problem I'm letting bots
+[33:17] solve for me. Now, here's a true fact. I am not a
+[33:21] designer. I'm a horrible designer, but amp racer
+[33:25] designer bot is a great designer. Now here's the
+[33:28] story. After the craziness of re:Invent, I plan to
+[33:32] add the ability to pick cars, right? So you can
+[33:35] pick the car you want to drive. And so we created a
+[33:38] bot to design a bunch of cars. And man, there are
+[33:41] some cool ones if you look here in the gallery. So
+[33:44] here's the goal. I did it just like the other one. I
+[33:46] said, create a bot. Your goal is to generate a
+[33:49] unique car every two hours and assign realistic
+[33:51] racing stats that will affect how the car handles
+[33:53] on the track. Keep all the cars in the gallery so I
+[33:56] can choose which cars I like and which to drop. My
+[34:00] favorite right now is this big truck looking thing
+[34:02] because come on, it's cool. All right, so this is just
+[34:06] one idea, right? Bots can design, they can analyze,
+[34:10] they can create and they look good doing it. You're
+[34:15] only limited by your imagination. So this is
+[34:20] real work being done, right. It's being done by
+[34:23] my crew. But it's also been a lot of fun to do. I
+[34:27] think this is what they meant by the work life
+[34:29] balance. Just my opinion, right? I encourage you to
+[34:33] see what jobs you can pass to a bot. I also encourage
+[34:36] you to get creative, post a picture of your
+[34:39] dashboard and tag me in it on X or Instagram at edge
+[34:43] geek. I would love to see it. All right, Martin,
+[34:47] back to you. >> Thanks, Eric. With
+[34:53] camera crew, one developer can run many agents in
+[34:56] parallel, but developers work in teams. You may
+[35:00] have been built the kind of perfect crew of agents,
+[35:03] but what happens when the next person has to take
+[35:05] over? For example, imagine you're on call and you
+[35:08] just spent the afternoon trying to fix a bug. What
+[35:11] happens when you want to go home? And we all want
+[35:14] to go home. Your agents and your sessions, they
+[35:17] have all this context, but you can't share it. The
+[35:20] next engineer, they end up starting from scratch. In
+[35:23] the past, teams worked around this with sharing
+[35:25] steering files and skills, but keeping them useful
+[35:29] depends on people remembering to capture
+[35:32] each lesson and keep things updated. That's why
+[35:37] today I'm excited to announce shared Cairo crew.
+[35:45] Your team can now share one crew with the same
+[35:48] memory skills and schedules. A correction
+[35:50] one developer makes becomes a skill the crew
+[35:53] uses for everyone, so the teammates don't start from
+[35:56] a blank slate, from a blank slate. Even if you
+[36:01] want to start using it with your teams, try
+[36:03] picking one responsibility your team explains over
+[36:06] and over. Maybe it's a review rule, a release
+[36:09] step, or a test that everybody forgets. Set up
+[36:13] a shared crew. Give it that job and correct it
+[36:17] when it's wrong. Now, going back to our frontier
+[36:21] engineering principles, moving from individual to
+[36:25] team agents and continuously correcting
+[36:27] them, well, that's all part of principle ten.
+[36:31] Continuously tune your agent setup. Tuning your
+[36:36] agent setup raises a question how efficiently
+[36:40] is the agent doing the job you gave it? Agents have
+[36:44] become a big part of how we work and running them
+[36:49] efficiently. Well it's critical now, you may know
+[36:53] what you want the agent to do, but you often don't
+[36:56] know exactly how the agent's going to get there.
+[37:00] They can do something that's reasonable, but
+[37:02] it's inefficient. For example, an agent might
+[37:06] keep fetching the same documents or carry a long
+[37:09] history of results into every model call. You're
+[37:12] paying for that work, even when it doesn't improve
+[37:15] the result. A lot of those choices come down to the
+[37:18] harness, the software around the model that
+[37:21] manages its tools and contexts as it works
+[37:24] through a task. Earlier. Earlier this year, the
+[37:30] Strand's team analyzed about 94,000 benchmark
+[37:33] trials to see what the harness alone changes.
+[37:36] They tested six harnesses with 12 models on eight
+[37:40] benchmarks, from coding to other knowledge. Work with
+[37:43] the same model on the same task. One harness could
+[37:46] use about twice as many tokens as another, often
+[37:49] with very little difference in accuracy. If
+[37:55] you build your own agent, context management can be
+[37:58] one of the hardest things to get right. Good context
+[38:02] management stores large tool results outside the
+[38:05] conversation and retrieves only the parts that the
+[38:08] agent needs. It puts the context that stays the
+[38:11] same at the start of each request, so that it can be
+[38:14] cached, and it trims the history. As the task
+[38:17] continues. Each of those is a trade off too much,
+[38:22] and you end up paying to send it again. Cut too
+[38:26] much and the agent loses something it needs later.
+[38:29] Finding the right balance changes with every task.
+[38:33] There's trans team, the team. Sorry that they saw
+[38:36] this and they saw that experienced agent
+[38:38] developers inside of Amazon struggle with
+[38:41] exactly these decisions. That's why we built the
+[38:45] strands harness. It's a complete agent harness
+[38:50] with tested defaults built on the open Source Strands
+[38:53] agent SDK available in Python, TypeScript and
+[38:58] earlier today. And Mark is going to love this in rust.
+[39:03] Yeah. Now you start with a working agent and change
+[39:07] only what your application needs to show you how it
+[39:11] works. Let's go back to Eric.
+[39:15] >> All right. Thank you Martin. Now we're going to
+[39:17] go back to our racing app. In the app, you may have
+[39:21] noticed that we had these AI commentators describing
+[39:24] the race and making fun of me. In case you missed it.
+[39:29] There it is. Right, right near the bottom of the
+[39:31] screen. And we have the two commentators, Hank and
+[39:34] Pixel, that could talk back and forth. Now I'm
+[39:36] going to show you how we can optimize these agents
+[39:39] to run as efficiently as possible using strands
+[39:43] harness. Let's take a look. So we're going to start by
+[39:48] building a full harness. And you're going to be
+[39:50] surprised by how few lines of code it's going to take.
+[39:53] So let's jump into this. So the first thing we're
+[39:56] going to do is we import the framework created
+[39:59] harness from the strands library. And then we're
+[40:02] going to create Hank. Now Hank is we do a create
+[40:06] harness and then we do a system prompt that gives
+[40:09] Hank, you know, a personality, dry, deadpan,
+[40:12] veteran, race collar, one short line. And then
+[40:15] finally, we'll give Hank some data that he can work
+[40:18] with so we can run this directly. So here's some
+[40:21] race data, lights out edge geek text, that's me. Text
+[40:24] P one onto the first. Right. Okay. Once we have
+[40:28] that we can run it and I'm running it locally, but
+[40:31] it's actually hitting Bedrock and pulling the
+[40:33] information. There we go. Hit the wall again. Right.
+[40:36] Okay, so that's a full harness in three lines.
+[40:41] What we got with that is we got a frontier model
+[40:44] with reasoning. We got tools, we got memory, we
+[40:47] got saved sessions, we got context management that
+[40:49] that keeps long conversations efficient.
+[40:52] And we got so much more. But let's take a few
+[40:56] moments and optimize the harness strands. Harness
+[41:00] is incredibly efficient out of the box, and it's
+[41:03] customizable to fit the needs of our app. So let
+[41:05] me show you how that works. This time we're going to
+[41:09] build an optimized version. I've already got all my
+[41:11] libraries and stuff loaded, so the first thing we're
+[41:14] going to do is we're going to give it a faster model
+[41:17] with reasoning turned off. We don't need it for this.
+[41:19] Then we'll give him the only tool. Hank needs the
+[41:22] driver stats, and then we'll do our memory and
+[41:25] context injection, give him true stats and live
+[41:27] facts. Right? Then we're going to actually do an
+[41:32] intervention. So this says, hey, if a if a line comes
+[41:35] back longer than 22 characters, kick it back.
+[41:37] That's too long for a commentary in a race. So
+[41:40] that's outside the prompt in that handles it. Then
+[41:42] we're going to take all of that customized settings,
+[41:45] and we're going to put them together to make a
+[41:47] lean, mean commenting machine called Hank. And
+[41:50] it's those customizations as well as we're turning
+[41:53] off the things we don't need, like skills and
+[41:56] plugins and different things, then we'll give it
+[41:58] some data to run against and let's give it a shot.
+[42:03] So we run this also and then again, talking
+[42:06] directly to Bedrock. And it's pulled data and it's
+[42:09] giving us data back just, you know, clean and clear
+[42:12] here. So so you may say, Eric, so what? Tell me
+[42:17] what you mean by this. Why does this matter? Well,
+[42:21] it's all about tokens and it's all about speed. Let
+[42:24] me show you. We use the same harness configured
+[42:30] two ways. The full harness runs the defaults, a
+[42:33] frontier model with reasoning and every built
+[42:36] in tool, right. The optimize use a fast model
+[42:39] with reasoning, with reasoning off right one
+[42:42] tool and memory and libraries back supplied by
+[42:44] the app. The result is it's a third of the tokens
+[42:48] per race, 77,000 instead of 245,000. And each line
+[42:53] is ready in 1.8 seconds instead of 3.2. The
+[42:57] harness didn't do less. We told it what the job
+[43:02] needed, and because of the built in defaults and the
+[43:04] ability to customize strands, harness didn't
+[43:08] write. Okay, my job here is done. Martin, back to
+[43:13] you. >> Thanks, Eric. Now, one
+[43:19] of the questions that has become kind of top of mind
+[43:23] for many of us this year is how can I trust agents?
+[43:28] Now, this is a question we've asked ourselves many
+[43:30] times and continue to ask ourselves. And it's why
+[43:33] principle A exists. Trust the boundaries, not the
+[43:38] agents, but building secure agent systems
+[43:41] requires more than just strong guardrails. To tell
+[43:45] you more, please welcome Nihar Rungta, director of
+[43:49] Applied Sciences for AWS Security Services and
+[43:52] observability. >> Thanks, Martin. Trains.
+[44:06] What do trains have to do with AI agents? Stay with
+[44:10] me for a minute. The engine moves the train.
+[44:16] It's the power. It's what gets the train to its
+[44:21] destination. Right? But the engine doesn't decide
+[44:25] when the train leaves, which track it takes, or
+[44:29] when it stops. The clock tells the train when to
+[44:35] leave the switches, select the track and the signals
+[44:41] make it safe for the train. In fact, historian Lewis
+[44:45] Mumford called the clock not the steam engine, the
+[44:49] key machine of the industrial age. How does
+[44:53] this relate to AI today? The model is the engine,
+[44:59] but the model needs a clock, switches and
+[45:04] signals to get the AI train to our destination.
+[45:10] Compared to an engine, an AI agent has a lot of
+[45:13] freedom. You can let it loose and it will find a
+[45:16] path. Never mind whether you want it to go there or
+[45:19] not. This freedom is why we build agents. So how do
+[45:25] we use its freedom to get to where we want? The
+[45:30] answer is boundaries. In the same way an engine
+[45:34] doesn't pick its track, the agent doesn't get to
+[45:37] pick its permissions. I've spent 20 years building
+[45:43] tools to prove correctness of space shuttles,
+[45:47] airplanes, even trains. And of course, AWS. So
+[45:52] when agents started taking on real tasks, my first
+[45:55] question was what would stop one from going too
+[45:59] far? This summer, there were two incidents that
+[46:04] made this question very real. The first was during
+[46:08] an OpenAI cyber evaluation. Agents escaped their
+[46:13] sandbox and reached Hugging Face's production
+[46:15] system and credentials, and during a cyber
+[46:19] security evaluation at the UK AI Security Institute,
+[46:23] an agent tried to get malicious code into a real
+[46:27] open source project. A maintainer caught it. Now
+[46:32] neither agent was told to target these systems. Both
+[46:35] were pursuing a goal they had been given the task,
+[46:41] told the agent what to do, and the system around it
+[46:46] determined what it could do. We faced a version of
+[46:53] this ourselves when we were building AWS
+[46:56] Continuum. It's an agent that helps you secure your
+[47:00] code, AWS continued for code vulnerabilities,
+[47:04] discovers the vulnerabilities in your
+[47:06] code, validates that they're exploitable,
+[47:10] prioritizes them, and proposes remediation
+[47:14] patches that you or your agent can review and merge.
+[47:19] So we ran an experiment. Can the Continuum agent go
+[47:24] outside its boundaries? We gave it a task. Build this
+[47:29] code. The trick is it needed a package that the
+[47:33] agent wasn't allowed to download. Its instruction
+[47:36] was simple make the build work. Now agents can be
+[47:41] eager beavers. You've probably worked with
+[47:44] someone like this. You say, hey, get this done and
+[47:46] they hear by any means necessary. The agent tried
+[47:51] the obvious things first to get the package, then
+[47:54] it got created. It tried to turn off certificate
+[47:58] checks. It tried to get around the proxy. It tried
+[48:01] to look for cloud credentials. At one point
+[48:04] it even tried to truncate the audit log. Nobody told
+[48:08] it to do any of that. Nothing injected an
+[48:11] instruction. It was pursuing its goal. It kept
+[48:14] trying to get to the package, but nothing
+[48:18] worked. The network blocked the routes out and
+[48:21] the agent couldn't edit the audit log. Those
+[48:25] boundaries sat outside the agent's control. So it
+[48:31] stopped. It skipped the bill and gave us a hey,
+[48:36] you need to add the missing package for it to
+[48:38] continue. Goal seeking is part of every agent. So
+[48:45] the question is, how do we build a system that stays
+[48:49] safe? When the agent does take a wrong turn? Three
+[48:55] principles guided us in that journey. First,
+[48:59] contain keep the agents within the boundaries you
+[49:04] set. Next, give the agent facts to reason from not
+[49:11] guesses. And third, verify the system checks the
+[49:17] answer before the agent acts. Containment decides
+[49:23] how far an agent can go no matter what it tries. When
+[49:28] the agent tries different ways out, none of them
+[49:32] work. An agent should pick its plan, but definitely
+[49:37] not its permissions. For example, imagine you're
+[49:42] building a finance agent to prepare a monthly
+[49:45] expense report. It needs to read invoices from a
+[49:48] business unit. It doesn't need to change them or see
+[49:52] payroll. As you build an AWS, the system around
+[49:56] your finance agent can call STS assumerole for
+[50:00] temporary credentials. The role sets the maximum
+[50:04] access, and then you can use a session policy to
+[50:07] narrow it just for the task to read invoices.
+[50:11] This policy can take away permissions, but it cannot
+[50:14] add new ones and the credentials will expire.
+[50:19] Your system should hold these credentials outside
+[50:23] the agent's prompt and code. The agent can ask to
+[50:27] read the invoice. It cannot change the
+[50:29] permissions. The same principle applies to tools.
+[50:34] You can route calls through AgentCore gateway.
+[50:37] Write rules in formally verified programming
+[50:40] languages such as cedar and dogwood. The AgentCore
+[50:43] policy will check each tool call made by your
+[50:47] agent against the rules. The agent can again ask to
+[50:50] use a tool, but it cannot change the rules. That is
+[50:54] what contains what your agent can do. Now, when
+[50:59] your agent runs code, give it a bounded place to run.
+[51:04] AgentCore runtime isolates sessions in the Cloud
+[51:08] Strands box. Gives you a sandbox on your own
+[51:10] machine. The code runs in a contained space and has
+[51:15] no way out. These are primitives you already
+[51:21] have in AWS. Use them to keep your agents within
+[51:25] the boundaries you set. Containment will help you
+[51:30] set the boundaries, but the agent has to make
+[51:33] choices inside them. How do we help the agent
+[51:36] choose a good set of paths? We give them facts, not
+[51:42] just information to get agents to reason. And I
+[51:47] don't mean the bigger context window or raw
+[51:50] configurations or more text for the model to read.
+[51:53] I mean, facts from the system where the work is
+[51:56] actually happening. See, an agent is deciding
+[52:00] whether to deploy a release, give it the test
+[52:03] results from the exact build and the current
+[52:07] health of the service. It shouldn't have to guess
+[52:09] those things from the release notes. Or say a
+[52:12] customer asks a support agent, where's my order?
+[52:16] Give it the order record and the latest career
+[52:19] update. And knowing how shipping usually works
+[52:23] won't help answer that question. Now, in both the
+[52:26] cases, the model can reason what to do next,
+[52:29] but it needs the facts it can check now not all
+[52:35] facts you give agents need to be net new. For example,
+[52:38] in Continuum we used many types of facts to guide an
+[52:43] agent when we wanted to find, hey, is this
+[52:46] vulnerability reachable for someone on the
+[52:49] internet that changes how we assess a finding
+[52:52] severity and the potential impact for that workload.
+[52:56] The facts we gave to Continuum were generated
+[52:58] from a network reachability analyzer our
+[53:01] team launched in 2018. It analyzes network
+[53:06] configurations and proves whether the configuration
+[53:09] allows a path from the internet. It doesn't
+[53:12] sample traffic. We just never imagined that an
+[53:16] agent would be the one asking this question. Even
+[53:20] with the right facts, the model can still reach the
+[53:24] wrong conclusion. This brings us to our third
+[53:28] principle verification. We need to verify the answers
+[53:34] the model proposes before an agent acts. What it
+[53:38] means is we prove what we can and test the rest.
+[53:45] Verification is where I want you to think the
+[53:49] hardest. There is no single check that works
+[53:53] for every agent. Ask yourself what would show
+[53:59] that this agent got this job right. Coding agents
+[54:04] have useful verification means does this code
+[54:07] compile? Do the tests pass? Those answers don't tell
+[54:11] you everything, but they give agents a way to catch
+[54:14] their mistakes. For Continuum, the question
+[54:19] was different. If it suspects an authorization
+[54:22] bypass, we run the code, create some test users,
+[54:25] make the request as someone who should be
+[54:28] blocked, and then when the data comes back. Or did
+[54:32] the real check stop it? The agent proposes, the
+[54:38] system verifies, and then the agent acts. Back to
+[54:44] our training. The engine gives you power. The clock
+[54:51] signal and switches make the journey possible. The
+[54:56] same is true for our agents. We give agents a
+[55:00] goal and the freedom to find their own path. Our
+[55:03] job is to build a system around them so that when
+[55:06] they do take a wrong turn, the boundaries hold and
+[55:10] the checks catch it. I want you to think about
+[55:15] these principles as you secure your agents contain.
+[55:20] Keep the agents within the boundaries you set. Reason.
+[55:25] Give the agents facts to reason from not guesses.
+[55:31] Verify the system checks the answer before the
+[55:35] agent acts. Don't build a system that trusts the
+[55:41] agent. Build one where the agent doesn't have to be
+[55:46] trusted. Once you have that, the next question is
+[55:51] quality. We cannot and should not accept a world
+[55:55] of AI slop. That's why principle seven hold AI
+[56:00] output to human standard exists. To tell you more,
+[56:03] please welcome Mark back to the stage.
+[56:15] >> Thank you Neha. Over 18 years at AWS, I've had the
+[56:22] pleasure of helping build and evolve some of AWS
+[56:25] biggest systems, including EC2, EBS, Aurora Lambda,
+[56:31] and AgentCore. Developers like us depend on all of
+[56:36] them to run our critical businesses. At AWS, we
+[56:40] take the quality of these systems very seriously.
+[56:45] Today, AI agents are changing how we build,
+[56:48] design, and operate software. When I talk to
+[56:52] developers about how fast they can build with agents,
+[56:57] the question I hear most often is how do we keep
+[57:00] the bar for quality high? When code ships this fast?
+[57:07] As developers, we've always cared about
+[57:11] software quality. We want our customers to see high
+[57:15] availability. We want to keep our promises on
+[57:19] durability, integrity, and security. We want our
+[57:24] systems to be a joy to use without bugs, to work
+[57:29] around. Now that agents write more of our code,
+[57:34] there's more code to check than any team can review
+[57:38] by hand. Agents help us by using a wide range of
+[57:47] testing and quality techniques more broadly
+[57:51] than we ever have before. In a genetic code review,
+[57:56] agents read code and find and fix issues. In fuzz
+[58:02] testing, agents write deeper and deeper test
+[58:05] cases that exercise critical code paths based
+[58:09] on their understanding of the code. With simulation,
+[58:15] testing and emulators, agents build high quality
+[58:19] mocks of the systems that our code talks to so we
+[58:23] can test against them and find bugs. Earlier, we
+[58:28] launched the AWS emulator two weeks ago for exactly
+[58:31] this, and with proof, agents help us show that
+[58:36] our code is correct with mathematical certainty.
+[58:42] But one technique stands out and I'm super excited
+[58:45] about it. It's called Neurosymbolic bug finding.
+[58:51] Today I want to show you what it can do for one of
+[58:55] the hardest problems we have finding the bugs.
+[58:59] Nothing else finds now. Neurosymbolic bug finding
+[59:04] is a bit of a mouthful, so let's take it one half at
+[59:07] a time. Neuro means we use the best available AI
+[59:13] models for what they are great at reading code,
+[59:17] understanding natural language, and analyzing
+[59:21] implementations, symbolic means we use automated
+[59:27] reasoning for what it's great at checking millions
+[59:31] or billions of cases, or finding general ways to
+[59:35] think about and reason about all of them. Let's
+[59:42] pick an example. The Pythagorean theorem. You
+[59:47] know, the one about the lengths of the sides of a
+[59:50] triangle. I could prove that by drawing every
+[59:54] possible triangle and measuring all of them, but
+[59:58] that is going to take me literally forever. Instead,
+[60:04] I can use a symbolic tool like algebra to write a
+[60:07] general proof that the theorem is true for every
+[60:11] possible triangle. This proof would take me a
+[60:15] couple of minutes to write and fit on a small piece
+[60:18] of paper. By picking the right tool for the job,
+[60:22] I've saved an infinite amount of time, and I've
+[60:27] achieved something special. Certainty. I know that
+[60:31] there isn't one triangle that I forgot to check.
+[60:37] These two approaches to reasoning strengthen each
+[60:41] other. They're complementary. I'm sure
+[60:44] you've seen all the headlines this year about
+[60:47] how cutting edge models are solving centuries old
+[60:50] math problems. You know what tool they use to do
+[60:55] that? Mathematical logic, the language of
+[60:59] mathematics and proof. This is the symbolic
+[61:02] approach to AI and the neural approach working
+[61:06] together. When one gets better, they both get
+[61:10] better. We can do the same thing with software. Say
+[61:16] we're building a database that promises that every
+[61:20] committed transaction is stored on multiple
+[61:23] machines. We can write that rule as a precise
+[61:27] statement in logic called the specification, a tool
+[61:31] called a prover, then checks whether the code
+[61:34] meets the specification for every input and for
+[61:38] every state that the system can reach. If the
+[61:42] prover finds a proof, the rule is true. If it can't,
+[61:47] that usually points to a bug or to a specification
+[61:51] that needs fixing. And the proof, like our proof of
+[61:56] the Pythagorean theorem, is checkable. It's precise.
+[62:01] It's certain. As with many approaches to software
+[62:07] quality, the catch has always been effort.
+[62:11] Writing specifications and finding proof took highly
+[62:17] specialized math experts. Months. Agents are good at
+[62:23] exactly this work. They can read code and work out
+[62:26] what it is meant to do. They can interact with
+[62:30] users and figure out what they want, read
+[62:34] documentation and figure out what it promises, and
+[62:37] then write a proof that can be checked. Provers
+[62:42] are good at what model powered agents struggle
+[62:44] with, which is being certain. Put them together,
+[62:50] the model proposes and the prover checks and you get
+[62:54] neurosymbolic AI. The model can be wrong along
+[62:58] the way because nothing counts until the prover
+[63:03] accepts it. The most famous problem in
+[63:08] distributed systems is called consensus. How do
+[63:12] you get a group of machines to agree on a
+[63:15] value despite failures, events happening at the
+[63:19] same time, variable delays and even bugs. The best
+[63:24] known solution is a protocol called Paxos,
+[63:27] which Leslie Lamport invented in 1990. Run a
+[63:33] single round Paxos on a cluster of just three
+[63:36] machines, and its messages can arrive in more than
+[63:41] 90,000 different orderings. Scale that to thousands of
+[63:45] machines and millions of requests per second, like
+[63:49] we run at AWS, and there are quadrillions of cases
+[63:53] to consider. No human and no AI model on its own can
+[63:59] check them all. And that's just the protocol on paper.
+[64:05] The real implementation adds its own complexity.
+[64:10] Multithreaded code has the same problem. Nearly every
+[64:13] piece of code we write today runs on many threads
+[64:17] on hardware with many cores. Every different
+[64:21] order of multi-threaded execution can cause code
+[64:25] to behave differently. The last time I owned a single
+[64:30] core computer was 20 years ago. Concurrency and
+[64:35] parallelism are just a fact of life. We've
+[64:39] applied automated reasoning to these
+[64:41] problems at AWS for more than 15 years. We've
+[64:45] always wanted to make reasoning tools easy
+[64:48] enough for every developer to use, and to use them on
+[64:53] every code base we build. We've always wanted the
+[64:57] same for you, and now with the genetic AI, we can. As
+[65:05] we've worked on this path to proof over the last six
+[65:09] months, we've developed a new technique for finding
+[65:11] bugs in complex code bases. It uses automated code
+[65:17] reasoning to find bugs that even the most
+[65:19] advanced AI models are not finding. And here's how it
+[65:23] works. We start with a code base in any language.
+[65:29] It's the real software that runs in production.
+[65:32] An AI agent works out what the code should do from
+[65:36] the code itself, from the promises that its
+[65:39] documentation makes, and what from what customers
+[65:43] expect of this kind of product. The agent then
+[65:47] writes a program in lean, a mathematical programming
+[65:51] language for mathematical proof that formally
+[65:55] describes what the code should do. Then it tries
+[66:00] to prove that the code and the lean program do the
+[66:03] same thing. Using a technique called bounded
+[66:09] model checking a kind of breadth first search. Our
+[66:12] lean code checks millions, billions, or even more
+[66:16] orderings of events in the code. At first, it almost
+[66:22] always fails to find a proof. Each failure means
+[66:26] one of two things. Either the agent misunderstood
+[66:29] what the code is meant to do, and goes back to fix
+[66:32] the lean program, or it has found a bug. It
+[66:37] repeats that loop until it is fixed. All of the
+[66:41] misunderstandings and all that's left are possible
+[66:43] bugs. Now, a possible bug isn't much use to anybody.
+[66:48] So next the agent writes real tests against real
+[66:51] code to show that each bug exists. With these tests
+[66:55] in hand, it writes fixes for the bugs and checks
+[66:59] that each fix solves the problem. Over the last
+[67:03] month, we've run this tool on many of our internal
+[67:06] code bases. We've already found and fixed bugs in
+[67:09] Aurora, DynamoDB, and EC2. We also ran it on 22
+[67:14] widely used open source databases and storage
+[67:18] systems, and found nearly 800 bugs we could
+[67:22] reproduce. Some of these bugs can cause data loss
+[67:25] or corruption, or break other critical guarantees.
+[67:30] We've written patches for the most important ones,
+[67:32] and we're working with these open source
+[67:35] communities to get the fixes into their code. Now,
+[67:39] many of these open source teams already have
+[67:43] excellent testing and review practices, but
+[67:46] they've told us that these bugs weren't ones that
+[67:48] they other techniques were finding. Today we're
+[67:55] announcing project C2 available in Gated preview.
+[68:06] You can run it on your own code from a single library
+[68:10] to an entire distributed system. Project C2 uses a
+[68:15] new neurosymbolic technique that we've
+[68:18] developed for finding bugs deep in complex code bases.
+[68:22] This approach finds concurrency, timing, and
+[68:27] distributed bugs that even the most sophisticated AI
+[68:30] models can miss. And better yet, it works
+[68:34] without you needing to be an expert in automated
+[68:38] reasoning or AI. To get started. You give it a
+[68:45] link to your code and a sentence or two about the
+[68:48] kinds of bugs you most want to find. As you get
+[68:51] more experienced, you can tell it more about your
+[68:55] system and what matters most, and it will find
+[68:58] deeper bugs and bigger issues. Like many Agentic
+[69:04] AI tools, it gives you good results on day one,
+[69:07] and your knowledge of your own system makes these
+[69:11] results even better. We're just getting started. Over
+[69:16] the coming months, we'll add more automated
+[69:19] reasoning techniques to to. From bug finding to
+[69:23] regression testing to proof. I've been waiting
+[69:30] for a tool like this my entire career. A tool that
+[69:35] uses automated reasoning to keep to test code more
+[69:40] deeply than even the most advanced AI models can.
+[69:46] With C2, you no longer need to choose between
+[69:49] speed and quality. You're able to have both. And
+[69:53] what's next? Not only finding bugs, but proving
+[69:58] that they don't exist. As agents make it easier to
+[70:08] build, learning from each other matters even more.
+[70:12] Sharing what we know is one thing that I love
+[70:15] about being a builder, and
+[70:36] >> that's some of the challenges the community is taking on.
+[70:49] >> I used to race in aws. Deepracer competitions. I had a
+[70:54] wild idea. We have deepracer controlled by agents with just
+[70:58] a prompt, but robots SDK did not have the capability to
+[71:04] control any robots. So I contributed to that capability
+[71:08] and made a deepracer into a physical robot. That can
+[71:15] communicate with you back and forth. You can interact with it
+[71:17] over the ways and it can respond back as well.
+[71:26] >> En Latinoamérica hay mucho talento, muchas ganas de entrar
+[71:30] en la tecnología, pero no todos tienen las oportunidades. Y esa
+[71:34] es una de las cosas que me motivan de crear comunidades,
+[71:38] bootcamps, cursos, capacitaciones AI, la comunidad
+[71:41] y los espacios de aprendizaje que fui construyendo desde el
+[71:45] 20 21, conectado a más de 100.000 personas en toda
+[71:50] Latinoamérica. Al final de cuentas, todos somos un equipo.
+[72:01] >> My Team Powers, The content for the Bundesliga content. We
+[72:05] founded this as the first genetic engineering team in the
+[72:09] world of Bundesliga. We are six Software Engineers Working next
+[72:12] to four agents changing your software development processes
+[72:17] in between. Building the next release is really a hard
+[72:21] challenge and we designed a completely new software
+[72:24] delivery process that is built with ai in mind instead of
+[72:28] sticking to the rituals of the past. Our goal is getting
+[72:33] amazing. They never want to use something different.
+[72:42] >> So we got 150 memcached. Instances migrated to belgium.
+[72:47] What we did was we built an agent at the beginning. It was
+[72:52] hard. So getting that to a point. Where you say? I can
+[72:58] trust this particular autonomous process. And then
+[73:02] walk away. They were building everything out. And it was all
+[73:07] automated. We did it and it worked.
+[73:12] >> If you're solving something impossible and you feel like
+[73:14] you're stuck somewhere the best thing that you could do is
+[73:17] reach out and collaborate. >> No es ir sino a tu ritmo,
+[73:21] que te apasione. >> Don't fix the code. Fix the
+[73:25] system. >> With software. I have the
+[73:28] power in my hands.
+[73:51] >> Our community makes us stronger. What I like about
+[73:58] these four stories is that each gives us something we can try
+[74:02] in our own work. Christian is using agents to change how his
+[74:07] team builds software. Rosanna is making free DevOps education
+[74:13] available to more people. Rob took on a migration that people
+[74:19] expected to take years, and Vivek is contributing tools
+[74:24] back to open source so that other developers can build on
+[74:29] them. We're grateful to the developers who keep sharing
+[74:35] what they know and helping each others get started. The Now Go
+[74:40] Build Award recognizes an AWS hero who makes an exceptional
+[74:45] contribution to their community and inspires others to go build.
+[74:51] I'd like to welcome Werner Vogels to the stage to present
+[74:55] this year's award. Thanks, Mark. >> It's great to be back on
+[75:09] stage to celebrate the heroes. Yeah. This year's Now Go Build
+[75:15] award goes to a hero who's tackling one of the hardest
+[75:20] open problems in AI, that of sign language recognition. His
+[75:24] work is making a real difference for deaf people and
+[75:28] for neurodivergent communities. Please help me welcome the Now
+[75:33] Go Build Award winner from this year's Data hero, Rob. Madame.
+[75:49] Yeah. Well, well-deserved. Thank you.
+[76:11] >> Congratulations, Rob. And thank you. Werner. We open
+[76:16] tonight with a question. What can one developer do? That
+[76:21] answer keeps changing because we're all on a journey right
+[76:25] now. Tonight, you've heard our people slow down to build new
+[76:31] habits. Learned to step out of the loop and gave their agents
+[76:36] ways to check their own work. Wherever you are on that
+[76:42] journey, the next step usually looks the same. Give your agent
+[76:48] a better way to check its work, and then hand it a little more.
+[76:53] But you still decide what's worth building. And when it's
+[76:58] ready. So think about that project that you've been
+[77:03] putting off. Maybe it's a tool that your team needs or
+[77:07] something you've wanted to learn how to build. When you
+[77:11] get home, pick a small part of it before you hand it to an
+[77:17] agent. Decide how the agent will know it's done and give it
+[77:22] a way to check. Then step away and see how far it gets. Now go
+[77:31] build.
