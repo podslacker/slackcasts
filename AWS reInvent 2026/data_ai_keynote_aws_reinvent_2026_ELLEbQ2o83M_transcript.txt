@@ -1,0 +1,2343 @@
+﻿[30:50] Please welcome the vice president of
+[30:52] Agentic AI and emerging technologies at
+[30:55] AWS, Dr. Swami Siva Subramanian.
+[31:09] Hello everyone and good morning
+[31:12] builders. It is really great to see you
+[31:14] all today.
+[31:17] I'll start off by saying agents are
+[31:19] changing fundamentally the way we live
+[31:22] and the way we work. It almost seems
+[31:25] like every day we can see all these
+[31:28] amazing new headlines that redefine what
+[31:31] is the art of possible
+[31:34] and we see it with our customers too. In
+[31:36] fact, Entity Doobo is using agents to
+[31:39] deploy its 5G networks 80% faster. The
+[31:43] PGA Tour is riding tournament coverage
+[31:46] up to 10x faster. And UC San Diego
+[31:49] Health is answering patient calls with
+[31:52] agents and saving up to 630 hours, staff
+[31:56] hours a week. These are amazing results.
+[32:00] But achieving these kind of results
+[32:03] isn't always easy. In fact, it is
+[32:05] actually not typical. You keep hearing
+[32:08] every organization
+[32:10] should have millions of agents running
+[32:13] around in their company and you are
+[32:15] wondering saying like why the hell am I
+[32:17] not seeing it in my own company. I will
+[32:20] start off by making sure you know that
+[32:23] if you find it hard to get meaningful
+[32:25] results from your agents in production,
+[32:28] it's not just you.
+[32:32] Even though every talk and every launch
+[32:34] post makes it look effortless,
+[32:37] I attribute it to what you see is the
+[32:40] Instagram version of AI, everyone else
+[32:42] is posting the highlight reel, the
+[32:45] beautiful house, the amazing vacation
+[32:47] they took, the agent that shipped itself
+[32:50] on the first try,
+[32:52] but you are living in reality. The agent
+[32:56] that was perfect in the demo stopped
+[32:58] working when you started feeding real
+[33:00] data. the agent that is stuck in
+[33:02] security review because you can't still
+[33:05] figure out what is the right trust model
+[33:07] and that is the real version almost
+[33:10] everyone is living.
+[33:14] So Gartner surveyed more than 2,000 CIOS
+[33:17] and executives around the world and
+[33:19] these companies have roughly quadrupled
+[33:22] their AI use cases.
+[33:25] But the interesting fact is that the
+[33:27] success rates have not moved at all and
+[33:30] we know the struggle because we actually
+[33:33] have went through this and saw what it
+[33:36] took to get these agents running in
+[33:38] production scale to have massive impact.
+[33:42] Let me start with sharing a few stories.
+[33:46] Internally, one Amazon stores team built
+[33:49] an agent for recurring jobs like
+[33:51] triaging tickets uh that are coming in
+[33:54] or posting a morning sprint recap. In
+[33:56] fact, it works so well that more than
+[33:59] 2,700 teams across the company have
+[34:02] started adopting it.
+[34:05] And then you have users that have
+[34:07] delegated more than 140 million task to
+[34:10] AWS quick in 2026 alone. AWS transform
+[34:15] our modernization service has saved
+[34:18] customers the equivalent of,674
+[34:22] years
+[34:24] and Kira
+[34:26] has handled nearly 8 billion model
+[34:29] requests and across all these patterns
+[34:33] one lesson keeps surfacing.
+[34:36] Agents are built on data. The ones that
+[34:40] make it are those that are built on the
+[34:43] right data infrastructure. And having
+[34:46] this right flywheel between your data
+[34:48] infrastructure and your agents is
+[34:52] absolutely crucial for you to be able to
+[34:55] break out of the PC jail to get to
+[34:58] production.
+[35:00] So let's start from the basics. How do
+[35:03] you build an agent? You typically start
+[35:05] with a model and a harness and then you
+[35:08] start giving it tools and then you give
+[35:10] it a purpose and then of course you wire
+[35:13] it up with your data, a whole lot of it
+[35:16] and you end up actually letting the
+[35:18] agent run its loop. You let it reason,
+[35:20] you let it act, you let it check until
+[35:24] the goal is done. It's really as simple
+[35:26] as that.
+[35:29] Yesterday, Matt walked you through a lot
+[35:32] of that yesterday.
+[35:34] the harnesses, the tools, the models,
+[35:37] and the right AI infrastructure that you
+[35:40] need to make this all easier to run and
+[35:44] easier to build and actually make it
+[35:47] safe and secure. In fact, I always joke
+[35:51] saying like models and harnesses are
+[35:53] like the firstborn child in the family.
+[35:56] They get all the attention, but they
+[35:59] always are the darling of the family.
+[36:01] But then data is like the second child
+[36:04] in the family. Nobody notices them that
+[36:06] they are around until the first child
+[36:08] moves on to go to the college. So for I
+[36:12] know the feeling because I'm a second
+[36:14] child too.
+[36:17] So today I want to talk about the unsung
+[36:20] hero of AI data infrastructure.
+[36:24] It's behind every agent that drives
+[36:27] results in production.
+[36:30] Agents are putting more demand on your
+[36:32] data infrastructure than ever. And the
+[36:35] systems where our data lives were
+[36:38] designed for people. Agents always do
+[36:41] what people do. Except one big
+[36:44] difference. They do it at machine speed.
+[36:47] If your data infrastructure can't keep
+[36:49] up, it becomes the bottleneck for
+[36:52] everything you build with agents.
+[36:55] This is a major shift, a time where you
+[36:59] need to step back and challenge your
+[37:01] fundamental assumptions.
+[37:04] And in fact, we have seen these kind of
+[37:06] shifts before.
+[37:10] Now, let me take you back to 2009. I was
+[37:13] a newly minted principal engineer in
+[37:15] Amazon. I came right after building our
+[37:17] ALF paxo service and cloudfront. And
+[37:21] then I was tasked to actually join the
+[37:23] database team because I knew a thing or
+[37:25] two about database uh having built uh
+[37:27] being part of Dynamos. And uh Warner
+[37:30] sent me to work with VP of databases uh
+[37:34] who just joined at Raji Gilabani one of
+[37:36] the greatest mentors and managers I had
+[37:39] the fortune of working with. So Raju was
+[37:42] tasked with forming the right strategy
+[37:44] for database services for the cloud or
+[37:48] AWS. And we started brainstorming and uh
+[37:52] he asked one simple question which was
+[37:55] actually so perceptive which is like
+[37:58] forget what databases are today. If you
+[38:00] were to design from scratch what
+[38:03] databases should look like given a world
+[38:05] where cloud exists, how would you go
+[38:07] about it? This question
+[38:10] literally made me stop and challenge
+[38:13] everything what we did. So at that time
+[38:17] every databases were built for a sing
+[38:20] single box. You typically scale it by
+[38:22] buying a bigger machine. You plan
+[38:24] capacity ahead months in advance and
+[38:27] your availability is only as good as
+[38:30] actually your server and you design and
+[38:32] orchestrate all this failover and
+[38:34] whatnot.
+[38:36] And of course the cloud broke all these
+[38:38] assumptions. Scale and elasticity became
+[38:42] the minimum requirement.
+[38:45] So Raju, myself and few of us started
+[38:48] brainstorming and we wrote up a
+[38:50] six-pager. This six-pager laid out the
+[38:53] foundation for what you all now know as
+[38:56] Dynamob, Aurora, Elasticash and many
+[38:59] many others uh and whatnot.
+[39:08] And in fact we ended up building Dynamo
+[39:10] DB as the first project that uh came out
+[39:12] of this six pager which threw out all
+[39:15] the forward constraints and assumptions
+[39:17] that were holding back databases. And in
+[39:20] fact now Dynamob scales up to billion
+[39:23] requests per second. That is impressive
+[39:26] and I would have never imagined at that
+[39:28] time when I was writing that six pager
+[39:31] and then of course this was a massive
+[39:33] shift and this is what it taught me that
+[39:37] when the ground moves beneath you doing
+[39:40] a better job of what you did yesterday
+[39:43] simply doesn't cut it. The people who
+[39:46] came out ahead embrace the shift. They
+[39:49] are willing to challenge the assumptions
+[39:52] that everyone else is still building on.
+[39:56] So to embrace this shift, we must ask
+[39:58] ourselves again in a world of agents,
+[40:01] what should the right data foundation
+[40:03] look like?
+[40:06] We will address that very question today
+[40:08] across three dimensions. Databases,
+[40:12] analytics, and context.
+[40:20] So let me start with where I started
+[40:23] databases.
+[40:26] Think back to when we built Aurora.
+[40:29] With Aurora, we challenged the very
+[40:31] assumption that a relational database
+[40:34] had to fit in a single box and you got
+[40:37] room to grow without ever having to
+[40:40] start over and rearchitect.
+[40:43] Now the ground is shifting again for
+[40:45] relational databases and I see it first
+[40:48] in my own teams. Agents are the ones
+[40:50] that are building applications and the
+[40:53] databases behind them are actually
+[40:57] faster. They are holding them back and
+[41:00] simply cannot keep up with as fast as
+[41:02] these agents can go.
+[41:05] Now let me take a look at one of my own
+[41:07] teams. They average something like 112
+[41:10] commits an hour. At that pace, every
+[41:14] agent needs a database all the time and
+[41:17] the old ways of getting one simply
+[41:20] cannot keep up.
+[41:22] So to meet these new demands, we are
+[41:25] making Aurora agent ready.
+[41:29] Now take a look at this space of how my
+[41:32] team is operating and you end up needing
+[41:36] three things from a database. They need
+[41:38] to experiment. Every new idea that they
+[41:41] are experimenting needs its own copy of
+[41:44] real data right away. They need to build
+[41:48] hundreds of ideas become applications
+[41:51] and features. And each one needs a
+[41:54] database without a cluster of its own.
+[41:56] and they need that data to converge. The
+[41:59] line between what is a database and what
+[42:02] is an analytics is blurring rapidly and
+[42:06] ideally you want the agents to see all
+[42:08] the data so that the next agent can see
+[42:12] both without having to do all this
+[42:14] pattern matching.
+[42:16] Now let me start with experimentation.
+[42:21] Imagine if I told my team that is moving
+[42:24] at this break neck speed of 100 plus
+[42:26] commits an hour saying like hey for you
+[42:29] to make something like a schema change
+[42:32] first hold on wait back cut a ticket and
+[42:36] wait for your DBAs to approve it and
+[42:38] then let them copy and do a restore and
+[42:42] scrub all the PII and you end up waiting
+[42:45] for a week. I can tell you that my
+[42:48] distinguished engineers will throw
+[42:50] something at me.
+[42:53] So that leaves me with two bad options.
+[42:56] Wait for weeks of real data or use a
+[43:00] shared test database where every schema
+[43:02] change breaks someone else's work. I
+[43:06] always say you should never have to
+[43:07] choose between two real data and speed.
+[43:11] There is a better way.
+[43:14] That's why I'm excited to announce the
+[43:16] preview of database branching for Aurora
+[43:19] Postgress SQL.
+[43:26] This new capability gives each agent its
+[43:29] own isolated version of your production
+[43:31] database to test its changes without
+[43:34] ever impacting your production
+[43:36] environment. agents can really work in
+[43:39] parallel on current production data and
+[43:42] schema without breaking each other's
+[43:44] test.
+[43:46] Here is how it works. You actually
+[43:49] create a branch just like you're
+[43:50] branching your code in GitHub. It keeps
+[43:53] the parents cluster settings and network
+[43:55] settings and applies dynamic data
+[43:58] masking. So sensitive and confidential
+[44:01] data stays masked with no data to move.
+[44:06] Compute scales up when the tests are
+[44:09] running and scales backs down and goes
+[44:11] to when it goes to IDA and you can
+[44:14] connect branching to your GitHub actions
+[44:16] or AWS code pipeline. So when you open a
+[44:19] pull request in a branch and when you
+[44:22] finish the work it gets deleted.
+[44:26] Now you can experiment your with
+[44:28] database changes along with your code
+[44:31] changes on real production data using
+[44:34] your existing review and deployment
+[44:36] processes. This makes AI agents ready
+[44:39] for brownfield development. With
+[44:42] branching you spend less time setting up
+[44:44] your experiments and more time learning
+[44:47] from them.
+[44:49] Next, a team that is shipping 100 comets
+[44:53] an hour spins up a lot of databases for
+[44:56] all their experiments.
+[44:59] Most of these databases typically stay
+[45:01] small and they sit idle for most of the
+[45:04] day. Give each one a dedicated cluster
+[45:07] and your cost grows faster than actually
+[45:10] its usage.
+[45:11] But of course, you can go the other way
+[45:13] and pack all of them into one shared
+[45:16] cluster and then you lose the
+[45:18] flexibility. If you do this, you can't
+[45:20] encrypt, you can't restore or move each
+[45:23] database to its own. Again, you cannot
+[45:27] choose between two bad choices. There is
+[45:30] a better way. I'm excited to announce
+[45:33] the preview of data groups for Amazon
+[45:35] Aurora.
+[45:41] Each experiment gets its own data group
+[45:43] and you can pack thousands of data
+[45:45] groups inside a single cluster and you
+[45:48] manage them as a unit and that is
+[45:51] something no other cloud managed
+[45:53] Postgress can offer today.
+[45:57] Each data group still gets its own
+[45:59] encryption key and you can back up and
+[46:01] restore it without touching its
+[46:03] neighbors. And when one outgrows the
+[46:06] shad cluster because these ideas
+[46:09] hopefully lot of them do take off you
+[46:11] can move it to another cluster typically
+[46:13] within just a matter of seconds.
+[46:18] You no longer need dedicated capacity
+[46:20] for every idea before you know whether
+[46:23] it'll succeed or not.
+[46:26] And finally, the lines between live data
+[46:30] and historical data are blurring, and
+[46:33] your agents need fast access regardless
+[46:36] of where your data lives.
+[46:39] Connecting databases and analytics today
+[46:42] means you end up building pipelines and
+[46:44] bridges for every new data source you
+[46:48] add, and you are to keep maintaining
+[46:50] them. And you got to make sure it works
+[46:52] with every new agent as well.
+[46:55] Your live data typically sits in Aurora
+[46:58] and your history sits in S3 tables in
+[47:01] open Apache format and the line between
+[47:04] them is the pipeline someone has to
+[47:06] build. You shouldn't have to choose
+[47:09] between seeing the whole picture of your
+[47:11] data and pipelines to be built all the
+[47:14] time. Now there is a better way. I'm
+[47:18] excited to announce the preview of
+[47:20] Aurora Postgress integration with S3
+[47:22] tables.
+[47:28] Aurora now continuously replicates the
+[47:31] data you choose into S3 tables in open
+[47:34] Apache iceberg format. Your data is
+[47:37] ready just within minutes and engines
+[47:40] like Athena, EMR, Red Shift or any
+[47:44] compatible engine can start querying
+[47:46] them right away.
+[47:49] Now you can go from transactions to
+[47:51] decisions instantly within your database
+[47:54] and analytics connected in both
+[47:57] directions.
+[48:00] With these capabilities we have launched
+[48:02] today, your teams can keep pace without
+[48:05] ever opening a ticket.
+[48:08] Your database is no longer the
+[48:10] bottleneck. Aurora is agent ready.
+[48:15] Now that's the first of three areas.
+[48:17] With S3 tables, every transaction now
+[48:20] lands in your lake within minutes. Which
+[48:24] brings us to the next layer, analytics.
+[48:28] To learn how we are transforming
+[48:30] analytics in the agentic era, please
+[48:33] welcome Andy Garfield.
+[48:44] Thanks, Swami. Hi, everyone.
+[48:48] I still remember my early years as a
+[48:51] professor at UBC. Um, standing up in
+[48:54] front of graduate seminars on
+[48:56] distributed systems.
+[48:58] It was kind of like standing up in front
+[49:00] of all of you today, except the
+[49:01] classroom is a little bit bigger now.
+[49:06] At the time, oneu servers, which we used
+[49:10] to call pizza boxes, had only recently
+[49:13] become powerful enough that it made
+[49:15] sense to virtualize them and run a bunch
+[49:18] of VMs on a single machine.
+[49:23] But one of those boxes still wasn't
+[49:25] anywhere near powerful enough to do
+[49:27] serious data analysis on its own. And so
+[49:30] in that class I was teaching papers like
+[49:32] map produce that talked about software
+[49:35] approaches to scaling out those types of
+[49:37] queries over hundreds or thousands of
+[49:39] servers.
+[49:43] One thing that strikes me looking back
+[49:45] at that time is this.
+[49:48] The things that we want to do with
+[49:49] computers has barely changed in decades.
+[49:54] We want to answer questions. We want to
+[49:56] build stuff. But the physics underneath
+[49:58] them changes all the time. And every
+[50:01] time the physics change, the right
+[50:04] designs change along with them. And the
+[50:06] thing that I love even today about
+[50:09] building about reading those old papers
+[50:12] is that it provides an opportunity to
+[50:15] reassess our assumptions.
+[50:18] Rereading an old paper can help
+[50:20] emphasize assumptions that you made at
+[50:22] the time that may no longer be true.
+[50:24] It's an opportunity to reconsider and to
+[50:27] reinvent.
+[50:29] Right now, agents are one of the latest
+[50:33] big changes in physics. As Swami said,
+[50:36] data is the unsung hero of agentic work.
+[50:40] Your data and your agents ability to
+[50:43] work with it matters more to your
+[50:45] success than almost anything else.
+[50:50] Now, we all know that there's a ton of
+[50:53] value in your data. And really, the
+[50:55] value is in how you use it.
+[50:58] The awesome thing about agents is that
+[51:00] they can build anything that you can
+[51:03] imagine on top of your data.
+[51:06] And the slightly terrifying thing is
+[51:09] that your agents can build anything that
+[51:12] you or anyone you work with can imagine
+[51:14] on top of your data. Because agents are
+[51:16] powerful. They're confident.
+[51:20] So confident.
+[51:24] They're a little bit like working with a
+[51:26] new hire sometimes that you don't know
+[51:28] well enough to trust yet. A new hire
+[51:31] that you're allowing to work with your
+[51:32] data to draw conclusions from it. In
+[51:35] some cases, even to change it.
+[51:38] You want agents to be successful, but
+[51:41] are we really setting them up to
+[51:42] succeed?
+[51:47] So, what does your data need to make
+[51:50] agents successful?
+[51:52] We've been asking that question a lot.
+[51:54] And I think on our teams, we've been
+[51:56] asking that question a little bit
+[51:57] self-critically.
+[51:59] And just like revisiting those old
+[52:01] papers and checking our assumptions,
+[52:03] we've been looking at our own systems
+[52:05] and the building blocks that we build
+[52:06] for you and looking at how the physics
+[52:08] have changed. And we've been asking
+[52:10] ourselves where we need to evolve to get
+[52:13] the most out of our data.
+[52:18] And we do this self-critical evaluation
+[52:22] of what we build because we're in this
+[52:24] for the long term.
+[52:26] Many of you have been building on top of
+[52:28] S3 for 20 years now.
+[52:32] You've changed your formats. You've
+[52:33] changed your engines. You've changed the
+[52:35] tools that you use to build. And I think
+[52:38] at this point we can all agree that the
+[52:41] formats and the tools and the engines
+[52:43] that we use two years from now, maybe
+[52:45] even six months from now, are going to
+[52:46] look different than they look today. And
+[52:48] so it's important, I think all of our
+[52:50] teams feel a great responsibility to
+[52:53] make sure that we're enabling you to
+[52:55] move fast and embrace those things. So
+[52:58] what do we need to do to make sure that
+[52:59] that's the case? To make sure that you
+[53:01] can continue to move as quickly as
+[53:03] possible.
+[53:06] I'd like to tell you about three areas
+[53:09] that our teams are focused on. I'd like
+[53:11] to show you a little bit about how we're
+[53:13] thinking about these problems right now
+[53:14] and what you can expect to see over the
+[53:16] next little while. The first is making
+[53:19] sure that your agents know what data you
+[53:21] have and how to find it. This has to do
+[53:23] with the catalog and I'm going to tell
+[53:24] you about some of the mechanics and then
+[53:26] Swami is going to talk about some of the
+[53:28] things that we're doing with AWS context
+[53:29] a little later.
+[53:31] Second is that as the physics of
+[53:33] hardware have changed, so have the ways
+[53:35] that we can build. And so we want to
+[53:38] enable you to really build with your
+[53:39] data wherever you need to. And finally
+[53:43] is the idea of working safely with your
+[53:46] data.
+[53:48] But first, I have to mention the
+[53:49] scissors.
+[53:54] My kids are always taking the scissors.
+[53:58] I don't know how many pairs of scissors
+[54:00] I own in my house, but I'll tell you
+[54:03] where those scissors are not.
+[54:07] They're not in the drawer where the
+[54:08] scissors belong.
+[54:10] And so, invariably, when a package
+[54:14] arrives and I work at Amazon,
+[54:19] I can't open it. I just get frustrated.
+[54:22] I get a little bit frantic actually
+[54:23] because it's like a little mini
+[54:24] Christmas. Can't get into the package.
+[54:26] and I just sit there wondering where the
+[54:28] scissors are. Now, I kind of think that
+[54:32] this might be a little bit like what
+[54:34] it's like to be an agent a lot of the
+[54:36] time. You're asked to do something.
+[54:38] You're asked to answer a question, write
+[54:40] some code,
+[54:42] whatever. But to start working on the
+[54:44] problem, you need to find the right
+[54:46] stuff. Except instead of the scissors,
+[54:49] often what we see our agents struggle to
+[54:51] find is the right data.
+[54:56] The first thing that an agent does,
+[54:58] whether it's answering a question about
+[55:00] your data or building an application
+[55:02] with it, is to explore. It looks for the
+[55:05] scissors.
+[55:06] And more and more the catalog, which was
+[55:10] kind of an underappreciated internal
+[55:12] inside databases and analytics engines,
+[55:14] has become a bit of functionality that's
+[55:16] really really critical for agents to
+[55:18] succeed. Because across our services,
+[55:21] across your data, the catalog is a place
+[55:24] where an agent can get a lay of the land
+[55:26] and figure out what it's looking for.
+[55:31] Now, the catalog kind of needs to be
+[55:34] unremarkable.
+[55:35] It needs to be like DNS, the domain name
+[55:38] service. It needs to be something that
+[55:41] performs this really important almost
+[55:44] critical bit of functionality in a way
+[55:46] that allows you to take it for granted.
+[55:52] The first thing is that the catalog
+[55:54] needs to be complete.
+[55:57] In the past, we've built our catalog for
+[55:59] humans. You registered the data you
+[56:01] wanted in the catalog and then it showed
+[56:03] up. But agents can't wait like that.
+[56:05] They can only work with what they can
+[56:06] see. And so over the past year, we've
+[56:09] worked across 16 services to register 57
+[56:13] kinds of data assets automatically. You
+[56:16] create something and it shows up in the
+[56:18] catalog.
+[56:20] But it's not just the data that you
+[56:23] create explicitly.
+[56:25] The catalog also needs to be rich. Every
+[56:28] AWS service that you use creates an
+[56:31] enormous amount of valuable metadata
+[56:33] about your operational use and about
+[56:36] your data. Two years ago when we
+[56:38] launched S3 tables, S3 metadata started
+[56:41] publishing details about every object in
+[56:44] your buckets as iceberg tables. And we
+[56:46] had really great feedback. You told us
+[56:48] that you loved the ability to go and
+[56:50] work with that data using SQL queries.
+[56:52] And so this year we've extended that
+[56:55] with the idea of system tables. We've
+[56:58] done the same across 20 services and
+[57:01] over a hundred system tables.
+[57:06] The consequences of this are really
+[57:08] cool. All of that data lands as open
+[57:10] iceberg tables in your account. And so
+[57:12] you can query it like any other data or
+[57:14] you can hand it to an agent.
+[57:19] Here's an example. We might ask a
+[57:21] question like which of our tables
+[57:24] haven't been queried in over 90 days and
+[57:26] how much storage are they using? And to
+[57:28] answer that, the agent joins the
+[57:31] catalog's table list with query history
+[57:34] from Athena, from Redshift, from EMR,
+[57:37] and with S3's inventory of what's
+[57:39] actually stored. And it turns out that
+[57:42] we're keeping about a pabyte that
+[57:44] nobody's looked at since August. So
+[57:46] simply making this data available gives
+[57:48] you the ability to work across services
+[57:50] and across metadata and make decisions
+[57:53] and find insights more quickly.
+[58:04] Finally,
+[58:05] the catalog needs to be fast.
+[58:08] As our team started looking at the way
+[58:11] that agents were working with data, we
+[58:13] realized that we would need to
+[58:14] completely reinvent the core of the
+[58:16] catalog because of the load that we
+[58:18] would expect to see over the coming
+[58:20] years. And a bit of what the team did I
+[58:23] think is is just a really neat story and
+[58:25] observation to tell you which is that
+[58:27] this is a case where we learned from
+[58:29] you.
+[58:31] There's a design pattern that we've seen
+[58:33] customers like Warpstream, Turbopuffer,
+[58:36] Slate DB, Superbase, and others use to
+[58:40] build stateful distributed services.
+[58:43] When you sit down to build a stateful
+[58:45] system, you often get distracted with
+[58:46] the mechanics of making that system work
+[58:49] right with things like agreement
+[58:51] protocols and replication and stuff like
+[58:52] that. This pattern that we've seen from
+[58:55] customers has been called a write- ahead
+[58:57] log on S3. And the idea is that if
+[58:59] you're building a stateful service, S3
+[59:01] actually has a lot of the capabilities
+[59:02] that you want. And so you can put the
+[59:05] state of your service in S3 as a
+[59:07] snapshot.
+[59:08] You can maintain that snapshot really
+[59:10] recently by building a write- ahead log.
+[59:13] And the application logic of your
+[59:15] service can simply stream state into
+[59:17] that write- ahead log with very low
+[59:19] latency, simplifying that logic, but
+[59:22] allowing S3 to step in and restore
+[59:25] things in the event of a failure. We've
+[59:28] actually rearchitected the catalog this
+[59:29] way and the team's seen about a 10x
+[59:32] improvement in the TPS that they're
+[59:34] getting off of the catalog and they
+[59:35] think that there's lots of room to
+[59:36] continue to go. I think the S3 team has
+[59:38] been really excited about this pattern
+[59:40] and is going to continue to push on it
+[59:41] and so maybe there'll be more for us to
+[59:43] hear about that in the future.
+[59:45] Now, we're putting all of this state
+[59:47] into iceberg in your account for one
+[59:49] reason.
+[59:51] Everything in the catalog, we believe,
+[59:54] should be available to you without the
+[59:56] catalog.
+[59:58] Lots of you use other cataloges. Many of
+[60:01] you even build your own cataloges. Your
+[60:03] metadata is yours. And so, you should
+[60:06] always be free to leave if you or your
+[60:09] agents find a better approach.
+[60:14] Next, I'd like to talk to you about how
+[60:16] the physics of hardware is changing the
+[60:18] physics of analytics.
+[60:21] In 2007, the biggest server that you
+[60:23] could rent in the cloud had four cores
+[60:26] and 15 gigs of memory. About one of
+[60:29] those pizza boxes that I mentioned
+[60:30] earlier. Today, a single server has
+[60:33] about 50 times that. 50 times the cores,
+[60:36] the memory, and the network. Even my
+[60:39] laptop beats that 2007 server.
+[60:43] So, the work that used to take racks of
+[60:46] pizza boxes can now actually be done on
+[60:48] a laptop.
+[60:50] And that change is one of the things
+[60:52] that got us so excited when we started
+[60:54] talking to the folks at Duck Labs.
+[60:58] To show you, please help me welcome
+[61:00] Hannes Mohisen, co-founder of Duck Labs
+[61:03] and creator of DuckDv.
+[61:12] Thanks, Andy. Yesterday I got to talk to
+[61:15] you about all the exciting things we're
+[61:17] doing with duct DB like duct DB scales.
+[61:21] And today I show you I'd like to show
+[61:23] you how duct DB works and what makes it
+[61:25] different.
+[61:30] Let's start with a question. What is
+[61:32] ductb? We call it a universal wrangling
+[61:35] tool. It's an open-source analytical SQL
+[61:38] database that can read and write just
+[61:40] about any data format and it can crunch
+[61:44] billions of rows in seconds. But how
+[61:47] does it do that?
+[61:52] You see, traditional database systems
+[61:54] like Posgress operate with a so-called
+[61:57] tpple at a time model. That means that
+[61:59] every row is processed individually one
+[62:01] by one. It is very inefficient though.
+[62:04] So overall, you're lucky if you're
+[62:05] getting five or 10% of CPU utilization.
+[62:09] Luckily, there is a better way. In
+[62:11] DuctTb, we use parallelized and
+[62:14] vectorized processing.
+[62:17] In vectorized processing, data is read
+[62:20] in batches. For example, here you can
+[62:22] see that the database is reading batches
+[62:24] of four rows. The batch sizes are
+[62:26] selected so that each batch fits into
+[62:29] the CPU cache. Since accessing the CPU
+[62:32] cache is very fast, the processor can
+[62:34] now work efficiently and the data
+[62:37] processing is also pipeline. So as soon
+[62:38] as the first batch leaves the disk, the
+[62:41] database starts to fetch the second
+[62:43] batch. With this, you can get close to
+[62:46] 100%
+[62:47] CPU utilization.
+[62:51] Let's take a look at DuctTB in action
+[62:54] because it's much easier to show you
+[62:56] than to explain it to you. To do this,
+[62:58] we need a really big data set. So, I
+[63:00] actually live on a boat in Amsterdam.
+[63:01] So, for the demonstration, let's crunch
+[63:03] through approximately 300 GB of CSV
+[63:07] about boats. Okay. Do you want to see a
+[63:10] demo?
+[63:11] Okay.
+[63:14] So, on this laptop here, can you see my
+[63:16] screen? Um, I have this data set loaded
+[63:19] up and it's it's very beautiful. It's uh
+[63:22] 365 CSV files, one for each uh day of
+[63:26] the year. And so in order if I wanted to
+[63:29] look at these uh files um what I can do
+[63:32] I can just point duct DB to uh at one of
+[63:35] these files and now I can start
+[63:37] exploring the data. For example I can
+[63:39] ask duct DB to tell me the schema of
+[63:43] this file and note how I did not at all
+[63:46] configure the CSV dialect or anything
+[63:48] like this. I just point of duct DB at
+[63:50] this file and you know it just works. So
+[63:53] now you can see we have a uh information
+[63:55] about boats like a longitude, latitude,
+[63:57] name and so on and so forth. Let's can
+[64:00] also find out how much data is in one of
+[64:02] these files. So I can just
+[64:06] uh select count star. I can just ask
+[64:08] ductb. Okay, so one day is about 9
+[64:10] million. As I mentioned the whole year
+[64:11] is about 3 billion. Um duct also has a
+[64:15] really niche um feature. I can just
+[64:17] basically do the sort of suicidal thing
+[64:20] in databases and just read the entire
+[64:22] thing but not a problem because we can
+[64:24] display this data set as sort of summary
+[64:27] um where we don't have actually show all
+[64:29] the 9 million rows in the terminal here.
+[64:31] So that's awesome
+[64:33] but I kind of don't want to squint and
+[64:35] interpret what is there. We also have
+[64:36] this really neat feature to um summarize
+[64:40] the the file. So this is a sort of se
+[64:42] separate command that will give you a
+[64:45] overview over statistical sort of
+[64:47] properties of your data like the min,
+[64:48] the max, the quantiles, the null
+[64:50] percentage and so it's all very nice
+[64:52] because it's a single pass algorithm. So
+[64:54] we just pass through the data once. But
+[64:57] let's do some actual querying here. Um,
+[65:00] so I'm just going to
+[65:03] um just going to do a uh aggregation
+[65:06] here which is a simple group by uh on
+[65:08] the vessel name because I would like
+[65:10] find out what is the most popular boat
+[65:11] name in in this data file and you will
+[65:14] see that the most popular boat name is
+[65:16] null. That makes sense. And otherwise it
+[65:19] you can probably see that this database
+[65:21] data set is from the US. But this was
+[65:24] just one day of data. Let's baby um
+[65:29] um look at the whole month of data. So
+[65:31] this and I'm just going to start the
+[65:33] same query on the whole month
+[65:37] and it's going to start quering this.
+[65:39] But um I kind of don't want to wait for
+[65:42] this. So let me actually just because I
+[65:44] want to do this once convert this data
+[65:46] from this month to a paret file. So
+[65:47] ductb has built-in support for a ton of
+[65:50] data formats. And now you can really see
+[65:51] the physics happening. So here we have a
+[65:54] bunch of CSV files, millions of rows.
+[65:56] DCDB uses the vectorzed processing and
+[65:59] parallelization of this vectorzed
+[66:00] processing over all the cores
+[66:02] automatically magically to crunch for
+[66:04] this whole month of data on this laptop
+[66:06] right here. by the way um to convert
+[66:10] this uh to a spark a file and now I can
+[66:14] um can just run my same query again on
+[66:17] the same on the whole month of data and
+[66:19] it will be much faster because it's a
+[66:20] better encoding and you can still see
+[66:23] that not a lot has changed
+[66:26] but this was a whole month I said I had
+[66:28] a whole year of data let's do that shall
+[66:30] we so you will forgive me um to not um
+[66:35] do this live the conversion to of the
+[66:38] whole year of Tupac. But I have the same
+[66:40] query here again. And I'm going to run
+[66:41] this aggregation on a string column, no
+[66:44] less, on the whole data set. And boom,
+[66:49] two seconds. Three billion rows. Yeah,
+[66:53] three billion rows.
+[66:57] Two seconds on a MacBook, right?
+[67:00] Something that everybody can can have.
+[67:01] So this is not a big server or anything
+[67:03] like that. So this is really cool. Um so
+[67:06] let's let's make it a bit more
+[67:07] complicated even let's say I want to do
+[67:10] some analysis on um you know ship
+[67:13] movements in ports. I have another data
+[67:14] set here um that uh gives me a um sort
+[67:20] of geographical bounding boxes for
+[67:22] various ports in the US. So you can see
+[67:24] here I have the port and I have latitude
+[67:26] and longitude. Um, and now let me do a
+[67:30] fairly complicated thing where I'm going
+[67:33] to create a table that for each port
+[67:36] gives me all the ship movements in these
+[67:38] port. And for all the ship movements, I
+[67:40] only want to have the distinct count of
+[67:42] different ships. And not only want to do
+[67:44] that, but I also want to filter that for
+[67:46] ships that are actually moving um and
+[67:49] have a certain length. And I also want
+[67:50] to do this um for each day in the year
+[67:53] separately. You would agree that this is
+[67:54] a fairly hairy query. Yes. So it's a
+[67:57] geographical join over three billion
+[67:59] rows with this uh ports table. So let me
+[68:01] just run this.
+[68:04] Oh, it says 2.5 minutes. I hope you have
+[68:06] some time,
+[68:08] but um I think it's just the estimate
+[68:11] being off. Hopefully.
+[68:14] Yes. Um so this completed in 13 seconds.
+[68:18] So you can now we've just done a join on
+[68:20] three billion rows together with a
+[68:22] distinct um aggregate on this laptop on
+[68:25] three billion rows. So this is pretty
+[68:26] crazy. Um and um now I can look what
+[68:30] I've just created. So here's my um table
+[68:33] that I just created. Now for every port
+[68:36] and every day I have the number of ship
+[68:38] movements. And I can do some cool thing
+[68:39] here. For example,
+[68:42] um I can now run a window function
+[68:44] something fairly complex. DTB has
+[68:46] awesome support for parallel window
+[68:47] functions to for to here in this case
+[68:50] compare the um movement of ships of one
+[68:53] day to the next and just look at where
+[68:55] are big changes in this ship movements
+[68:57] right let me just run this and you know
+[69:00] 0.03 seconds um and you can see here
+[69:03] that we have a big a big um sort of dip
+[69:07] in New York and you will be happy to
+[69:09] know that this was a gigantic uh
+[69:11] blizzard that uh struck New York that
+[69:13] day. So this is a real world phenomenon
+[69:15] that we can see here. So duct DB is
+[69:18] really fast and it's and I've mentioned
+[69:20] yesterday that it's optimized for aentic
+[69:22] use. So I just want to finish off with
+[69:24] showing you an example uh what that what
+[69:26] I did with a one shot of ductb and
+[69:29] claude. So here I have asked claude to
+[69:32] give me the fast sustained boat trips in
+[69:34] US waters and make a website interactive
+[69:37] website out of it. So here this is the
+[69:39] result. Um, this is, as I said, is one
+[69:41] shot, the whole year of data. And now
+[69:43] you can see that the person who owns
+[69:45] this boat is clearly the coolest person
+[69:48] uh out there. So that's kind of what I
+[69:50] want to show you. So thank you very
+[69:51] much.
+[70:04] >> Back to you, Andy.
+[70:10] Okay, three billion rows in two seconds
+[70:12] is pretty cool. You know what else is
+[70:14] cool? Live demos,
+[70:18] not recorded. That was really neat. Um,
+[70:20] when we talked about Hanis doing this
+[70:23] presentation um,
+[70:26] just to give you a little bit of inside
+[70:28] track on it, we originally had him doing
+[70:30] it with an agent. We thought it'd be
+[70:32] cool to show like Hannis driving an
+[70:33] agent driving ductb. Then we realize
+[70:36] that actually Hanis is a better example
+[70:39] of an agent, right? Like it's pretty
+[70:42] amazing to see the kind of exploration
+[70:44] that he was able to do in just a few
+[70:46] minutes on his notebook with Duck. And
+[70:49] that's one of the reasons irrespective
+[70:51] of the performance, the power and the
+[70:53] ergonomics of this engine are really,
+[70:55] really exciting.
+[70:58] Now, as Hana said yesterday,
+[71:01] the vast majority of the queries that we
+[71:05] all run can be done on a single host,
+[71:09] over 95%.
+[71:11] But that doesn't mean that it's the vast
+[71:13] majority of the bytes we process. In
+[71:16] fact, this is a bit of a power law
+[71:18] distribution that less than 5% of
+[71:20] queries that remain are actually the
+[71:23] majority of the bytes that we process in
+[71:26] services like Athena.
+[71:28] And so those queries aren't
+[71:29] insignificant.
+[71:31] And so with the announcement that you
+[71:33] saw Matt and Hannis talk about in
+[71:35] yesterday's keynote of DuckDB scales, a
+[71:39] new distributed version of DuckDB that
+[71:41] allows queries to scale up and execute
+[71:43] across a set of distributed hosts and
+[71:47] our movement of that underneath Athena.
+[71:51] Duct DB scales is really cool. It
+[71:55] learned from distributed task scheduling
+[71:57] systems like Spark, but the individual
+[72:00] worker node in DuckDB is a native
+[72:02] codebased execution engine. It's duct
+[72:04] DB. And so
+[72:07] as the team at DuckLabs sat down to
+[72:10] think about how to approach this, they
+[72:12] did this thing that I think is
+[72:13] wonderful.
+[72:15] They reimagined the idea of an analytics
+[72:18] engine being built today with the cloud.
+[72:22] and they came to a design
+[72:25] that borrows a lot of ideas from systems
+[72:27] like S3. In particular, the idea that we
+[72:30] can build a massive multi-tenant fleet
+[72:32] of compute and that as a query needs to
+[72:35] scale out into an enormous number of
+[72:37] tasks to do something like a scan, it
+[72:39] can. But then as the query contracts,
+[72:42] those resources can be used by other
+[72:43] hosts. So this means that both you get
+[72:46] enormous burstability, the opportunity
+[72:49] to use way more computing than you might
+[72:52] if you were provisioning your own
+[72:53] cluster by orders of magnitude, but also
+[72:56] you get cost and utilization benefits
+[72:58] from a shared multi-tenant cluster.
+[73:01] Now, as of yesterday, the new ductb
+[73:04] powered version of Athena is available
+[73:06] in public preview. We're still learning
+[73:09] and maturing this code both in the
+[73:11] Athena team but also on the Duck Labs
+[73:14] team. And so the Duck Labs team will
+[73:16] release the code into open source at the
+[73:18] same time that we GA this new version of
+[73:20] Athena early next year. And we're really
+[73:22] excited to do both.
+[73:26] So that's what DuckDB looks like when it
+[73:29] scales out in the cloud. But part of
+[73:32] what I find really exciting is that
+[73:36] it was already an incredible engine and
+[73:38] for the vast majority of usage,
+[73:41] it's applicable everywhere else, too.
+[73:44] in your agent's harness, in a browser
+[73:47] tab, in a notebook on your laptop,
+[73:49] inside your application in the cloud,
+[73:52] even on a robot arm on a factory floor.
+[73:56] That changes how we can build.
+[74:00] Analytics stops being a separate place
+[74:02] that you send your data to after you
+[74:04] have it. And it becomes something that
+[74:07] you build with directly from the
+[74:09] beginning wherever your application
+[74:11] happens to be.
+[74:14] The code you write on your laptop is the
+[74:16] same code that can run at scale in
+[74:18] Athena. And that's what we mean by
+[74:20] building with your data and not around
+[74:22] it.
+[74:25] So we've talked about making sure that
+[74:27] your agent can find your data.
+[74:30] And we've talked about how DuctTV lets
+[74:32] us work with our data in exciting new
+[74:34] ways.
+[74:36] But I think it's time we talk about the
+[74:38] elephant in the room. Remember the
+[74:41] scissors that I mentioned earlier?
+[74:45] Well, agents are actually beginning to
+[74:47] get pretty good at finding them. But
+[74:48] just because an agent can find the
+[74:50] scissors doesn't mean it should be
+[74:53] allowed to run with them.
+[74:56] Like that new hire that we talked about,
+[74:59] we can only let agents do as much with
+[75:01] our data as we can actually control. And
+[75:04] over recent years, we've seen remarkable
+[75:06] amounts of innovation in things like the
+[75:09] catalog and engine design. But our
+[75:12] approaches to access control, where
+[75:14] policy lives and how we express it have
+[75:17] barely changed. And agents are really,
+[75:20] really amplifying this surface as an
+[75:23] area that we need to do something about.
+[75:25] So we started asking ourselves a lot of
+[75:27] questions like why can't I just say who
+[75:30] is allowed to access what data? Why
+[75:33] can't I do it in a single place? And
+[75:36] importantly, why can't I have it work
+[75:38] forever irrespective of what
+[75:41] applications I build or what engines I
+[75:43] use or what services I bring to bear on
+[75:46] my data?
+[75:49] Now, part of why this really hasn't
+[75:51] changed very much is that it's genuinely
+[75:54] a hard problem. And part of the reason
+[75:56] that it's so difficult is that there's a
+[75:58] real tension between the expressiveness
+[76:01] of access control policy and how
+[76:04] comprehensively that policy protects our
+[76:06] data.
+[76:09] What you see in the diagram here is this
+[76:11] exact division. At a storage level, I
+[76:15] can comprehensively cover anything that
+[76:18] accesses my data. But the storage system
+[76:20] only understands fairly rudimentary
+[76:22] constructs. It knows about things like
+[76:24] objects and tables. Meanwhile, if I work
+[76:27] at my engine or catalog, I have a much
+[76:30] richer understanding of the data that
+[76:32] I'm working with. This is true in
+[76:34] analytics where an engine can understand
+[76:36] rows and columns and cells in a table.
+[76:38] It's true in other domains where I might
+[76:40] understand concepts like video frames.
+[76:43] And this is a case where we don't like
+[76:45] the compromise. We really don't want one
+[76:48] or the other. We'd like to be able to
+[76:50] express rich things in terms of how we
+[76:51] access our data at our data.
+[76:56] The challenge is that when you deploy
+[76:58] your next engine or you move to the app
+[77:01] that your agent's building, you're faced
+[77:03] with these two problems or these two
+[77:06] undesirable choices. The first one is
+[77:07] that if you go to storage, it's not
+[77:09] expressive enough. And conversely, if
+[77:11] you have to come in through the catalog
+[77:14] or through your engine,
+[77:16] you're limited by the capabilities of
+[77:18] that gateway. You're limited by its
+[77:20] performance and its features into the
+[77:22] future. You're limited by the fact that
+[77:24] you've encoded policy there.
+[77:26] And so, what does it mean to split
+[77:28] things apart? That's the tension. We
+[77:30] want policy that's rich enough to say
+[77:33] what we actually mean. And we want it to
+[77:35] apply everywhere to every engine and to
+[77:37] every app the agent writes. And those
+[77:39] two pull against each other.
+[77:43] But we need to solve it if we're going
+[77:45] to be comfortable with how agents work
+[77:47] with our data. And so we're early on
+[77:49] this one. The team has been working on a
+[77:51] construct that we call grants or data
+[77:54] permissions. And I'd like to just show
+[77:56] you in broadstrokes how we're thinking
+[77:58] about it working.
+[78:01] Here I am in ductb. I'm granting a
+[78:03] co-orker access to a parquet file in S3.
+[78:07] The grant doesn't stay in duct DB. It's
+[78:09] stored as policy at the data like a file
+[78:13] permission.
+[78:15] When my coworker queries the file, S3
+[78:18] can check the grant. S3 can realize that
+[78:21] that coworker has access to the entire
+[78:23] object. And so the get request can flow
+[78:25] through and from there duct DB does the
+[78:27] rest. It can process the parquet right
+[78:29] on the laptop.
+[78:31] Now let's think about a second grant on
+[78:33] the same file. In this case, we're going
+[78:36] to be more restrictive. We'd like to
+[78:38] grant our stats agent the ability to
+[78:40] read only one column.
+[78:43] The agent asks for the data in the same
+[78:45] way with a get on the file. And here's
+[78:47] the neat observation that the team made.
+[78:49] The observation is that we can separate
+[78:51] this from a storage perspective and a
+[78:54] fine grained enforcement perspective. S3
+[78:58] doesn't need to understand that policy.
+[79:03] It doesn't need to understand what's
+[79:04] inside the file. It just needs to admit
+[79:07] that it doesn't know. And if it doesn't
+[79:09] know, it can refuse the request. And
+[79:12] when it refuses the request, it can look
+[79:14] at the policy and hand back what the
+[79:16] policy suggests is the list of engines
+[79:19] that you say you trust to do the
+[79:22] filtering.
+[79:25] In this case, DuckDB sees that list,
+[79:27] which here is Athena as a trusted
+[79:29] engine. and duct DB can then send the
+[79:32] query there on the agent's behalf. The
+[79:34] trusted engine can read the file, apply
+[79:36] the policy, and the agent gets back just
+[79:38] that one column.
+[79:41] The trusted engine doesn't have to be
+[79:42] ours. It can be a filter that you write
+[79:44] yourself running in Lambda or an
+[79:46] external engine.
+[79:48] And so three things here. First, storage
+[79:50] is the data perimeter. That's a thing
+[79:52] that we feel really needs to be held as
+[79:54] invariant
+[79:55] without needing to understand your data
+[79:57] or the apps. That means that you can
+[79:59] build things in the future.
+[80:02] You choose who's trusted to filter our
+[80:05] engines, your own code or external apps
+[80:07] that you already use. And finally,
+[80:09] there's an observation here that I think
+[80:11] spans a lot of what I've told you about
+[80:13] already today. We're spending a lot of
+[80:15] time making sure that we work with open
+[80:19] formats like iceberg. But something
+[80:21] we're really finding is that open
+[80:23] formats are necessary but not sufficient
+[80:27] for you to be able to evolve with your
+[80:29] data and to move to the next thing. And
+[80:31] it's important that we build building
+[80:33] blocks, API shapes, and tools that allow
+[80:36] you to always move to the next tool
+[80:38] because it's your data.
+[80:41] We're early on in our development of
+[80:42] grants, but what we're after is a
+[80:45] decoupling of policy interpretation from
+[80:49] having something that can be stored and
+[80:51] directly enforced on your data.
+[80:54] We think it's important to solve a hard
+[80:55] problem here to give you the flexibility
+[80:57] to do new things with your data and the
+[81:00] confidence that your policy will carry
+[81:01] forward into the next application that
+[81:02] you build. So, data grants are still in
+[81:04] development and it's a complicated space
+[81:06] that we really want to get right. So
+[81:07] what we're going to do is we're going to
+[81:09] open source the policy language as a
+[81:11] reference early next year
+[81:14] and then we'll work through that and
+[81:16] we'll slowly start rolling this into our
+[81:18] services. But we've been working across
+[81:19] various teams and we're pretty excited
+[81:21] about where this one is going to head.
+[81:24] Okay, going back to where we started,
+[81:27] your data needs to be easy to find.
+[81:30] It needs to be not tied to one tool or
+[81:32] framework and it needs to be easy to
+[81:34] control.
+[81:36] There's so much uncertainty right now
+[81:38] that I think what we all feel is that as
+[81:40] builders we need to embrace it and we
+[81:43] need to design for it. And that's what
+[81:46] our teams are doing. And so I'm really
+[81:48] excited right now for you to see what we
+[81:51] have coming up in the next year. Now
+[81:54] let's learn more about an example of the
+[81:58] way that you are building and evolving.
+[82:00] to share what that looks like at Delta
+[82:02] Airlines. Please welcome Britney
+[82:04] Doncaster, chief architect at Delta.
+[82:07] Thank you.
+[82:15] It's 5:40 in the morning in Atlanta. A
+[82:18] captain is walking around her aircraft.
+[82:20] Tires, brakes, wings, anything that
+[82:25] looks off. Every one of those things was
+[82:27] fine yesterday and the day before. and
+[82:30] the flight before, but she checks
+[82:32] anyways. Before that flight ever pushes
+[82:35] back, that captain will run through 15
+[82:38] distinct checklists, each with hundreds
+[82:41] of items. That's on top of the hundreds
+[82:43] of other checks across ground,
+[82:46] maintenance, dispatchers, the list goes
+[82:48] on. Each day, that ritual will happen
+[82:53] about 5,000 times at Delta.
+[82:56] But the checklist doesn't slow us down.
+[83:01] The checklist is a reason we can do this
+[83:04] thousands of times a day at scale with
+[83:07] confidence. The checklist is how we go
+[83:10] fast.
+[83:13] At Delta, our promise to our customers
+[83:16] is safe, reliable, on time, powered by
+[83:20] our people. That same promise holds true
+[83:22] for how we operate our airline, and it's
+[83:24] how we're approaching Agentic AI. At
+[83:27] Delta, we decided to do our walkound
+[83:30] first, establish our checklist so that
+[83:32] we could confidently go fast at scale.
+[83:37] You've all felt the pressure. Someone
+[83:39] builds a demo over the weekend and the
+[83:41] next thing you know, you're being asked
+[83:43] why it's not in production yet. But
+[83:45] agents are different from the chat bots
+[83:47] we've had before. They don't just
+[83:49] answer, they act, they book, they
+[83:52] change, they cancel. So what happens
+[83:55] when you skip the walkound? An agent
+[83:58] acts on data nobody has cleaned up. It
+[84:01] calls a system on behalf of somebody,
+[84:03] but you don't know who. Something goes
+[84:06] wrong and nobody can explain what it did
+[84:09] or why. And there's no way to stop it.
+[84:12] All of this while every part of the
+[84:15] business wants AI and every team needs
+[84:18] to solve these same foundational
+[84:20] questions. That doesn't scale and it's
+[84:23] not safe.
+[84:26] So, we built our own pre-flight
+[84:28] checklist and we call it Agentic
+[84:31] Foundations
+[84:33] and now build it out the way we've built
+[84:35] the platform, one layer at a time.
+[84:40] The first item on the checklist is data
+[84:42] readiness. An agent is only as good as
+[84:45] the data and the semantic layer
+[84:46] underneath it. Inconsistent data that an
+[84:50] agent is built on doesn't actually fix
+[84:52] the inconsistency. It automates it at
+[84:55] scale while confidently incorrect. So
+[84:59] data readiness is where the checklist
+[85:01] starts. But we can't stop there.
+[85:05] Next comes identity. Every action an
+[85:09] agent takes carries the identity of the
+[85:11] human it's acting for. We use on behalf
+[85:15] of token exchange. So the user's
+[85:16] identity travels through every agent and
+[85:18] every tool in the chain. If an agent
+[85:21] changes a booking, the downstream system
+[85:24] authorizes the human that was asking and
+[85:26] the audit log shows exactly who asked
+[85:28] for it. That's also why our agents run
+[85:31] supervised today with a human in the
+[85:33] loop.
+[85:36] Now this is the most important box on
+[85:38] the slide. It's our gateway.
+[85:42] Every agent, MCP tool and knowledge base
+[85:46] at Delta is reached through this. It is
+[85:49] our control point. A control we put here
+[85:52] applies the same way to everything
+[85:54] behind it.
+[85:59] And it only allows access that was
+[86:02] approved in our enterprise registry. So
+[86:05] how does anything get deployed behind
+[86:07] the gateway? One way
+[86:11] every agent and MCP server takes the
+[86:13] same path to production, one centrally
+[86:16] defined pipeline. This obviously has
+[86:19] governance benefits, but it also removes
+[86:22] unnecessary load from our development
+[86:24] teams and testing starts at build time
+[86:28] before anything ships.
+[86:31] Every change has to produce evidence.
+[86:33] Tests, code coverage, evals,
+[86:36] observability, and security scans. They
+[86:39] all have to pass or the build stops.
+[86:41] Agents are graded by evals and use AI as
+[86:44] a judge. But not just that, we are also
+[86:47] introducing AWS Greenlight to help bring
+[86:50] deterministic confidence to our agents.
+[86:53] And no team can override a gate.
+[86:57] So teams write the agent and define what
+[87:00] success looks like. The platform
+[87:02] provides the infrastructure and the
+[87:04] guard rails that make it easy to deploy
+[87:06] and safe to run.
+[87:10] But a checklist only matters if you can
+[87:12] prove that it's being followed. With
+[87:15] agents, we don't assume that it is. We
+[87:17] measure it. That starts with tracing.
+[87:20] Every agent is traced end to end from
+[87:22] the user all the way to the tool and
+[87:24] back. When something looks off, we don't
+[87:26] guess. We replay the session and that
+[87:29] baseline is in place before a team
+[87:31] writes a line of agent or tool code. But
+[87:34] the testing doesn't stop at release. At
+[87:36] runtime, we continuously score a sample
+[87:39] of production sessions. Is the answer
+[87:41] correct and grounded? Did it call the
+[87:43] right tool? New versions roll out of the
+[87:45] canary, and if quality drops, traffic
+[87:48] rolls back on its own.
+[87:51] Finally, our fail safe. If a score
+[87:55] crosses a line, we've designed a kill
+[87:57] switch that engages at the gateway and
+[87:59] blocks traffic to that agent within
+[88:01] seconds.
+[88:03] I really want to make sure you hear that
+[88:05] part. We designed how to stop an agent
+[88:09] before we ever let one start.
+[88:12] And that is something that we built
+[88:14] ourselves at Delta. It doesn't come out
+[88:16] of the box. And our live eval carries
+[88:19] two thresholds. The first a warning
+[88:22] telling us to go look. The second a kill
+[88:25] switch to that flips the switch.
+[88:29] We can flip it by hand or for a single
+[88:32] tool, an agent or the whole gateway.
+[88:36] That's what I mean by measuring the
+[88:37] checklist. Visibility is what lets us
+[88:40] scale.
+[88:43] The last piece of the puzzle is our
+[88:45] people. Building with fundamentally
+[88:47] different technology means bringing our
+[88:49] people along. And at Delta, we put
+[88:52] people first.
+[88:54] So that means we're training our people
+[88:55] and changing how we work, adopting
+[88:58] spectriven development and what we'd
+[89:00] refer to as a one pizza team instead of
+[89:02] two, unless I'm on the team, in which
+[89:04] case it's still two pizzas.
+[89:07] We started with our architects and a
+[89:09] cohort of AI champions. They prove the
+[89:11] practice on real work and then coach
+[89:13] their peers through communities that'll
+[89:15] reach thousands of engineers.
+[89:18] And we're making the right way the easy
+[89:20] way. Through our developer platform,
+[89:22] engineers provision agents and MCP
+[89:25] servers with the foundations already
+[89:27] built in, the tracing, the evaluations,
+[89:29] the kill switch. So they get to focus on
+[89:32] the parts that actually differentiate.
+[89:35] Building those foundations meant asking
+[89:37] our developers to pause at first. But
+[89:40] that pause is what lets us go faster
+[89:42] now.
+[89:44] And it's how we took our first agent
+[89:46] from plan to production in two months.
+[89:56] So that's where Delta is with the Gentic
+[89:58] AI. We didn't skip the walkound. We
+[90:01] didn't skip the checklist. So now when
+[90:04] we commit, we can commit with
+[90:06] confidence, speed, and scale.
+[90:11] Safe, reliable, on time, powered by our
+[90:15] people. That's our promise to every
+[90:17] customer who flies with us. And it's our
+[90:19] promise for how we will move forward
+[90:21] with Agentic AI. The agents are new. The
+[90:24] promise is not. Everyone in this room is
+[90:27] under pressure to go full throttle with
+[90:28] AI. So before you push that throttle
+[90:31] forward, what's on your checklist? Thank
+[90:34] you.
+[90:46] More than 5,000 years ago, in the
+[90:48] ancient Sumerian city of Uruk,
+[90:52] bookkeepers used to press symbols into
+[90:55] clay to keep accounts.
+[90:58] Some of the first things they recorded
+[91:00] were barley and beer rations for the
+[91:04] workers.
+[91:06] Some of humanity's earliest writing was
+[91:09] answering a question we still ask today.
+[91:14] Dude, where is my beer?
+[91:20] As riding evolved, it started to carry
+[91:23] meaning too. Instructions could now
+[91:25] reach another city. knowledge could
+[91:28] outlive the person that was holding on
+[91:30] to it. And once knowledge could travel
+[91:34] from city to city without the person who
+[91:36] held it, civilization could scale.
+[91:41] Software is experiencing a similar shift
+[91:44] today. Your agents can of course now
+[91:46] reach your data, but the meaning behind
+[91:49] it lives in people's heads or they get
+[91:52] copied from one application prompt to
+[91:55] another.
+[91:58] The old assumption is that if the agents
+[92:00] can reach your data, they will figure
+[92:03] out what it means and whatever they
+[92:05] miss, it gets taught application by
+[92:09] application by copying and pasting
+[92:11] prompts is simply broken. The new
+[92:14] reality is that meaning becomes the new
+[92:17] infrastructure for your agents. A shared
+[92:20] layer that sits next to your data.
+[92:25] Context is now a fundamental building
+[92:28] block of your stack. It is as important
+[92:31] as compute, storage, database, and
+[92:33] analytics.
+[92:36] Frontier models know a lot about your
+[92:39] industry, but they do not know about
+[92:41] your business.
+[92:43] And without that context, an agent
+[92:46] looking for active customers might find
+[92:49] the right table but use the wrong
+[92:51] definition of active and hand you the
+[92:54] wrong number confidently like a
+[92:56] confident uncle in a Thanksgiving table.
+[93:01] Since agents multiply faster than anyone
+[93:04] can teach them, that one mistake keeps
+[93:07] replicating itself across every agent
+[93:10] and every task.
+[93:13] So I always joke saying like agents
+[93:16] don't fail for lack of data. They fail
+[93:19] for lack of meaning.
+[93:22] But the good news is that meaning
+[93:24] already exists. It exists in your
+[93:27] catalog, your documents and the heads of
+[93:30] people who run your business. The
+[93:32] problem is your agents simply can't get
+[93:35] to it.
+[93:37] AWS Context solves this problem in three
+[93:40] ways. First, it connects what your
+[93:44] business knows lives across tables,
+[93:46] documents, SAS applications, and so
+[93:48] forth. Context ties all of this data
+[93:52] together.
+[93:53] Second, it stays current. Context learns
+[93:57] from how agents are using your data, how
+[94:00] your experts are correcting the agents
+[94:02] when they make mistake, so that it can
+[94:04] keep working in the background to make
+[94:06] sure that meaning is always up to date.
+[94:11] And then it governs an agent sees only
+[94:14] what the person asking is allowed to see
+[94:18] and every answer traces back to the
+[94:20] source.
+[94:23] Now let me show you what it means in
+[94:25] practice. Let's give two agents the same
+[94:28] question, the same data, the same model,
+[94:32] but only one of them gets AWS context.
+[94:36] The question is something like how many
+[94:38] November invoices will it hit
+[94:42] will hit our overdue cutoff. Now let's
+[94:45] find out how these two agents do.
+[94:49] Watch the agent on the right with
+[94:50] context. It goes to AWS context first
+[94:54] and context searches its context graph
+[94:57] built from the various data sources. The
+[95:00] other agent takes three tries to just
+[95:02] find the building page. The one with the
+[95:05] context gets the page, the table, and
+[95:08] the columns in one single API call.
+[95:11] Here is where the agent without context
+[95:14] made the wrong turn. It is chasing a
+[95:16] 14-day retry window from a Jira ticket.
+[95:20] The real cutoff is 5 days.
+[95:24] With AWS context, we get the right
+[95:26] answer. Nine invoices along with the
+[95:29] rule and its source. The other agent is
+[95:32] still stuck reading emails
+[95:36] and it came back with the wrong answer
+[95:38] eventually eight. It saw both the rules
+[95:41] and picked the wrong one and it took 18
+[95:44] calls.
+[95:46] The agent with context delivered a
+[95:49] better result faster and with less than
+[95:52] half the tool calls. And here is
+[95:55] something that might surprise you.
+[95:58] The better answer was in fact also the
+[96:00] cheaper one. The agent with context used
+[96:03] less than 25% of the tokens.
+[96:07] Many of you might be wondering saying
+[96:08] like how is that the better answer is
+[96:11] also the cheaper one. Let's take a look
+[96:14] at why.
+[96:16] On the left the agent guesses. It is
+[96:19] starting to bounce between tables, hits
+[96:22] dead ends and retries, happily burning
+[96:25] tokens along the way on every step, and
+[96:28] it still gets the count.
+[96:31] On the right, context already knows
+[96:33] which tables matter and what active
+[96:36] needs. One call, one-sided answer, and
+[96:39] far fewer tokens.
+[96:42] Now, let's talk about three things about
+[96:45] context. how we built it, how you build
+[96:48] with it, and what we are building with
+[96:50] it ourselves.
+[96:54] Building context involves solving three
+[96:57] hard problems.
+[97:00] The first problem is uncovering
+[97:02] unwritten meaning.
+[97:05] Some of your data we typically already
+[97:08] understand that lies in structured data.
+[97:11] But the problem is most of your business
+[97:14] lives in unstructured data. These are
+[97:17] documents sitting in Amazon S3 or
+[97:20] SharePoint folders or records in
+[97:22] Salesforce or tickets and service.
+[97:24] Nowhere is it written down how is
+[97:28] project X related to project Y that has
+[97:31] to be inferred.
+[97:34] The second problem is the endless
+[97:36] plumbing that you had to do.
+[97:39] Knowing how your data relates doesn't
+[97:42] always get you the right answer.
+[97:44] Something still has to take an plain
+[97:47] language query written in English to the
+[97:51] right data, run the query language
+[97:53] specific to that data source and then
+[97:56] finally compile it all together and then
+[97:59] get an answer and show the evidence. If
+[98:02] you build that yourself and you're
+[98:04] building it again for every source and
+[98:06] every new agent you're doing it and you
+[98:09] repeat the cycle over and over again.
+[98:12] The third problem is meaning drift.
+[98:17] Even when you get the answer right, it
+[98:19] doesn't always stay right. The same
+[98:22] thing shows up as customer and client in
+[98:25] different settings. Active means one
+[98:28] thing in sales teams and one thing in
+[98:31] finance. These definitions go stale
+[98:34] every day. If nobody catches that, your
+[98:37] agent quietly work from yesterday's
+[98:40] meaning.
+[98:42] Now let's jump into how context solves
+[98:44] these problems. Beginning with unwritten
+[98:47] meaning.
+[98:49] Context solves the first one by building
+[98:52] you a context graph.
+[98:55] It starts with the structure that
+[98:56] already exists inside the glue data
+[98:59] catalog for everything that was never
+[99:01] written down. It reads your documents
+[99:04] and your business apps and works at how
+[99:06] they connect to each other. For example,
+[99:09] it might learn that billing page in your
+[99:11] wiki and the Jira ticket are both about
+[99:14] the same overdue cutoff and flag that
+[99:17] these cutffs conflict so that you can
+[99:20] resolve them. context all of this
+[99:23] together in one single context graph.
+[99:27] It's also endless plumbing problem with
+[99:30] a built-in retriever.
+[99:32] You connect your sources once, not once
+[99:35] per agent. Your agent makes one call
+[99:39] through the agent retrieval API or
+[99:41] through MCP and context the rate.
+[99:46] Take a simple question such as how many
+[99:49] active customers did we have last
+[99:51] quarter. Here context finds what is the
+[99:54] definition of active sitting in your
+[99:56] knowledge base follows the graph to find
+[99:58] the customer records in your Aurora
+[100:00] table and purchases in S3 tables and
+[100:04] returns all of them together with one
+[100:07] cited answer. You add a new source or a
+[100:11] new agent and none of that plumbing gets
+[100:14] built again. And I got to say, as cool
+[100:17] as this retriever we built for context,
+[100:21] mine is cooler. This is for you, Adult.
+[100:27] And finally, here is how context solves
+[100:30] meaning drift.
+[100:32] Context continuously scans the graph for
+[100:35] duplicates, conflicts, stale definition,
+[100:39] and ambiguous theme.
+[100:41] Each finding
+[100:43] proposes a fix for your team to approve.
+[100:48] The first time an agent discovers how to
+[100:50] answer a question, it typically starts
+[100:53] by taking the long route and to make
+[100:55] sure it gets the answer right.
+[100:58] Now, with your optin, context turns what
+[101:02] worked into a reusable skill. And once
+[101:05] your team approves it, that next agent
+[101:08] starts closer to the answer. Expert
+[101:11] corrections carry forward too.
+[101:14] That's how we built it. Context builds
+[101:17] the graph, retrieves the right answer
+[101:20] and keeps it all current. You solve all
+[101:23] these three problems at once and every
+[101:25] agent you run builds on these result.
+[101:30] Now let's talk about how you will build
+[101:32] with it.
+[101:34] The first thing we need to solve is
+[101:36] rigid rules. No two businesses run the
+[101:40] same way and a one-sizefitit all
+[101:43] technology of building rules simply does
+[101:45] not work.
+[101:47] Your agent needs to speak your business
+[101:50] language, their terminology, what your
+[101:53] terms mean, how they relate, and the
+[101:55] rules that go with them. That's what we
+[101:58] typically call as an ontology.
+[102:01] With AWS context, you can always start
+[102:03] from our or you can bring your own
+[102:06] ontology graph or let context draft one
+[102:10] for your team to approve. However you
+[102:13] start, every agent uses the same
+[102:15] definition of every metric.
+[102:19] Say finance decides active should mean
+[102:22] 90 days instead of 30 days. Charlotte in
+[102:25] finance proposes the change. A reviewer
+[102:28] approves it and from then on every agent
+[102:31] picks up the new definition whether it
+[102:34] works for finance or for infrastructure.
+[102:38] So you can change it once and use it
+[102:41] everywhere.
+[102:43] Now let's talk about how you govern
+[102:45] access with context.
+[102:48] Context only shows an agent what the
+[102:50] person is allowed to see and it checks
+[102:53] again at the source before it actually
+[102:56] presents the data to you.
+[102:59] And every answer can be replayed end to
+[103:03] end the path the agent took, the
+[103:06] definition and the rules it used and the
+[103:09] sources it read. Every access is
+[103:12] recorded along the way which helps your
+[103:14] compliance team to show how the
+[103:17] restricted context stays restricted.
+[103:23] This is because shared meaning shouldn't
+[103:25] always mean shared access.
+[103:28] And finally, your context should be
+[103:32] yours and always stay yours. That's why
+[103:35] your business knowledge in your context
+[103:38] is in your account encrypted at rest and
+[103:41] in transit. We do not use to improve
+[103:44] models and nothing is shared even within
+[103:47] your own team unless someone approves
+[103:50] it.
+[103:51] And you can build it from any agent MCP
+[103:56] from day one agents running on bedrock
+[103:58] agent core strands cloud code hero and
+[104:02] quick and many more.
+[104:04] one integration and every agent you run
+[104:08] built or bought works from the same
+[104:11] governing.
+[104:14] Now I want to talk about what we are
+[104:16] building on context ourselves.
+[104:25] Let me start with AWS quick because this
+[104:29] is where it all started.
+[104:33] When Quicksite, this was Quick's
+[104:35] predecessor,
+[104:37] let people started asking natural
+[104:39] language questions to get data and build
+[104:42] dashboards.
+[104:44] We were encountering a problem. Ask
+[104:47] about revenue growth quarter over
+[104:48] quarter. The first thing we had to do to
+[104:51] resolve that question is which revenue
+[104:53] do you mean? So the quicksite team ended
+[104:57] up starting building a knowledge graph
+[104:59] that connects meaning to the data and
+[105:02] working out which revenue you actually
+[105:04] mean.
+[105:07] So I guess you could say we are
+[105:09] contexters before even this term context
+[105:12] was really cool.
+[105:16] Quick has handled tens of billions of
+[105:18] requests in 2026 alone from people who
+[105:21] have now experienced firsthand and how
+[105:24] context improves the way we work.
+[105:28] Context is the base your business
+[105:31] meaning connected to your data.
+[105:36] On that base this week we added your
+[105:40] industry. A lot of that meaning that
+[105:43] matters most belongs to an industry, not
+[105:46] just a company.
+[105:48] Take for example a grid operator and a
+[105:50] drug researcher. Each working from their
+[105:52] own vocabulary, standards and systems of
+[105:55] record and customers who are building
+[105:58] ontologies themselves, one industry at a
+[106:01] time.
+[106:03] So we built AWS quick for industries.
+[106:06] You start with an expert package for
+[106:09] your industry beginning with life
+[106:11] sciences and your business meaning
+[106:14] builds on top of it.
+[106:16] Life sciences for example connects
+[106:18] researchers to more than 500 life
+[106:20] sciences data sets on the registry of
+[106:23] open data sets in AWS and it also works
+[106:27] with other partner evidences such as
+[106:29] costly scientific reasoning and many
+[106:31] more in one governed workspace
+[106:36] with your business and your industry in
+[106:39] place. The next layer is the
+[106:41] productivity app you work in every day.
+[106:45] At Amazon, finance used to work from
+[106:48] data that was typically I don't know two
+[106:50] days old. Someone exports it from the
+[106:53] data warehouse and then start building a
+[106:56] model in a spreadsheet and then it went
+[106:59] till the moment they just did that.
+[107:03] So to address this, we built docs and
+[107:06] sheets into quick that draw on your
+[107:09] context to never go stale. Let me show
+[107:12] you how it works.
+[107:14] Here, quick alerts me that it can update
+[107:17] my sheet with a new data from context.
+[107:21] This sheet is connected to my data
+[107:24] warehouse, my email, and Slack.
+[107:27] Information someone sent me in an email
+[107:29] lands right in the sheet automatically.
+[107:32] Updates my team post in Slack show up as
+[107:36] we collaborate in real time. And it's
+[107:38] even pulling columns straight from Red
+[107:40] Shift to complete that report.
+[107:44] Quick administrators can start signing
+[107:46] up for preview access of quick docs
+[107:49] today with the availability starting in
+[107:51] December. Quick sheets and slides will
+[107:54] follow in early 2027.
+[108:02] And once your business, your industry,
+[108:04] and your live data in one place, Pig
+[108:07] doesn't have to wait for you to ask. It
+[108:10] can act on your behalf automatically.
+[108:14] Here is something that happened to me
+[108:16] just two weeks ago. My teams and I were
+[108:20] going back and forth when we were having
+[108:22] a debate about how to build managed
+[108:24] agents in some context and the some
+[108:28] teams were talking about how model
+[108:30] specific hardness is super important.
+[108:32] Some were talking about neutral
+[108:34] hardnesses back and forth and these are
+[108:36] really good debates and we were going
+[108:38] back and forth in Slack till 10:00 in
+[108:42] the night and I said guys time out. I
+[108:44] need to go check on the kids. Uh, so
+[108:47] let's pick it up at 8:00 in the morning.
+[108:49] Of course, then I woke up around 4:30 in
+[108:52] the morning to get ready. And then Quick
+[108:54] actually notified me saying like, "Hey,
+[108:56] I saw you guys were discussing this back
+[108:59] and forth. Here is the research I did uh
+[109:02] and made it into a slide and said you
+[109:04] might want to share it with your team."
+[109:07] That moment was surreal and it started
+[109:10] sending me relevant reports every single
+[109:13] day. And this has really helped us make
+[109:16] the right call.
+[109:19] None of that works without the context
+[109:22] as a building block underneath. Each
+[109:24] layer builds on one before it.
+[109:28] But I want to talk about something new
+[109:30] that we would not be able to announce
+[109:32] today without context.
+[109:35] It starts with something we introduced
+[109:37] last year. AWS DevOps agent. You're
+[109:40] always on teammate for software change
+[109:43] and operations.
+[109:45] When since we announced DevOps agent, it
+[109:47] has taken off like wildfire. Thousands
+[109:50] of you are using it in production and
+[109:53] customers like new run complete disaster
+[109:56] recovery in less than 40 minutes.
+[110:00] We didn't want to stop at DevOps agent
+[110:03] alone. So teams across AWS independently
+[110:07] started innovating to say how do we make
+[110:10] our customers operations life a lot
+[110:12] easier. So of course we started building
+[110:15] specialized agents for networking fin
+[110:18] well architected and tons of other use
+[110:21] cases. But as it turns out, more agents
+[110:25] doesn't always mean it is better because
+[110:27] it actually means more friction because
+[110:29] they are not able to work together and
+[110:32] build off of each other. Also, the
+[110:35] underlying problem is each of these
+[110:37] agencies only its own piece. That means
+[110:40] it is optimizing for what I call as the
+[110:43] local maximum and not the global
+[110:46] maximum. And to make things worse, each
+[110:49] agent needs its own setup, its own
+[110:51] permission, and its own bill. No one
+[110:54] should have to connect to GitHub 20
+[110:56] times.
+[110:58] So, we unified the context underneath
+[111:01] all of them, and now they can work as
+[111:04] one.
+[111:05] So, today I'm excited to introduce the
+[111:08] next evolution of DevOps agent, AWS Ops
+[111:11] agent, now generally available.
+[111:20] It reviews your changes before they
+[111:22] reach production. It moves from your
+[111:24] investigation to resolution faster with
+[111:27] the fixes you can approve. And it goes
+[111:30] deeper with your domain expertise in AI
+[111:33] workloads and architecture with
+[111:35] networking and fin.
+[111:39] Connect your tools once and the
+[111:41] specialists work together to solve your
+[111:43] problems.
+[111:46] And because of context, the more you
+[111:48] use, the sharper it's going to get.
+[111:52] That's why context belongs in your stack
+[111:54] as a new fundamental building block. As
+[111:58] essential as compute, storage,
+[112:00] databases.
+[112:03] We think it is so important that we are
+[112:06] making it free to create and store
+[112:08] context graphs across supported AWS
+[112:12] databases and analytics services.
+[112:16] That's the foundation behind a that are
+[112:19] getting real results today and each
+[112:22] piece is a shift. Databases built for
+[112:25] how agents work. Analytics that run
+[112:29] agents where agents are working and
+[112:31] context that tells agents what your
+[112:34] business means and the customers getting
+[112:36] the most out of these agents are making
+[112:39] these shifts in their own business right
+[112:42] now. To hear what they have learned,
+[112:45] please welcome someone who has worked
+[112:47] alongside these customers side by side
+[112:50] to make them successful. AWS VP of
+[112:53] Frontier AI engineering and services,
+[112:56] Franchesca Vasquez.
+[113:04] Outstanding. Thank you so much, Swami.
+[113:07] Our Frontier AI engineering and services
+[113:10] team average more than 5,500 customer
+[113:13] engagements a year in over 90 countries
+[113:17] helping our customers actually get real
+[113:20] results from agents. The ones getting
+[113:23] the best results from agents are the
+[113:26] ones that notice the ground moving and
+[113:28] spot the assumptions that no longer
+[113:31] hold. Today I want to share lessons from
+[113:35] three companies that are navigating
+[113:38] their own shifts. First, we have to
+[113:41] shift from guessing to seeing. Most
+[113:45] teams change a system. They only partly
+[113:48] understand it. And they only find the
+[113:50] hidden business rules when something
+[113:53] actually breaks. Riointo, one of our
+[113:56] customers, didn't guess. It's a mindto-
+[113:59] ship supply chain. They run on a
+[114:01] 30-year-old system with more than 5,000
+[114:04] tables, 80 schemas, and over 140
+[114:08] applications.
+[114:10] Mapping that by hand, it took them
+[114:12] months. And the picture still came back
+[114:17] incomplete for them. So before changing
+[114:20] anything, Rio Tinto pointed agents at
+[114:23] the system to actually understand it.
+[114:26] Within weeks, they had mapped the entire
+[114:29] estate, its hidden dependencies and
+[114:32] business rules. And that map, that map
+[114:35] is now reusable context for every single
+[114:38] modernization project that they have.
+[114:41] The lesson for all of you, before you
+[114:44] point agents at a legacy system to
+[114:46] change it, point them at it to actually
+[114:50] understand it. Second, we need to shift
+[114:54] from just being fast to being right.
+[114:57] Fast is really easy to build. Fast and
+[115:00] right is very hard. For one of my
+[115:03] favorite customers, the National
+[115:05] Basketball Association, the technology
+[115:08] for them had to reflect the expertise of
+[115:10] the people who understand basketball.
+[115:14] Working closely with the league, our
+[115:16] engineers applied basketball logic to
+[115:19] live tracking data and delivered over
+[115:22] 97% accuracy on all shots. The lesson,
+[115:28] define right with the people who already
+[115:31] do the work before you build for speed.
+[115:34] Their judgment is actually the context
+[115:37] that your agents need. And finally, you
+[115:41] have to shift from bolting on to
+[115:43] building up. Most teams, most teams
+[115:47] treat governance as the last step. They
+[115:50] build the agent, then try to get it
+[115:52] through review, and that's where
+[115:54] eventually it all stalls. So, Marsh,
+[115:58] another customer, built the audit
+[116:00] controls in from the very start. And so,
+[116:03] there was nothing to retrofit before
+[116:06] their reviews. In their first use case,
+[116:08] they reached production about two months
+[116:11] after the work actually began. And Marsh
+[116:14] has kept extending it on their own. So
+[116:18] the lesson for you, building governance,
+[116:21] make speed possible. If your agent has
+[116:25] to pass an audit, build the audit into
+[116:27] it on day one. Rio, they went from
+[116:32] guessing to seeing. the NBA. They went
+[116:35] from fast to right. Marsh went from
+[116:39] bolting on to actually building up. None
+[116:42] of them waited for the technology to
+[116:44] settle. They embraced it. They embraced
+[116:47] the shift on their own data with people
+[116:51] who own the work at the actual table.
+[116:55] And that's what we've learned from
+[116:56] building next to companies like these.
+[116:59] If you want to help making one of these
+[117:01] shifts, our four deployed engineers will
+[117:03] build it alongside each of your teams.
+[117:06] And when they're done, the patterns,
+[117:09] context, and the skills that they built,
+[117:12] they will stay with you. So, let's go
+[117:14] deeper with one company that has made
+[117:17] these shifts across their entire stack.
+[117:20] Please join me in welcoming Maryanne
+[117:24] Johnson who's the EVP and chief product
+[117:26] officer at Cox Automotive.
+[117:36] >> So Marian in retail and wholesale
+[117:40] businesses you are connecting consumers
+[117:42] and dealers to cars. As an example,
+[117:46] millions of people, including myself,
+[117:48] trust Kelly Blue Book and Auto Trader to
+[117:51] actually tell them what their car is
+[117:53] worth. Can you tell the audience what's
+[117:54] different at Cox Automotive today?
+[117:56] >> What's different is a decision that we
+[117:59] made and the decision was being moved
+[118:01] from being data first and AI enabled to
+[118:05] being AI first and data differentiated.
+[118:08] And we actually had a head start. So
+[118:10] about a decade ago, we made a decision
+[118:13] to connect our data, to unify our data,
+[118:15] and make that data available to our
+[118:17] customers and to our team members. And
+[118:20] in 2018, we made the decision to go
+[118:23] allin on AWS cloud. And two years ago,
+[118:27] I'll never forget it, leaving reinvent,
+[118:30] we saw Agentic AI. And on our plane ride
+[118:33] back four hours, we made decisions. And
+[118:35] those decisions were go all in on
+[118:38] Agentic AI. And today we are AI first.
+[118:42] And that data in that context has been a
+[118:45] force multiplier across our 29,000
+[118:48] employees. It's across our 13 major
+[118:52] brands. And just to give you an example,
+[118:54] 17 billion vehicle valuations a year.
+[118:57] It's incredible. Most of the customers
+[119:00] that I actually get an opportunity to
+[119:02] speak with are always asking about how
+[119:03] can AI help them go faster? How's Cox
+[119:06] Automotive thinking about it? Yeah, we
+[119:08] we stopped asking how to go 20% faster.
+[119:11] We started saying how do we go 20 times
+[119:14] faster. So how we build had to go first
+[119:18] software development now agentic
+[119:20] software development. We had to
+[119:22] transform and actually prove what was
+[119:25] possible. And for those wins that we saw
+[119:28] in that that became the fuel for the
+[119:31] next wave of the actions that we were
+[119:33] taking. It gave our business the reason
+[119:35] to believe that the value was real, that
+[119:38] it was very real. And the move that we
+[119:40] made, we made those in waves that were
+[119:43] agentic first approaches. And the first
+[119:45] wave built the guard rails and every
+[119:49] wave after that inherited them.
+[119:52] You know, it's 20 times faster is our
+[119:54] goal that we are talking about and we're
+[119:57] already seeing results today. Our 8,000
+[120:00] person engineering team is already
+[120:02] moving 40% faster. We're also seeing the
+[120:06] equivalent amount of throughput gain and
+[120:08] we're seeing close to 50% from a quality
+[120:12] uh gain as well. That's incredible. And
+[120:14] the human accountability for the code
+[120:16] that goes into production that is always
+[120:19] part of that accountability and it's
+[120:21] non-negotiable.
+[120:22] When we talk about our how, this how is
+[120:25] now our unlock for growth and innovation
+[120:28] for our customers. We have over a
+[120:30] hundred AI powered solutions in market
+[120:34] for our customers today and that's
+[120:36] growing.
+[120:38] I'll give an example of that, Francesca.
+[120:40] Our virtual contact assistant is one and
+[120:43] it is powered with those unique data
+[120:45] insights that we just talked about and
+[120:47] it's been our fastest added um sell-on
+[120:50] product. It's over a thousand dealers
+[120:52] that now have an AI powered engagement.
+[120:54] It is 25 times faster in what it's
+[120:57] delivering and a 10% lift in engagement
+[121:00] and it is still early days. I would say
+[121:02] that you really just need to buckle up
+[121:04] for what's coming next.
+[121:05] >> Yeah, I agree. So, you ended up taking
+[121:08] this to the whole company, but you did
+[121:09] something very interesting. You paused.
+[121:12] Most of the companies would have kept
+[121:14] running. Can you tell us a little bit
+[121:16] about why you end up pausing?
+[121:17] >> I can. When you think about a whole
+[121:20] company unlock, we needed every team to
+[121:23] be able to act on live data. Data that
+[121:26] they could do more than just answer
+[121:27] questions from things that they could
+[121:29] build safety into their workflows into
+[121:32] the agents they were creating on the
+[121:34] things that actually ran their work. And
+[121:37] the results were in on what we just
+[121:38] talked about. The business believed in
+[121:40] what we were doing and being AI first.
+[121:42] We could have kept going, but instead
+[121:44] instead we did something that was really
+[121:46] kind of counterintuitive.
+[121:48] We paused scaling to get the foundation
+[121:52] right before we unleashed it across the
+[121:54] entire company. We built in identity. We
+[121:57] built in connections. We built in those
+[121:59] guard rails so that every team could
+[122:02] just get on the platform and drive. That
+[122:05] is what we designed and we call it a
+[122:07] freedom in a framework.
+[122:08] >> It's extremely inspiring. All of our
+[122:10] customers here have choice. You had
+[122:13] choice. Why? Why AWS? Well, in thinking
+[122:16] about that decision, we chose AWS to
+[122:19] take it to the rest of the company
+[122:20] because we needed a partner that we had
+[122:22] already established trust with
+[122:25] innovating at a pace of change that also
+[122:28] gave us optionality. That choice means
+[122:31] thinking about different models
+[122:32] availability through Amazon Bedrock. a
+[122:35] connected stack and let me actually say
+[122:37] that again. A connected stack that is
+[122:41] going to handle the built-in security,
+[122:43] the risk that we all know now is actual
+[122:47] ta st uh table stakes. You can't live
+[122:50] without it. Trust is a first principle.
+[122:53] We had a high trust model already
+[122:56] innovating together and a lot of people
+[122:58] are talking about what we're talking
+[122:59] about right now. Not a lot are moving at
+[123:02] the same pace. AWS was well down the
+[123:05] path with real capabilities, evidence of
+[123:08] value already being delivered and a team
+[123:11] that understands scale and security and
+[123:14] what it actually takes for an enterprise
+[123:17] to win. We go fast. AWS goes fast and so
+[123:22] we leaned in closer than we've ever
+[123:24] leaned in before building together on
+[123:26] AWS quick. So what happens when
+[123:30] everybody Marian at Cox Automotive
+[123:32] actually builds in the same way?
+[123:34] >> I think every day when you think about
+[123:36] it, every associate's productivity it
+[123:38] levels up from day one. Whether you're a
+[123:42] marketer, whether you're an accountant,
+[123:44] whether you're a talent um acquisition
+[123:46] um recruiter, you are building the
+[123:49] workflows and the agents that actually
+[123:50] run your work, but you're also doing it
+[123:53] on the same foundation that our
+[123:55] engineers are building on. This year
+[123:57] alone, teams across every function
+[124:00] deployed over 173 AI powered processes
+[124:04] and saved over more than 20,000 hours.
+[124:08] I would say that speed makes the
+[124:10] headline, but the real thing is access.
+[124:14] That is the story. FPNA uses AWS quick.
+[124:18] They took a 3-day plus deck that the CFO
+[124:20] expected and took it down to an hour.
+[124:22] There was another team that had a um
+[124:26] homegrown solution that didn't have an
+[124:28] API to it and they were able to access
+[124:30] it and ask information and questions
+[124:32] that they have been asking for years.
+[124:34] And I would say to you as you get going
+[124:35] on this, it just compounds. The value
+[124:38] compounds. Every workflow a team builds
+[124:42] adds to that unified context. And I say
+[124:45] next that we're exploring AWS context.
+[124:48] We're looking at DUT DB. If you haven't,
+[124:50] I guess you saw it earlier. It's super
+[124:52] exciting. We think that's going to help
+[124:54] us understand our data more and actually
+[124:57] move quicker. And I would say that this
+[125:00] is not just a testimonial of what we
+[125:03] have done when you're listening to this.
+[125:05] It's a call to action. Everybody here is
+[125:09] thinking whether you're listening uh and
+[125:11] streaming it or whether you're in the
+[125:13] room. Everybody here can do what we're
+[125:15] doing if you're not already doing that.
+[125:18] Everything rises and falls on
+[125:20] leadership. It requires a vision. And
+[125:23] you heard it in what you just said a
+[125:24] minute ago. You got to embrace the
+[125:26] shift. You have to have a bias for
+[125:28] action and you have to put yourself in
+[125:31] motion. And I would say that 2027 is
+[125:34] going to be the year that Agentic AI
+[125:36] touches every corner of our business.
+[125:40] With our 128year history, that means
+[125:43] that we're going to be here 128 years
+[125:46] from now still making the world a better
+[125:49] place. And I want to give a huge shout
+[125:51] out to my team that's here who has made
+[125:53] all of this possible and is going to
+[125:55] take us where we need to go.
+[125:56] >> Yeah. Incredible, incredible journey.
+[125:59] Uh, you heard the call to action,
+[126:02] Maryanne. What just what a journey. So,
+[126:04] a few things I want to recap for you.
+[126:06] Okay. Um, engineering went first.
+[126:09] >> Y,
+[126:09] >> you ended up pausing to get the
+[126:11] foundation right. And now the entire
+[126:14] company is building on this platform and
+[126:17] in this way. On behalf of the reinvent
+[126:19] team in AWS, we want to thank you so
+[126:21] much for your leadership and thank you
+[126:23] the Cox Automotive partnership. Yeah.
+[126:30] All right.
+[126:32] At the start of today, I told you that
+[126:35] if getting agents into production has
+[126:37] been harder than you imagine, it's not
+[126:40] just you. Agents are built on data. And
+[126:44] the ones that make it are built on the
+[126:46] right data infrastructure.
+[126:49] And when thousands of agents work
+[126:51] together at machine speed, they put
+[126:54] demands on the data infrastructure that
+[126:56] are old assumptions as never
+[126:59] anticipated. So today we challenge those
+[127:02] very assumptions.
+[127:04] Your database is no longer the
+[127:06] bottleneck. Aurora is agent ready. With
+[127:09] Aurora, agents can test their changes on
+[127:12] their own and it grows with the
+[127:13] applications as their scale and ideation
+[127:17] grows.
+[127:19] And in analytics, a question no longer
+[127:21] has to travel to a distant query engine.
+[127:24] The engine comes to the work on open
+[127:26] data that works across your tools.
+[127:30] And context is a new fundamental
+[127:32] building block that is as essential as
+[127:35] compute, storage, database, and
+[127:37] analytics. You stop teaching every agent
+[127:40] the meaning behind your business. Your
+[127:43] experts knowledge becomes a shared
+[127:45] foundation that everyone human and
+[127:47] agents can build on.
+[127:51] We got a lot of ground over the last few
+[127:53] days. So let me put it all in one
+[127:56] picture. At the base is the
+[127:58] infrastructure for cloud and AI that
+[128:00] Matt showed you yesterday.
+[128:04] And just as important alongside is the
+[128:07] data infrastructure that every agent
+[128:10] depends on. Your database and analytics
+[128:13] connected without pipelines.
+[128:15] Context sits on this data and tells
+[128:18] those agents what it needs. And about
+[128:21] that you can have your agents running on
+[128:24] agent core or across your data and
+[128:27] models with all the trust and depth
+[128:30] framework powered by green light.
+[128:35] The agents you have seen this week are
+[128:38] built on all of it and all of it rests
+[128:41] on trust, governance and security. You
+[128:44] have all the tools to build whatever you
+[128:47] can imagine. But as I leave you today, I
+[128:51] want to remind you where the real
+[128:53] innovation comes from.
+[128:56] And that innovation comes from you. It
+[129:00] is the engineer who has built an skill
+[129:03] and an agent that is saving 2700 teams
+[129:07] to avoid repeated work. It is the
+[129:09] engineer who is helping automate their
+[129:12] contact center so that patients do not
+[129:14] have to wait for 30 minutes to an hour.
+[129:17] It is the engineer who is accelerating
+[129:19] drug discovery and it is the engineer
+[129:22] who is automating most of the boring
+[129:25] redundant work so that they can innovate
+[129:27] on behalf of customers. with all these
+[129:30] amazing tools. I can't wait to see what
+[129:32] you all build in the next year. Thank
+[129:35] you.
+[130:06] Hello, hello, and welcome back to the
+[130:08] expo floor at AWS reinvent 2026. We just
+[130:11] watched the data in AI keynote. My name
+[130:13] is Fiona McCann. I'm a solutions
+[130:15] architect at AWS and a host of AWS live
+[130:18] streams with AM.
+[130:19] >> Hi, I'm AM Grabbelli. I am a principal
+[130:21] developer advocate on the AWS game day
+[130:23] team. What a keynote. We've got special
+[130:26] guests here to talk just all about this
+[130:29] keynote. Brooke.
+[130:30] >> Yes. Hi. I'm Broo. I'm a senior
+[130:31] developer advocate at AWS and I work
+[130:33] across Agentic AI and automated
+[130:35] reasoning.
+[130:36] >> And hi Nick Walsh, principal
+[130:37] technologist working over on the AWS
+[130:39] keynote team. So
+[130:40] >> yeah,
+[130:40] >> what a keynote.
+[130:41] >> Wait, hold on. We got somebody from the
+[130:43] keynote team. That seems almost planned.
+[130:45] >> Well, all my secrets are now the world's
+[130:47] secrets because we got to watch the
+[130:48] keynote together, right? So, uh, lots of
+[130:51] interesting things. I have lots of
+[130:53] things I want to talk about. We can
+[130:54] start with what jumped out at any of
+[130:56] you.
+[130:56] >> I mean, first, Nick, I have to say
+[130:57] you're just like Regina George. Your
+[130:59] hair is full of secrets, but
+[131:01] >> So, we're making databases AI and agent
+[131:04] ready. Yes.
+[131:05] >> Tell us about that, Nick.
+[131:06] >> Sure. Well, uh, there were so many
+[131:08] different areas, but to try to keep it
+[131:10] as brief as possible, I think we look at
+[131:12] database, analytics, and storage.
+[131:14] >> Uh, across databases, trying to find
+[131:16] ways to make them more agent ready. In
+[131:19] particular, agents just have different
+[131:21] demands. The way they interact with
+[131:22] databases are fundamentally different
+[131:24] than humans and the way traditional SAS
+[131:26] applications do. So when we see native
+[131:28] branching coming directly into our
+[131:31] database in Aurora, a really big step
+[131:33] forward there.
+[131:34] >> Then in analytics, the physics of
+[131:37] analytics is shifting. That was
+[131:38] something that they said.
+[131:39] >> We saw a bit of that yesterday too with
+[131:41] hotness coming in talking about duct DB
+[131:43] and the integration with duct DB into
+[131:46] Athena and things like that. And then
+[131:48] the roll out across other analytics
+[131:49] services later on as well. Uh and then
+[131:52] we got another hness up here.
+[131:54] >> Another honest another day, another
+[131:55] hotness. Maybe he'll go three for three
+[131:57] tomorrow or be in the partner keynote
+[131:58] maybe. I don't know. You'll have to see
+[132:00] >> a live demo. Yeah. Like I know a lot of
+[132:03] people have heard of DB. Many folks have
+[132:05] used it. But he did this demo where he
+[132:07] uh quered across three billion rows of
+[132:10] paret.
+[132:10] >> Easy peasy. And the the response was so
+[132:13] fast that I was like, "Oh, I I thought
+[132:16] the terminal was just telling me it
+[132:17] started the job. No, the job was just
+[132:18] done already." So just incredible stuff.
+[132:21] Um,
+[132:23] >> also bringing uh bringing that to again
+[132:26] duck scale. So making not just one duck,
+[132:28] a a scale out of duck to Athena and
+[132:30] beyond. Super exciting. And another
+[132:32] thing with physics uh
+[132:34] >> don't tell me that
+[132:35] >> the convergence of database analytics,
+[132:37] right? Those two things coming together.
+[132:38] Part of the unsexy part of working in in
+[132:41] the world of data is like all the
+[132:42] plumbing in the ETL code you'd usually
+[132:44] have to do and that that then defines
+[132:45] the timeline for a project of what you
+[132:47] could build. And so that integration of
+[132:49] Aurora Postgress with S3 tables means
+[132:52] that you no long the cost of the time
+[132:54] cost of building that implementation
+[132:55] goes to zero. So your data can
+[132:57] interchange your applications can build
+[132:58] with native interchange between object
+[133:00] storage and your database records.
+[133:02] >> Absolutely. And we got to see some
+[133:03] customers actually come on to as well
+[133:05] and talk about how you know they've been
+[133:07] integrating this like data first um
+[133:10] perspective. Can you talk about Cox and
+[133:12] uh Delta perhaps?
+[133:14] >> Yeah,
+[133:14] >> I loved it. No, you go ahead. I just
+[133:16] This is great. You have way more insight
+[133:17] than I do. So go off.
+[133:18] >> Well um uh I I'll start with Cox. They
+[133:21] were the ones at the tail end there. Uh
+[133:23] they had a slide that I think told the
+[133:26] story well which was that it's it's not
+[133:28] just one pointed solution at one layer.
+[133:31] It is everything working together and it
+[133:33] starts at the bottom with data doing
+[133:35] that in an efficient way S3 using tables
+[133:37] with parquet then um being able to query
+[133:40] that effectively in the middle and then
+[133:41] ultimately up top they're big users of
+[133:43] AWS quick and and I think one of the
+[133:46] things that they hit on but we also
+[133:47] heard and saw with some of the other
+[133:48] launches is it's not just enough to have
+[133:51] a solution that works generically for
+[133:53] like an application or uh you can have
+[133:55] all of your data in the world but if you
+[133:56] can't get extract meaning from it it
+[133:58] doesn't solve the end time problem right
+[133:59] this is all about doing things. And so
+[134:02] like being able to make that all work
+[134:04] well together, have the performant
+[134:06] foundation, have the meaning on top of
+[134:07] it that all your applications can
+[134:09] access, and then at the top layer,
+[134:10] either applications you've built
+[134:11] yourself or solutions like the quick
+[134:13] industry solutions, just helps it all
+[134:15] tie together so that when we're trying
+[134:17] to get real work done, it does it faster
+[134:19] and more accurately.
+[134:20] >> Yeah. Like we talked about maturity
+[134:21] before the stream, like looking at the
+[134:23] maturity in the space, and I think that
+[134:24] was a good example of like what that
+[134:26] looks like across the entire stack
+[134:27] working together. Yeah.
+[134:28] >> Yeah. And you know people have been
+[134:30] saying for a while the models nowadays
+[134:31] are more than intelligent enough for
+[134:33] lots of things. And so the question then
+[134:34] becomes very obvious like what is the
+[134:36] solution? What do we have to unblock
+[134:38] from? And so I think that to your point
+[134:39] this maturing is like dealing with the
+[134:40] unsexy but very real problems that are
+[134:44] holding back the potential that everyone
+[134:46] knows this has. So
+[134:47] >> absolutely and you know I wish we had
+[134:49] more time to dive into them with you
+[134:50] here but thank you for giving us that
+[134:51] brief overview. And if anyone's
+[134:53] listening right now and wants to dive
+[134:54] even deeper, stay with us here on uh the
+[134:56] live stream and we will be bringing
+[134:58] these experts to you for some segments
+[135:01] uh throughout the week.
+[135:27] Hey,
+[135:32] hey,
+[135:34] hey.

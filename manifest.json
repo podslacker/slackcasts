@@ -443,5 +443,23 @@
     "audio_duration_seconds": 2465,
     "episode_summary": "AWS CEO Matt Garman used the re:Invent 2026 keynote to argue that agents are becoming the heaviest users of cloud services\u2014and that infrastructure, analytics, and security designed for human-paced work won\u2019t hold up under agent workloads. DoorDash CEO Tony Xu, DuckDB co-creator Hannes M\u00FChleisen\u2026",
     "episode_number": 22
+  },
+  "AWS reInvent 2026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html": {
+    "title": "Data \u0026 AI Keynote | AWS re:Invent 2026",
+    "video_url": "https://www.youtube.com/watch?v=ELLEbQ2o83M",
+    "published_at": "2026-12-02T22:31:37.1411608+00:00",
+    "hosts": 2,
+    "host1_name": "MIKE",
+    "host2_name": "JORDAN",
+    "num_frames": 6,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "onyx",
+    "voice_host2": "nova",
+    "audio_url": "https://podslacker.com/slackcasts/AWS reInvent 2026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_podcast.mp3",
+    "audio_file_size_bytes": 35277312,
+    "audio_duration_seconds": 2204,
+    "episode_summary": "In the AWS re:Invent 2026 Data \u0026 AI keynote, Swami Sivasubramanian, Andy Warfield and Franchesca Vasquez argued that getting agents into production is as much a data infrastructure problem as a model problem. Hannes M\u00FChleisen demonstrated DuckDB on a laptop, while Delta\u2019s Britney Doncaster and Cox\u2026",
+    "episode_number": 23
   }
 }
