@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:31:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:20:53 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -18,6 +18,20 @@
     </itunes:owner>
     <podcast:guid>5b44e090-4e03-63ed-4ede-1bb642001cee</podcast:guid>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AWS re:Invent 2026 - AWS Partner Keynote</title>
+      <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html</link>
+      <description><![CDATA[At the AWS re:Invent 2026 Partner Keynote, AWS partner chief Ruba Borno used migration, Marriott’s hotel systems overhaul, and Presidio’s internal AI rollout to argue that agents pay off when teams redesign the work, not when they automate the same steps. Marriott’s Drew Pinto and Presidio’s Bob…]]></description>
+      <guid isPermaLink="false">lphJhplchWQ</guid>
+      <pubDate>Thu, 03 Dec 2026 13:20:44 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_podcast.mp3" length="30615552" type="audio/mpeg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>PodSlacker</itunes:author>
+      <itunes:duration>1913</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_script.txt" type="text/plain" />
+    </item>
     <item>
       <title>Data &amp; AI Keynote | AWS re:Invent 2026</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html</link>
