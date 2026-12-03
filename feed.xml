@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:50:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:49:07 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -18,6 +18,20 @@
     </itunes:owner>
     <podcast:guid>5b44e090-4e03-63ed-4ede-1bb642001cee</podcast:guid>
     <podcast:locked>no</podcast:locked>
+    <item>
+      <title>AWS re:Invent 2026 - Technical Innovations Keynote</title>
+      <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html</link>
+      <description><![CDATA[AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS…]]></description>
+      <guid isPermaLink="false">0wajYQ2eZGA</guid>
+      <pubDate>Thu, 03 Dec 2026 22:48:58 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_podcast.mp3" length="29751168" type="audio/mpeg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>PodSlacker</itunes:author>
+      <itunes:duration>1859</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_script.txt" type="text/plain" />
+    </item>
     <item>
       <title>Technical Innovations Keynote | AWS re:Invent 2026</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/technical_innovations_keynote_aws_reinvent_2026_21BVC7VKge8_page.html</link>
