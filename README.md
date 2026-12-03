@@ -15,6 +15,7 @@
 
 | Video | Published | Transcript |
 |-------|-----------|------------|
+| [Technical Innovations Keynote | AWS re:Invent 2026](https://podslacker.github.io/slackcasts/AWS reInvent 2026/technical_innovations_keynote_aws_reinvent_2026_21BVC7VKge8_page.html) | 2026-12-03 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/technical_innovations_keynote_aws_reinvent_2026_21BVC7VKge8_transcript.txt) |
 | [AWS re:Invent 2026 - AWS Partner Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html) | 2026-12-03 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_transcript.txt) |
 | [Data & AI Keynote | AWS re:Invent 2026](https://podslacker.github.io/slackcasts/AWS reInvent 2026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html) | 2026-12-02 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_transcript.txt) |
 | [AWS re:Invent 2026 - CEO Keynote with Matt Garman](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html) | 2026-12-02 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_transcript.txt) |

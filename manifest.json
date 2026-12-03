@@ -479,5 +479,23 @@
     "audio_duration_seconds": 1913,
     "episode_summary": "At the AWS re:Invent 2026 Partner Keynote, AWS partner chief Ruba Borno used migration, Marriott\u2019s hotel systems overhaul, and Presidio\u2019s internal AI rollout to argue that agents pay off when teams redesign the work, not when they automate the same steps. Marriott\u2019s Drew Pinto and Presidio\u2019s Bob\u2026",
     "episode_number": 24
+  },
+  "AWS reInvent 2026/technical_innovations_keynote_aws_reinvent_2026_21BVC7VKge8_page.html": {
+    "title": "Technical Innovations Keynote | AWS re:Invent 2026",
+    "video_url": "https://www.youtube.com/watch?v=21BVC7VKge8",
+    "published_at": "2026-12-03T20:50:49.7337927+00:00",
+    "hosts": 2,
+    "host1_name": "MIKE",
+    "host2_name": "JORDAN",
+    "num_frames": 6,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "onyx",
+    "voice_host2": "nova",
+    "audio_url": "https://podslacker.com/slackcasts/AWS reInvent 2026/technical_innovations_keynote_aws_reinvent_2026_21BVC7VKge8_podcast.mp3",
+    "audio_file_size_bytes": 34268160,
+    "audio_duration_seconds": 2141,
+    "episode_summary": "In the final keynote of AWS re:Invent 2026, AWS Chief AI and Technology Officer Matt Wood was joined by Trainium presenter Ron, Odyssey CEO Oliver Cameron, AWS distinguished engineer Colm MacC\u00E1rthaigh, and AWS CISO Amy Herzog. Wood\u2019s argument was that the environment teams build in determines what\u2026",
+    "episode_number": 25
   }
 }
