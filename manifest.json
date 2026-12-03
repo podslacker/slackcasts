@@ -497,5 +497,23 @@
     "audio_duration_seconds": 2141,
     "episode_summary": "In the final keynote of AWS re:Invent 2026, AWS Chief AI and Technology Officer Matt Wood was joined by Trainium presenter Ron, Odyssey CEO Oliver Cameron, AWS distinguished engineer Colm MacC\u00E1rthaigh, and AWS CISO Amy Herzog. Wood\u2019s argument was that the environment teams build in determines what\u2026",
     "episode_number": 25
+  },
+  "AWS reInvent 2026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html": {
+    "title": "AWS re:Invent 2026 - Technical Innovations Keynote",
+    "video_url": "https://www.youtube.com/watch?v=0wajYQ2eZGA",
+    "published_at": "2026-12-03T22:48:58.7414551+00:00",
+    "hosts": 2,
+    "host1_name": "MIKE",
+    "host2_name": "JORDAN",
+    "num_frames": 12,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "onyx",
+    "voice_host2": "nova",
+    "audio_url": "https://podslacker.com/slackcasts/AWS reInvent 2026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_podcast.mp3",
+    "audio_file_size_bytes": 29751168,
+    "audio_duration_seconds": 1859,
+    "episode_summary": "AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS\u2026",
+    "episode_number": 26
   }
 }
