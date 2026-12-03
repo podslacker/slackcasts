@@ -1,0 +1,1147 @@
+﻿[02:31] Please welcome the Vice President of Global
+[02:33] Specialists and partners at AWS,
+[02:36] Doctor Ruba, Borno.
+[02:55] Hello Las Vegas and good morning.
+[02:59] Good afternoon and good evening for everyone watching
+[03:02] us around the world.
+[03:03] A special hello to my family at home.
+[03:05] I want to welcome all of you to the AWS partner keynote.
+[03:14] We just saw some key moments in a person's
+[03:17] life that create a before and an after.
+[03:23] We have all had those moments.
+[03:26] I want each of you to take a second and think about yours.
+[03:32] For me, it was when I was a child and my family had a one way
+[03:37] plane ticket to a new country.
+[03:40] And in that moment, everything that I knew my school,
+[03:44] my friends, my language became part of my before and I had to
+[03:50] learn everything all over again.
+[03:53] The neural connections in my brain just didn't work here
+[03:58] and it was overwhelming.
+[03:59] But this new place held so much opportunity.
+[04:03] So how would I learn to thrive?
+[04:07] What helped us so much were people who we met when we arrived,
+[04:11] people who'd been through the process before,
+[04:13] who knew the ropes, who were willing to share their experience.
+[04:16] They showed us which schools were the best,
+[04:19] what to do, and even taught me slang.
+[04:22] Every interaction helped me build new connections in my brain,
+[04:26] building new skills faster than I could have on my own.
+[04:32] Because of what AI has changed for all of us,
+[04:36] we are now all experiencing a pivotal moment that defines
+[04:40] our before and or after.
+[04:43] In the before. Curiosity
+[04:46] often ended with a question because finding the answer took
+[04:50] too long and now curiosity Leads straight to discovery.
+[04:56] Ask the question and technology can help you find the answer.
+[05:00] Test the idea and then take the next step.
+[05:04] So we're moving from wondering what is out there to knowing what is.
+[05:09] And from what we've always done to what we never thought possible.
+[05:14] So today you'll see global customers,
+[05:18] partners and builders show you how they're thriving in this new world
+[05:23] because the opportunity for your business has never been bigger.
+[05:29] In order to capture that opportunity,
+[05:32] you need to rewire your organization's brain.
+[05:35] Now at AWS,
+[05:37] we've been through that rewiring ourselves.
+[05:39] We've worked with thousands of customers and partners.
+[05:42] We've learned what it takes to succeed and fail.
+[05:46] And today, we're here to share it with you so you can
+[05:49] make faster connections,
+[05:51] draw on the information from those connections,
+[05:53] produce insights, act on them,
+[05:56] and realize the power of a different perspective.
+[06:00] So let's get started with speed.
+[06:02] A brain gets smarter by how fast it signals
+[06:05] travel and how quickly the connections form.
+[06:08] That's why we focus on how fast you can get your data to the cloud.
+[06:14] And AWS transform plays a critical role in that.
+[06:17] It helps customers migrate to the cloud in about half
+[06:20] of the time on average,
+[06:21] and then rapidly scale on AWS.
+[06:24] And because it's composable, you can plug in,
+[06:27] bring your own agents, your own tools,
+[06:29] your own industry workflows.
+[06:32] More than 25 partners have already plugged in,
+[06:35] bringing fit for purpose migration tooling to customers
+[06:38] who need to move fast.
+[06:41] But there was something that was still slowing us down.
+[06:46] And it wasn't technology. It was funding approvals.
+[06:53] So despite technology that automated and accelerated migrations,
+[06:58] our funding process was largely still manual.
+[07:01] And it delayed migration starts for you and
+[07:03] your customers by days or even weeks,
+[07:07] which is why I'm excited about the launch of the Agentic
+[07:10] Migration Acceleration Program experience in AWS transform.
+[07:20] It is finally time for the money to move as fast as the technology.
+[07:25] You now have one Agentic workflow from
+[07:28] the first opportunity to the final payout.
+[07:31] This means you can start sooner,
+[07:33] bring the customer assessment you've already done,
+[07:36] or if you don't have one yet, transform can help you scope it out,
+[07:40] scope the environment.
+[07:41] The agent then reads and qualifies your deals.
+[07:44] Tags it. Your customer can then accept the agreement with one click
+[07:49] and then partner cash and customer credits are dispersed from real
+[07:53] time revenue data with no manual claims all within AWS transform.
+[08:00] And many of you are seeing the results of
+[08:02] integrating with AWS Transform cognition.
+[08:06] Built an AI software engineer powered by Amazon Bedrock
+[08:09] and integrated with AWS transform their customers.
+[08:13] Legacy code is analyzed, translated into requirements,
+[08:17] and new modern code is written and tested.
+[08:19] Compressing the timeline to migrate and modernize using Devon cognition
+[08:26] helped Mercedes Benz quickly migrate about 200,000 lines of legacy code.
+[08:32] What Mercedes thought would take eight months only took eight days.
+[08:40] So the faster you migrate,
+[08:42] the sooner your data can power your business.
+[08:45] But like neurons in a brain,
+[08:48] data needs connections Being in the cloud
+[08:51] doesn't always mean it's within reach.
+[08:59] Data that's locked in silos, even in the cloud,
+[09:03] is sensory deprivation for your organization's brain,
+[09:07] because the brain can only learn from what it can sense.
+[09:11] Yesterday, Matt Garman shared our open data strategy,
+[09:15] including new services like AWS context,
+[09:18] which builds a live governed
+[09:20] context layer across a customer's data estate so agents can
+[09:25] answer questions using the whole brain of their business.
+[09:29] And the customer benefits are tangible.
+[09:33] Take Zeta Global.
+[09:34] They're a marketing technology company.
+[09:36] They help brands act on their end customer data.
+[09:40] Zeta grew fast through more than ten acquisitions.
+[09:44] Each acquisition added valuable data,
+[09:46] but also its own systems,
+[09:48] and Zeta wanted to take advantage of the breadth of all of these
+[09:52] companies that they acquired and to have an integrated,
+[09:55] connected view across their business.
+[09:58] With the help of AWS and snowflake and AWS Open Data
+[10:02] launch partner Zeta's,
+[10:03] marketers now have a unified data view across all of
+[10:07] their organizations that refreshes in minutes.
+[10:10] They help Zeta operationalize its data into more than 10,000
+[10:14] Apache iceberg tables in Amazon S3 tables to get that unified view.
+[10:19] And not only that, their compute costs are also down 50%.
+[10:26] So we're hearing from other customers that they want to know
+[10:31] which partners can help them get the most out of their data.
+[10:37] That's why we're launching the Open Data Interoperability category
+[10:42] in the AWS Data Competency.
+[10:49] Now, this category recognizes partners whose platforms keep
+[10:52] customer data open and portable,
+[10:54] so the appropriate engine or agent with the right
+[10:57] credentials can use it.
+[11:01] And when your data is open and accessible,
+[11:03] information from across your organization can finally
+[11:06] inform every decision.
+[11:09] So you can connect the dots between data points,
+[11:12] surface what's relevant, and unlock insights that matter.
+[11:17] And that is why we built AWS quick.
+[11:21] It brings you your data and the agents that can act on it all in one
+[11:25] place where your work gets done.
+[11:27] More than 40 ISVs have already integrated with AWS quick
+[11:31] to help your customers get actionable insights to run
+[11:34] their businesses effectively.
+[11:37] Take Salesforce. It's more than where CRM data lives.
+[11:41] There's business logic. There's workflows.
+[11:44] There's guardrails and trust that companies have spent years building.
+[11:49] They recognized a shift in how work was getting done,
+[11:52] and decided to deliver all of their capabilities using AI force.
+[11:56] And our team worked with Salesforce to bring that
+[11:58] experience into AWS quick.
+[12:02] When a quick agent works in Salesforce,
+[12:04] it works the same way your team would.
+[12:06] It opens records, updates, opportunities,
+[12:09] and follows the processes and permissions you've already set.
+[12:13] Every change is logged so you know who did what,
+[12:16] when, and because of the integrated experience,
+[12:19] you never have to switch tools to do it.
+[12:22] That context is what lets you turn insight into action.
+[12:26] Here's a great example.
+[12:28] Proofpoint in AWS partner use this integration to transform
+[12:32] how they protect their customers from cyber threats.
+[12:35] When a new threat was detected,
+[12:37] their experts sent each customer recommendations by preparing a
+[12:41] Salesforce case by hand that would reach the customer in over six days.
+[12:46] Now quick, does all of that work automatically,
+[12:49] and recommendations are reaching customers in a third of the time,
+[12:53] freeing up Proofpoint experts to spend time with their customers.
+[12:58] That is the power of great connections,
+[13:01] access and insight to help you drive outcomes for the business.
+[13:07] For a business like Marriott,
+[13:09] the important outcome was to delight their customers.
+[13:12] It took a village of partners to help them get there.
+[13:17] Here to tell us how.
+[13:18] Please welcome Marriott's Executive Vice president and Chief Revenue
+[13:23] and Technology officer, Drew Pinto.
+[13:33] Thank you and welcome.
+[13:35] Just it's an honor for me to be here and to have a few minutes
+[13:38] on stage to tell you our story.
+[13:40] So thank you so much. So let's get started. So a wedding.
+[13:45] A long awaited family reunion.
+[13:47] The first business trip after landing a dream job.
+[13:50] The vacation you planned for years.
+[13:52] Every day, millions of people trust Marriott to be part of
+[13:55] life's most important moments.
+[13:57] And at its core, our business is about people.
+[14:02] So Marriott started in 1927 as a nine seat root beer
+[14:06] stand in Washington, DC.
+[14:08] Back then, our founders weren't thinking about hotels.
+[14:11] They were thinking about the people they served and building
+[14:13] a business around their needs.
+[14:15] As those needs evolved, so did Marriott.
+[14:17] From one restaurant to more than 30 hotel brands and 10,000 properties.
+[14:22] That's a long way from a nine seat root beer stand.
+[14:27] But as we look to our next 100 years,
+[14:30] we face a different challenge.
+[14:32] How do we continue to win?
+[14:34] As technology becomes an essential contributor to our success?
+[14:39] Well, the first step in that journey was
+[14:41] to be honest about our starting point.
+[14:43] Our technology was built for another age.
+[14:46] Our core systems were 40 year old legacy mainframes
+[14:48] and point solutions,
+[14:50] and they weren't designed to work together.
+[14:52] Data did not connect,
+[14:54] so it was hard for us to get a complete look at
+[14:56] a customer journey or a hotel's performance.
+[14:58] Change control was onerous.
+[15:00] Even a single feature change needed weeks of integration
+[15:03] testing and at the same time,
+[15:05] growing demands around privacy, security, and of course,
+[15:08] AI made the challenge even more daunting and urgent.
+[15:14] Oh, by the way, we had to do this while keeping our
+[15:17] hotels operating and bringing thousands of associates,
+[15:21] owners, and franchisees along with us through the
+[15:23] change and through it all,
+[15:25] we couldn't lose sight of what makes Marriott special.
+[15:28] Hospitality is and will always be people serving people.
+[15:34] That's what guided our technology and AI strategy,
+[15:37] because at Marriott, technology isn't the goal,
+[15:40] it's the fuel.
+[15:42] It helps us grow, elevates the guest experience,
+[15:45] and gives us our associates, the tools to do what they do best.
+[15:50] To get there, we focus on three priorities.
+[15:53] First, fuel Marriott's growth.
+[15:56] We recognize early on that our outdated technology was
+[15:59] an impediment to that growth.
+[16:01] Now technology helps us generate demand,
+[16:03] drive profitability,
+[16:05] and create personalized experiences that keep our guests coming back.
+[16:10] Second, deliver products and services that people love.
+[16:14] That means experiences that guests enjoy.
+[16:16] Tools that associates value,
+[16:18] and solutions that help owners run stronger businesses.
+[16:21] We call this approach human centered, tech enabled.
+[16:25] The goal isn't to have an associate staring at the screen.
+[16:28] It's to give them more time to focus on the guest in front of them.
+[16:33] And third, build the foundation for what's next.
+[16:36] An approach that I call built to evolve our technology
+[16:40] foundation is complex,
+[16:42] but the approach is actually straightforward.
+[16:44] We use best in class products for core systems,
+[16:47] working closely with partners to shape
+[16:49] those solutions to meet our needs.
+[16:51] Where we differentiate is how we bring those capabilities together
+[16:55] to create better experiences for customers and associates,
+[16:58] and drive value for our business.
+[17:01] To do that, we build something new.
+[17:03] So we went from a fragmented
+[17:04] network of solutions to a patent pending orchestration platform
+[17:08] that connects systems and data through a cloud enabled,
+[17:11] component based architecture.
+[17:15] It supports all modern interface protocols,
+[17:17] including MCP with security, governance,
+[17:20] and data integration built right in.
+[17:22] This gives us the flexibility we never had before,
+[17:25] allowing us to adapt solutions as technology advances.
+[17:29] It also gives us a new level of reusability
+[17:32] so that we build once and use everywhere.
+[17:35] We're doing much of this work using AWS cloud capabilities
+[17:39] to help modernize our systems and build for what's next.
+[17:42] So what does this look like in practice?
+[17:44] Well, let me share two examples with you.
+[17:47] First, the power of M.
+[17:49] This is the foundation of our transformation.
+[17:51] It is replacing our core systems and fundamentally changing
+[17:55] how our business operates.
+[17:57] Traditionally, hotel shopping is focused on room and bed types with
+[18:01] limited visibility into everything else that a hotel has to offer.
+[18:04] Our new digital retail experience will drive revenue by giving guests
+[18:08] more ways to personalize their stay,
+[18:11] from things like specific room attributes to dining,
+[18:14] pool cabanas, golf and even spa treatments for our associates.
+[18:19] We have streamlined the tasks at the front desk and made
+[18:22] it easier to know the guests standing in front of them.
+[18:26] Today, nearly 3300 hotels are live on the new platform and we are
+[18:30] beginning to see the benefits.
+[18:32] New AI powered automation now handles about 90% of
+[18:35] our room assignments,
+[18:37] eliminating a lot of routine tasks.
+[18:39] An early revenue performance is also tracking in line with the
+[18:42] business case that we forecasted.
+[18:46] This change. It was mandatory and it was
+[18:48] also pretty massive for our hotels.
+[18:50] But we've been able to move at this speed and at this fidelity
+[18:54] because of two critical decisions that we made at the outset.
+[18:57] So first, we did not write a single line of code until
+[19:00] we completed process design and change impact work.
+[19:03] Second, we invested very strategically
+[19:06] in change management and hotel support.
+[19:08] The only way we were going to be able to bring 800,000 Marriott
+[19:11] associates through a transition of this magnitude was to be prepared.
+[19:16] Technology projects are notorious for under-investing in this area,
+[19:20] and we made sure that we did this well.
+[19:22] But our transformation goes beyond modernizing core systems.
+[19:25] We're also leveraging data technology and AI to create
+[19:29] entirely new ways for guests to be inspired by Marriott.
+[19:33] So let's talk about Ask Bonvoy.
+[19:36] So a traditional hotel search,
+[19:37] it asks travelers to translate their needs into destinations and dates.
+[19:42] Ask them to simply describe it.
+[19:45] A guest can ask which hotels have a beach and accept pets,
+[19:48] how best to use their Marriott Bonvoy points,
+[19:51] even what kind of coffee a hotel serves.
+[19:53] Now, that last question may seem small,
+[19:56] but it reveals something really important to us.
+[19:58] Guests are telling us, in their own words,
+[20:00] what shapes their choices.
+[20:03] Just four months in,
+[20:05] Ask Bonvoy has been used more than 1.2 million times.
+[20:08] We are seeing an encouraging lift in conversion and engagement.
+[20:12] Now, the work behind Ask Bonvoy has been innovative and quite extensive.
+[20:16] We built the necessary agent orchestrators,
+[20:19] the prompt libraries,
+[20:20] the responsible AI controls to execute at this type of scale.
+[20:25] And all these components are reusable for our
+[20:28] ambitious roadmap that we have in front of us in AI.
+[20:32] But both of these examples point to a bigger shift in
+[20:35] how we approach partnerships.
+[20:37] So no company can or should build everything itself,
+[20:41] nor should it rely entirely on vendors.
+[20:44] Transformation at this scale. It takes a village.
+[20:46] And who you choose to be part of that village matters.
+[20:49] Our transformation involves more than 20 partners working together
+[20:53] to give you a real life example.
+[20:56] So I'm sure you're wondering, okay,
+[20:58] so then how do I get into this village?
+[21:00] Well, my advice is to be best in class in something.
+[21:03] Now, that might be your product or service,
+[21:05] but often that is table stakes because we select some partners,
+[21:09] such as our system integrators,
+[21:11] because they took the time to understand our business and we're
+[21:14] committed to Marriott's success.
+[21:16] Others, like our platform providers,
+[21:18] have showed a willingness to take a risk and build products
+[21:21] so that we don't have to.
+[21:23] And in return, they receive long term
+[21:24] collaboration and commitment from us.
+[21:28] But the best partnerships go beyond capability and understanding.
+[21:32] They're built on trust and shared values.
+[21:34] And when the work gets difficult, which you know it will.
+[21:37] We show up as one team.
+[21:39] That's what makes transformation at this scale possible.
+[21:44] So when people think of Marriott, they usually think of hotels.
+[21:47] But when I think of Marriott, I think of trust.
+[21:50] Trust that will be there for the moments that matter
+[21:52] most, no matter what.
+[21:55] Nearly 100 years ago,
+[21:57] Marriott was built on a simple belief.
+[21:59] Take care of people and success will follow.
+[22:03] Today we're working with partners to use data,
+[22:07] technology and AI to take care of people in new and better ways.
+[22:11] The next century of hospitality will be powered by technology,
+[22:15] but it will still be defined by people. Thank you.
+[22:25] Thank you drew. I love how you and the Marriott team
+[22:27] did the hard work first.
+[22:29] It is such a great example of delivering business value and we all
+[22:34] get better at delivering business value with repeated experience.
+[22:38] So the more we learn, the stronger those pathways become.
+[22:43] And what was once requiring enormous effort now becomes second nature.
+[22:49] At AWS, through thousands of customer and partner engagements,
+[22:53] we've learned to recognize those patterns,
+[22:56] anticipate the challenges,
+[22:58] and accelerate the path from investment to impact.
+[23:01] And we created a framework for IT business value realization.
+[23:06] First, we start with the business case by asking the customer what
+[23:11] outcome they are trying to achieve,
+[23:13] and then work backwards from that.
+[23:15] And you heard drew give an amazing example of that.
+[23:18] Second, we rebuild a process around agents.
+[23:21] This is not layering on AI into the old way of working.
+[23:25] It is a complete rebuild.
+[23:27] Third, we build a secure and trusted technical Foundation
+[23:32] services like AWS greenlight.
+[23:34] Let your customers write agent rules in
+[23:37] plain language and then enforce them.
+[23:40] Fourth, we ensure it's commercially viable for you and your customers.
+[23:46] And then lastly, as drew covered,
+[23:48] you bring it to life with change management and a talent plan.
+[23:52] Because when agents do work, people's work changes too.
+[23:57] Together, these steps form the muscle memory for your organization.
+[24:03] So let me show you what that looks like in one of the most
+[24:05] critical workflows getting new medicines to patients.
+[24:10] AbbVie runs more than 400 clinical trials across 10,000 areas,
+[24:15] or 10,000 sites in areas like cancer,
+[24:18] immunology, and neuroscience.
+[24:21] Every trial depends on clean data,
+[24:25] and getting that data ready was manual work.
+[24:28] There were separate teams, separate systems,
+[24:30] all running like a relay race,
+[24:32] and global clinical trials were taking 15 weeks just to launch.
+[24:37] So cognizant came in and AWS BVR partner,
+[24:41] and they didn't just automate the old process,
+[24:43] they rebuilt it around agents using Amazon Bedrock Agent Core.
+[24:49] A supervisor agent now coordinates 28 specialized agents,
+[24:53] managing the data from start to finish,
+[24:56] cutting down that 15 week launch process to six weeks.
+[25:01] This is now already in production in five trials at over 50 sites,
+[25:06] and that's new muscle memory for AbbVie that they can build on
+[25:09] time and time again as they grow.
+[25:13] So for partners to build that kind of muscle memory for customers,
+[25:17] they have to develop it themselves to.
+[25:20] Presidio is one such partner.
+[25:23] They were the first AWS consulting partner
+[25:26] to surpass $1 billion on AWS marketplace.
+[25:30] That was before many were even listing.
+[25:32] They rebuilt their business using agents.
+[25:35] They changed how they go to market, how they get paid,
+[25:38] and how they invested in their people to share
+[25:42] this story firsthand.
+[25:43] Please welcome CEO of Presidio, Bob Cagnazzi.
+[25:54] Thank you. Good afternoon everybody.
+[25:58] You know, Ruba just described
+[25:59] the importance of partner transformation because she knows
+[26:03] that change in our world doesn't wait for us to catch up any longer.
+[26:07] And we came to that realization at Presidio about ten years ago.
+[26:11] Our business was doing really well. Customers trusted us.
+[26:15] We were growing, and it would have been really
+[26:17] easy to just keep doing what we had been doing.
+[26:20] But our world was changing at an ever faster pace.
+[26:23] And what mattered most to our customers,
+[26:25] their data and their applications We're moving to the cloud,
+[26:29] and if we weren't there to meet them,
+[26:31] somebody else would be.
+[26:32] So we had to get there first. We went all in with AWS.
+[26:38] Our relationship started with managed resale.
+[26:41] We helped customers consume cloud and provide managed
+[26:44] services like our FinOps offering cloud cost assurance.
+[26:48] CC helped them spend wisely and expand their AWS footprint with the
+[26:52] right offerings at the right time.
+[26:54] That earned us their trust.
+[26:57] We followed with AWS marketplace,
+[26:59] bringing a number of new ISVs onto the platform at the same time.
+[27:02] We became AWS First Systems integrator to
+[27:06] reach a billion in marketplace sales,
+[27:08] and we continue to grow in that space today.
+[27:11] But Presidio has really been more than that.
+[27:15] Nearly all our revenue comes from clients who are
+[27:17] consuming our services.
+[27:19] So we knew that providing managed cloud consumption was really just
+[27:22] the start of helping our clients solve their most complex challenges.
+[27:26] Going all in with AWS meant helping our customers migrate,
+[27:31] modernize, and build new solutions across cloud
+[27:34] data centers and at the edge and drive real,
+[27:37] tangible business value for them to deliver those outcomes.
+[27:41] However, we had to invest.
+[27:44] We doubled down in professional and managed
+[27:46] services both organically and through acquisition.
+[27:50] We invested in certifications, competencies.
+[27:53] We built industry specific solutions and sales teams
+[27:56] that align directly with AWS, and it paid off.
+[28:01] Our Presidio AWS consulting practice grew more than 97% last year.
+[28:05] More than 400 of our people carry AWS certifications,
+[28:10] and four have earned the coveted Golden Jacket.
+[28:14] But AI meant more than new solutions to us.
+[28:17] It enabled us to transform how we work.
+[28:20] We knew AI could change how we go to market.
+[28:23] It could change how we deliver solutions and
+[28:24] how we run our business.
+[28:26] And at Presidio, we've always operated under two core Credos one,
+[28:31] be where our clients need to be with the expertise that
+[28:34] they're going to require.
+[28:35] And two, don't be afraid to cannibalize ourselves to get there.
+[28:40] So we started transforming within our own walls.
+[28:43] We first built an AI accelerator,
+[28:46] our internal AI harness on Amazon Bedrock and Agent Core.
+[28:50] This enabled our people to build agents on a single foundation where
+[28:54] spend was governed from day one.
+[28:57] Next, we applied our FinOps expertise to token costs.
+[29:01] Not every task needs the same model.
+[29:04] Inside Amazon Bedrock, we choose the right one for the job,
+[29:07] from frontier models for hard reasoning to
+[29:10] open weight models for more high volume work.
+[29:14] That token discipline cut our monthly AI platform costs by 32%.
+[29:19] Building that platform was really only just the first step.
+[29:22] We knew we needed institutional knowledge and context to really
+[29:25] maximize the results we were after,
+[29:27] which meant deploying AI internally in a very,
+[29:29] very prescriptive manner.
+[29:32] We focused first on AI fluency.
+[29:35] We gave our people the training, the tools, the guardrails,
+[29:38] and the confidence to use AI effectively.
+[29:41] Our entire sales and engineering organizations today are now
+[29:44] certified on our AI platform.
+[29:47] We wanted to make sure that the safe path was a fast
+[29:51] path so that our builders could move at AI speed.
+[29:56] An AI rollout. However, it's not transformation.
+[30:00] Transformation happens when the business changes.
+[30:03] And we first built this foundation for AI.
+[30:06] We measured every token, we trained our people,
+[30:09] and we provided model choice within guardrails.
+[30:12] And now we're seeing the results.
+[30:15] Our people have developed over 4000 agents in just one pre-sale unit.
+[30:19] We've returned more than 15 million in productivity gains by delivering
+[30:23] 44,000 hours back to the business.
+[30:26] Additionally, we drove 7 million in incremental gross profit from an AI
+[30:30] driven go to market tool we built.
+[30:32] And that was really just the beginning.
+[30:36] AI isn't a decision. It's not one moment in time.
+[30:39] It's a journey. And it can be a really complicated one.
+[30:43] Some customers are exploring, others are building,
+[30:46] and some are in production and trying to scale.
+[30:49] But wherever they are,
+[30:50] the question remains the same where do I start?
+[30:55] How will I know what's going to pay off for me?
+[30:57] And how do I secure it?
+[30:59] I've been in this industry since 1984.
+[31:02] I started as a Novell engineer and a coder,
+[31:05] and if you happen to need any IPX SPX expertise,
+[31:08] Netbeui Clipper coding Lotus Notes, just see me after the presentation.
+[31:13] I'll be over there.
+[31:15] In my 42 years, I've been really fortunate enough to see a lot of
+[31:19] incredible technology advancements,
+[31:21] But I've never seen clients more excited
+[31:23] about technology than I have with AI.
+[31:25] And I've never seen them more concerned about a
+[31:27] technology before either.
+[31:30] And as their journey accelerates,
+[31:32] they know that their risks multiply faster than they
+[31:34] can manage them in our path.
+[31:38] We first put AI to work across our own business on AWS.
+[31:41] That experience became Presidio Lighthouse,
+[31:44] our AI advisory group,
+[31:46] and it's meant to be exactly what the name implies a guiding light
+[31:49] that helps customers see clearly and helps them steer around the risks.
+[31:54] It's not a product. It's a methodology for every customer,
+[31:57] aligning every step to their business goals and linking
+[32:00] every use case to a return that they can measure on
+[32:03] their profit on their PNL.
+[32:05] Customers don't need someone to help them sell to sell them AI.
+[32:10] They need someone to help them succeed with AI.
+[32:12] And right now, where that light needs to be focused,
+[32:14] the sharpest is in security.
+[32:18] Companies are rolling out AI faster than they can secure it,
+[32:21] and AI coding assistants are just widening that gap every day.
+[32:25] We don't want them to slow down.
+[32:27] So we built Argus so they can move fast and securely.
+[32:31] Argus uses anthropic models through Amazon Bedrock to
+[32:34] reason over a customer's code the way an attacker would.
+[32:37] There are nine specialist agents, coordinated by a lead agent,
+[32:40] who find what traditional tools miss and show what to fix first.
+[32:45] Then our engineers work with the client to close those gaps.
+[32:48] And because it's built on Amazon Bedrock and Agent Core,
+[32:51] we spend our time security reasoning not on agent infrastructure.
+[32:57] Here's a real world example.
+[32:59] A global industrial manufacturer with 1.7 million lines of code.
+[33:03] With one Argus run,
+[33:04] we were able to identify and prioritize dozens of security risks.
+[33:08] We then partnered with the client to remediate over 100
+[33:12] critical vulnerabilities and close five attack paths.
+[33:16] The result? The client put the applications back into production,
+[33:20] and their leadership team gained the confidence to
+[33:22] keep modernizing at speed.
+[33:25] So there are three things that I'd like you to take
+[33:27] away from the talk today.
+[33:28] First, move quickly on AI governance as you go so you
+[33:32] can control cost and risk.
+[33:34] Second, invest in the people side of transformation.
+[33:37] Technology creates the opportunity,
+[33:40] but it's people that are going to create the value.
+[33:42] And third, choose where you can build differentiated expertise
+[33:46] by platform and by industry.
+[33:50] AWS has been central to our transformation.
+[33:52] They provided us with guidance
+[33:54] and thought leadership that really accelerated how we use AI
+[33:57] internally and how we deliver AI solutions to our clients.
+[34:00] When we started down this road,
+[34:02] most of our AWS business was managed resale,
+[34:04] and we knew we needed to move up the value chain.
+[34:07] Today, our digital and AI services led
+[34:10] solution practice has grown over 300%.
+[34:13] We've transformed our business with measurable financial and
+[34:15] productivity returns internally,
+[34:17] and we're bringing what we learned to our customers.
+[34:21] The best time to change is before you have to.
+[34:24] Companies that shape the future don't wait for change to happen.
+[34:28] They're out front even when it means disrupting themselves.
+[34:31] And that's what we've done at Presidio.
+[34:33] And we're just getting started. Thank you very much.
+[34:43] Thank you Bob. What a great example of not just applying the playbook,
+[34:48] but actually living it.
+[34:50] I love the way that Bob said technology creates the opportunity,
+[34:53] but people create value.
+[34:56] Now, sticking to our analogy,
+[34:58] your people are the neurons in your organization's brain.
+[35:02] And when the brain needs more capacity,
+[35:04] it recruits and trains more neurons.
+[35:07] That is what this industry needs now.
+[35:10] Talent who can connect the technology to the
+[35:12] business problem and make it work in the real world.
+[35:18] and that's driving demand for forward deployed engineers.
+[35:21] They embed with the customer, they scope against KPIs,
+[35:25] they work with the real data,
+[35:27] and they stay until the solution is running in production.
+[35:31] We at AWS have put $1 billion behind that demand this year.
+[35:35] Embedding our engineers with customers like the NBA,
+[35:38] Cox Automotive and Southwest Airlines.
+[35:41] But we know that's not enough. Your customers need your PhDs, too.
+[35:47] And that's why we're launching the PhD competency,
+[35:51] recognizing partners who deliver PhD engagements at the highest level.
+[35:55] It is the first program of this kind certifying partners who can take
+[36:00] Agentic AI from pilot to production at the same bar as our own AWS PhDs.
+[36:06] For customers, it's a clear signal of who to trust,
+[36:10] and for you, it's recognition and it comes with support
+[36:13] to grow your PhD Practice.
+[36:21] Over 20 partners have already achieved this competency and
+[36:24] are now demonstrating impact in PhD engagements with customers.
+[36:29] Take NTT data, who works with dataflow.
+[36:33] Dataflow verifies professional credentials like degrees,
+[36:37] licenses employment records with the institution that issued them.
+[36:42] They've performed millions of checks almost all by hand.
+[36:47] NTT data put an PhD pod inside dataflow.
+[36:51] They agreed on the guardrails.
+[36:52] They agreed on where a human steps in or doesn't,
+[36:55] and what success would look like.
+[36:57] They built for agents on Amazon,
+[37:00] Bedrock and Bedrock agent core one to validate,
+[37:03] one to verify, one to check findings,
+[37:06] and one to prepare the report.
+[37:07] And now their case handling costs are down by 52%,
+[37:11] and a human reviewer still owns the final decision.
+[37:16] With impact like that,
+[37:17] it is no wonder why job postings for PhDs are up more
+[37:21] than 1,000% year over year.
+[37:24] But why is it so hard to find this talent?
+[37:28] CEO Val Henderson put it best.
+[37:30] She said this role needs a software engineer,
+[37:33] a domain consultant,
+[37:34] a solution architect all in one person.
+[37:38] And that combination is rare.
+[37:40] And today, they only accept 1% of the
+[37:43] people that apply to their PhD roles.
+[37:46] And that is why we are launching two new
+[37:49] partner PhD pathways in AWS Skill Builder.
+[37:57] PhD validated and PhD advance come with free learning paths
+[38:01] and credentials earned by building in real environments.
+[38:04] It is a signal to your customers that your team
+[38:07] has the latest skills,
+[38:10] and all of this supports the talent that is likely
+[38:13] already in your pipeline,
+[38:16] but your organization also needs new talent.
+[38:19] As an industry, this is an area where we need to invest.
+[38:24] And it starts with early in career talent.
+[38:28] Together, we've made progress over the past four years.
+[38:32] You've supported thousands of students in AWS trainings,
+[38:36] certifications,
+[38:37] and ultimately in job placements with partners and with customers.
+[38:41] And now we're growing that investment.
+[38:44] I'm pleased to announce that AWS is becoming mission 40
+[38:48] Four's principal partner.
+[38:49] Mission 44 was founded by
+[38:51] seven time Formula One world champion Sir Lewis Hamilton
+[38:55] to help young people succeed from the classroom to career.
+[38:59] With this partnership,
+[39:00] young people will work trackside at F1 races
+[39:03] with AWS engineers and our partners.
+[39:06] They will receive AWS training, earn certifications,
+[39:10] be mentored and ultimately land their first jobs in
+[39:14] our industry with you,
+[39:15] our partners, and our customers.
+[39:18] Now, today, Lewis is preparing for the
+[39:20] Formula one Abu Dhabi Grand Prix.
+[39:23] But he still wanted to share a personal message with all of you.
+[39:31] Hi. Hi, everyone.
+[39:33] I'm so sorry I'm not able to be there with you today.
+[39:35] I just wanted to take you back to when I was growing up.
+[39:38] I had the talent, the ambition, naturally to, I think, to succeed.
+[39:42] But what I didn't always have was the opportunity.
+[39:46] The people who helped change that changed my life.
+[39:49] And that's what I want us to do for the next generation.
+[39:52] So we're trying to create opportunities through education,
+[39:56] mentoring and work experience.
+[39:58] And that's why I'm so excited to be bringing
+[40:02] together mission 44 with the power of AWS.
+[40:06] Together, we'll help them build technology and AI skills,
+[40:10] gain practical experience and connect them with employers who can
+[40:14] turn those skills into careers.
+[40:16] This partnership is about helping them take the
+[40:18] next step to help them dream the impossible.
+[40:21] So I want to say a huge thank you to AWS for making this commitment
+[40:25] to young people and to everyone in the AWS Partner Network.
+[40:29] Maybe think about that opportunity that helped you get started,
+[40:34] and then maybe think about how you could give that chance to
+[40:36] someone else to create jobs,
+[40:39] placements, or apprenticeships for young people.
+[40:41] I'm asking each of you to make that commitment today.
+[40:45] Together with mission 44 and AWS,
+[40:47] you can open a door that changes our life.
+[40:58] Thank you Lewis. You've inspired all of us to help
+[41:01] others dream the impossible.
+[41:04] And you, our AWS partners,
+[41:06] are the ones who are making it happen.
+[41:09] Our launch partners cognizant,
+[41:12] Deloitte and Slalom are each committing to job
+[41:15] placements for young people as part of this initiative.
+[41:18] I want to invite all of you to join us to get started.
+[41:22] Talk to your AWS Partner Development Manager or visit
+[41:25] the APN Community Impact page.
+[41:29] These kinds of investments are defining what is next
+[41:32] for our industry and as agents move into production.
+[41:36] You are the ones who are going to put them to work in your own
+[41:39] businesses and for our customers.
+[41:42] Now we have a special guest here to talk about his view of
+[41:46] the role that partners play in today's changing landscape.
+[41:49] Please welcome AWS CEO Matt Gorman.
+[41:56] Come on up, Matt.
+[42:01] Thank you for joining us.
+[42:02] And I will say second year in a row you wear a jacket for us.
+[42:05] So thank you for stepping it up.
+[42:07] You're welcome. Uh, I'm going to talk to you.
+[42:09] I don't know about following Lewis Hamilton, though.
+[42:11] That's a that's a tough act.
+[42:12] Two legends on stage, back to back.
+[42:14] I'm very lucky to have you and Lewis in the same presentation.
+[42:17] If you don't mind. Actually, I would love to take a chance.
+[42:19] First of all, just to say hello to everybody.
+[42:21] Thank you all for being here.
+[42:23] Really appreciate the partnership that you all provide with us.
+[42:26] And a special thank you to the Partner Award winners.
+[42:30] This year, we had over 1200 nominees for the Partner Awards.
+[42:35] This was the by far the most heavily contested partner
+[42:38] awards we've ever had.
+[42:40] And up. Here is a list of the winners.
+[42:43] So congratulations to the winners. But also thank you to all of you.
+[42:46] We wouldn't be here without you. We really appreciate it.
+[42:51] Awesome. All right.
+[42:54] Matt, yesterday you had a
+[42:55] lot of announcements. It was kind of an announcement.
+[42:58] The whole keynote. I can do that.
+[42:59] We could, but I'd rather we you know,
+[43:02] you covered AWS,
+[43:03] a genetic foundation going from chips to agent.
+[43:06] Now, with all of that in place,
+[43:08] it means a lot of value shift for our partners,
+[43:10] the ISVs and Sis.
+[43:12] What do you view as the shift in their role with customers?
+[43:16] Yeah, it's a good question.
+[43:18] I think one of the the ones which I'm sure many of you
+[43:20] are thinking about right now,
+[43:22] which is how do you shift from a, a person or an access or a that,
+[43:28] that kind of model where you charge by the hour to,
+[43:30] to really thinking about delivering outcomes for people.
+[43:32] And I heard a couple of the, um,
+[43:35] the reports up here and then I'm glad we have
+[43:37] the new PhD competency that we're pushing there,
+[43:39] but it really is kind of how do you help customers
+[43:42] get to those outcomes and change your business model,
+[43:45] which is probably leaning a little bit more on software,
+[43:47] a little bit less on, on just purely the,
+[43:51] the people or the fact that you have a contract,
+[43:55] but it's packaging new solutions in place that
+[43:58] lean into software and deliver outcomes.
+[44:00] And actually it can really unlock new businesses.
+[44:03] I think one example I heard I was talking to the Accenture
+[44:06] team and they were talking about Accenture Edge,
+[44:09] which is this new solution that for midmarket organizations
+[44:13] that previously they had a hard time reaching,
+[44:15] but now they can actually expand their business.
+[44:17] They've launched it through the AWS marketplace and actually go deliver
+[44:20] outcomes for those customers.
+[44:22] So it's a super cool new area of business that you can get into,
+[44:26] but you have to think a
+[44:27] little bit differently about how you're going to do it.
+[44:29] Well, there are a lot of things changing,
+[44:31] and one of them is that agents are changing the way that
+[44:34] partners work and where they add value. How do you view that?
+[44:38] Well, look, I think one of the things you want to think about
+[44:40] is I think the mistake that I see people make is they take AI,
+[44:44] they take agents and they say, okay,
+[44:46] I used to do a process that was I would do A,
+[44:50] then B, then C, then D,
+[44:51] and they'll have an agent just try to do A,
+[44:53] B, C, and D, and they're saying, okay, great.
+[44:56] I automated the process I used to have.
+[44:58] Everybody else is saying they're going to see a lot of value.
+[45:01] I only saw a little bit of uptake.
+[45:03] It turns out you actually want to start from a blank sheet of paper
+[45:06] and really think about what is it that agents do differently?
+[45:09] How can you solve the problem differently if you're not
+[45:12] constrained by humans?
+[45:13] If you're not thinking about humans,
+[45:14] but you can have agents that think in a bunch of different ways,
+[45:17] and when you redesign the process that way.
+[45:19] And so that you're thinking from ground zero,
+[45:23] you're not seeing 20 or 30% gain.
+[45:25] All of a sudden you see two x gain, three x gain.
+[45:27] Actually, we've seen some teams at Amazon that have started
+[45:30] building with agent swarms,
+[45:32] and we're actually seeing like more like
+[45:34] 50 to 100 X gains in what they can deliver.
+[45:36] But it's rethinking exactly like from the ground zero,
+[45:39] how you build solutions both for your own products
+[45:43] as well as for customers.
+[45:45] All right, so with agents taking on a lot of work,
+[45:48] I think the question of trust
+[45:50] and you tackled this really nicely and deeply in your keynote
+[45:53] and one area in particular with automated reasoning,
+[45:55] you talked about trust.
+[45:57] So as agents take on more and more customers work,
+[45:59] what role can partners play in helping customers use them more,
+[46:03] get more value out of them and trust them as well. Yeah.
+[46:06] Well, look, I think that there's a combination of
+[46:07] things that you're going to want to think about.
+[46:09] Number one is, uh,
+[46:11] we've hopefully delivered a bunch of capabilities that
+[46:15] you can help customers trust their agents to do more.
+[46:19] And that is thinking about how you bring security to the customers,
+[46:22] how you think about using things like AWS
+[46:25] greenlight and automated reasoning to deliver.
+[46:28] They need your help, right? These are powerful tools
+[46:30] that we've launched,
+[46:31] and they really need your help to go and implement these.
+[46:34] Um, going into a customer and saying,
+[46:37] great, here, just use continuum isn't quite enough.
+[46:40] They really want you to work through what is the context?
+[46:42] How do you set that up? How do you use all those pieces?
+[46:44] The same for, for automated reasoning.
+[46:46] They want you all to help say, how do you define these things?
+[46:49] And really, actually part of that trust is the trust that you've
+[46:52] built up with that customer base.
+[46:54] It's not just how do they trust the agents,
+[46:56] but they trust you too.
+[46:57] And so how do you bring the industry expertise that you have the
+[47:00] knowledge of their business and combine it with some of these
+[47:03] technology building blocks to help customers go faster
+[47:06] and build trusted agents.
+[47:07] I think that that is absolutely critical.
+[47:09] And I, I promise that without you,
+[47:11] we're going to go back here in a year and be disappointed
+[47:13] with our customer adoption.
+[47:15] But they're all counting on you to actually figure out how
+[47:18] they can get these agents into production in a trusted way.
+[47:21] And, and I think there's a really exciting opportunity for everybody
+[47:23] here in this room to do that.
+[47:25] So, so far, both our Marriott and Presidio,
+[47:28] they use the word trust as well, is really critical.
+[47:30] There we go.
+[47:30] Perfect. So it is absolutely key to being able to transform
+[47:33] a business because that's what we're talking about.
+[47:35] Yeah. So Matt, thank you so much for being here.
+[47:38] Any closing words for our partners?
+[47:40] Well, I will say from the from the time that we started,
+[47:43] um, AWS and many of you who've been here before have heard me say this,
+[47:47] um, partners were always key to us building the business.
+[47:50] You are absolutely critical to helping us scale,
+[47:53] to helping our customers use the technology in the best possible way.
+[47:56] And we are just as committed as we have ever been to your success
+[47:59] through many of the programs that we launched through the funding areas,
+[48:01] we launched through the new certifications that we launched,
+[48:04] our biggest goals and our biggest ambitions that we have require you,
+[48:09] and hopefully the things that we're doing can help you all grow
+[48:11] your businesses much faster as well and build on top of us.
+[48:14] I would say the last thing I would leave you with is
+[48:17] we all talk about how we help transform customers,
+[48:19] how we help transform customer workloads.
+[48:22] I encourage you all to make sure that you
+[48:23] also look internally be customer zero.
+[48:26] We do this at Amazon.
+[48:27] We think about how do we need to transform how we work?
+[48:30] How do we need to transform software that we have?
+[48:33] You all need to do that same thing. Think about how you use agents.
+[48:36] Think about how you use AI to completely transform what
+[48:38] you're building and what you're delivering for customers.
+[48:41] And then you can use yourself building on AWS as a great
+[48:45] example for our joint customers.
+[48:47] Awesome. Thank you so much for those words of wisdom and everybody,
+[48:49] let's give him a round of applause. Thanks, everyone.
+[48:51] Thanks for having.
+[48:51] Me. Thanks, everybody.
+[48:59] So today we've talked about the elements that it takes to
+[49:03] succeed in the Agentic era.
+[49:05] And they're similar to the way that our brain learns through
+[49:09] speed of neural connections,
+[49:10] through expanding access to more information and the
+[49:13] ability to draw insights,
+[49:14] and then the muscle memory that's built to do things differently.
+[49:18] Now, these learnings all converge in the AWS marketplace.
+[49:22] We've applied them ourselves.
+[49:24] Five years ago,
+[49:26] AWS marketplace in total closed $1 billion in total contract value.
+[49:32] Today, over 15 individual partners have each achieved over $1 billion
+[49:38] in lifetime contract value on AWS,
+[49:42] AWS marketplace this week.
+[49:46] I think today actually,
+[49:47] Salesforce announced that they closed $8 billion
+[49:51] in total contract value on AWS marketplace,
+[49:54] with 3 billion of that in the last year alone.
+[49:59] Way to go, Salesforce!
+[50:02] But it isn't only the biggest companies who
+[50:05] are succeeding in 2026.
+[50:08] More than 40 partners each reached over $100 million or
+[50:13] more in total contract value through AWS marketplace.
+[50:17] And this is all driven by the more than 3 million
+[50:21] customer subscriptions.
+[50:23] And now customers can connect directly
+[50:27] to AWS marketplaces agent mode using MCP.
+[50:32] They're evaluating and directly purchasing solutions all inside
+[50:35] the AI tools they already use,
+[50:37] including AWS quick.
+[50:39] And the result is higher conversions for you.
+[50:43] Buyers who start in agent mode are 25% more likely to purchase
+[50:48] than buyers who start with traditional search in agent mode.
+[50:53] Customers and their agents search by use case.
+[50:56] They describe the problem they need solved,
+[50:59] and AWS marketplace shows them the kinds of solutions that fit.
+[51:03] This is especially helpful for multi-product or industry solutions.
+[51:07] Once a buyer finds the right solution,
+[51:10] they want to know if they can trust it,
+[51:12] which is why Agent Mode and AWS marketplace now runs automated
+[51:17] risk and compliance checks with compliance evidence from
+[51:20] Drata and Vanta mapped to a customer's own security criteria.
+[51:25] This replaces weeks of manual security questionnaires,
+[51:29] and already more than 900 vendors and 2700 listings are onboarded.
+[51:36] Agent mode and AWS marketplace also walks the customer through pricing,
+[51:41] configuration, governance,
+[51:42] and license terms in plain conversation,
+[51:45] and a human confirms before any purchase goes through.
+[51:50] So together, these launches help customers find Trust,
+[51:55] buy and deploy what you sell.
+[51:58] But we're not just innovating in the customer experience.
+[52:01] We've transformed the partner experience as well.
+[52:04] Here to show you how we've rebuilt seller tools.
+[52:07] Please welcome Vice President of AWS Marketplace and Partner Services,
+[52:11] Matt Yan Xishan.
+[52:19] As Reuben said, partners are growing fast on AWS marketplace,
+[52:23] including sellers who've crossed $100 million milestone in sales.
+[52:26] So please join me in congratulating all of them.
+[52:34] Getting to $100 million is a really big deal,
+[52:36] but you've told us that too much of your time
+[52:39] still goes to busy work across too many tools.
+[52:42] So that's why we built Agentic experiences that give you that time
+[52:45] back within the tool of your choice.
+[52:47] Today, I'm going to use AWS quick because it works for you before
+[52:51] you even ask on the same infrastructure that supports some
+[52:54] of the most security sensitive workloads on the planet.
+[52:57] Let me show you. When I open quick, my feed is already waiting.
+[53:01] Quick feed builds a daily briefing automatically.
+[53:03] It brings together data from multiple sources like
+[53:06] my marketplace performance,
+[53:07] my partner central activity, my pipeline, and my renewals.
+[53:11] It helps prioritize tasks across my entire business,
+[53:14] showing what's top of mind for the day and
+[53:16] what happened overnight when I was sleeping.
+[53:19] Let's start with the top item it flagged creating a
+[53:22] new marketplace listing.
+[53:23] If I do that, it'll unblock an upcoming meeting.
+[53:28] And we've heard from many of you that building
+[53:30] listings takes too long.
+[53:32] So we've really worked to improve this process.
+[53:34] You've also told me that you want help with product led growth.
+[53:38] And a key part of that is optimizing your listings,
+[53:40] search engine performance and increasingly,
+[53:43] its ability to be discovered and consumed by agents.
+[53:47] The good news is there are several ways to create a listing
+[53:50] optimized for these things.
+[53:51] And now you can work within quick to start a draft based on existing
+[53:55] information that you already have,
+[53:57] like the URL to your product website or by uploading additional material.
+[54:01] We're going to start the listing by giving quick my URL.
+[54:05] And just like that, the draft is ready.
+[54:08] Quick is telling me it's pretty good,
+[54:11] but can it be better?
+[54:14] It scores how my listing does best practices that are proven
+[54:17] to drive real customer demand.
+[54:19] In this case, my draft is rated strong and it recommends exactly
+[54:23] what it would take to be excellent.
+[54:25] For example, we can add a logo.
+[54:27] We can name the AWS services involved.
+[54:29] We can link a case study.
+[54:31] All of these recommendations
+[54:32] will improve both search engine optimization,
+[54:34] but also agents,
+[54:37] ultimately increasing conversion rates,
+[54:39] bringing you more business.
+[54:43] And this is what good looks like. This is Kong Connect Plus.
+[54:47] This is their marketplace listing.
+[54:49] And since they improve their listing with the
+[54:51] new experience that I've just described,
+[54:53] they've seen a 23% increase in unique listing visitors.
+[54:57] They've seen a 250% growth in new visitors,
+[55:01] and a 20% increase in the time that users
+[55:04] spend on their page in the dwell time.
+[55:07] This is a great listing because it brings buyers
+[55:09] in and it converts them,
+[55:11] whether it's through a self-service purchase motion
+[55:13] or through a private offer.
+[55:17] Now that we have that interest,
+[55:18] let's turn that into pipeline back to quick.
+[55:22] It flags an opportunity that came in overnight from AWS,
+[55:26] and my solution is a fit.
+[55:28] You've told us you wanted more insights connected to new leads,
+[55:32] including funding that they qualified for.
+[55:35] Now, within quick, I can pull
+[55:36] in enriched insights from Partners Central about the
+[55:39] opportunity so I can see the history with the customer,
+[55:41] their marketplace engagement, their solution readiness, and much more.
+[55:46] In this example, I see their current subscription is up for
+[55:49] renewal in 2027 and that they might qualify for AWS funding.
+[55:56] Thankfully, I've integrated quick directly into my own CRM,
+[56:00] and quick has flagged that this customer system
+[56:02] integrator is a partner that we already co-sell with.
+[56:06] It's already drafted a Multi-partner Co-sell plan
+[56:09] based on this information,
+[56:10] so I can approve the play and quick starts the four
+[56:13] step process automatically.
+[56:17] Now let's protect the revenue that I already have.
+[56:20] Let's ask quick which of my renewals are at risk in the next 60 days.
+[56:25] So here's a high risk. One quick is connected.
+[56:27] Three signals usage is down.
+[56:29] A pricing concern came up in August and several support tickets
+[56:33] were filed in the last 30 days.
+[56:36] So quick built a safe play, said, hey,
+[56:39] I recommend that I fix those support issues,
+[56:41] get an exec on the call and send a new private offer that
+[56:44] gives customer 10% off thanks to new marketplace capabilities.
+[56:49] I can now also immediately
+[56:51] offer net 60 terms and set the private offer to auto renew at
+[56:55] the new price if the customer chooses to opt out at any point.
+[56:59] No problem. Quick will alert me so I can jump in fast
+[57:02] with a remediation plan.
+[57:06] So let's take a step back and think about this.
+[57:07] What did we just do? We optimize a listing.
+[57:11] We qualified a lead. We added a co-sell partner.
+[57:14] We found funding and we saved an at risk renewal.
+[57:18] Think of how many hours of work across,
+[57:20] how many tools and how many teams that would have taken before.
+[57:23] And we just did that in a couple of minutes,
+[57:25] all in AWS quick.
+[57:27] You told us you wanted your time back.
+[57:29] So here it is a year ago,
+[57:31] none of these end to end agentic capabilities existed.
+[57:34] And now you can use them wherever you work in AWS Partners Central,
+[57:38] in AWS, quick, or in the tool that you already use.
+[57:43] Thank you. And back to you, Ruba.
+[57:50] Thank you Matt. Features like these make it easier for partners
+[57:54] to build and sell together.
+[57:57] And that matters because the biggest,
+[57:59] toughest customer problems are rarely solved by one company.
+[58:03] They're solved by partners with different strengths working as one.
+[58:08] Each organization has its own brain, shaped by its own experiences.
+[58:13] And when we connect that knowledge across multiple,
+[58:16] we see more, we learn faster,
+[58:18] and we can tackle the toughest problems.
+[58:21] Sometimes it even helps us reinvent a better solution to a
+[58:26] problem we thought we already had solved. Let's take a look.
+[58:31] A moment in time can change your life.
+[58:34] I got a text message from my sister.
+[58:36] My nephew Matt was in a really terrible accident.
+[58:38] He's probably not going to make it. You need to get
+[58:40] to Atlanta. You wake up.
+[58:42] In a state like that, you're scared. You don't remember anything.
+[58:45] I was watching these people go in and out of the medical
+[58:47] center in these wheelchairs.
+[58:49] And I kind of looked at these things way differently than I
+[58:51] had ever looked at them before.
+[58:53] I was going, wait a second.
+[58:54] If Matt made it and he's going to be confined to a mobility
+[58:58] device for the rest of his life,
+[59:00] I'm not sure he's going to want to live in one of those.
+[59:02] Before the accident, I was always looking for an adventure.
+[59:05] But you see what's going on with technology today,
+[59:07] with cars that are driving themselves,
+[59:09] why can't we use some of that same technology in empowering
+[59:13] the lives of people that have mobility challenges?
+[59:17] That's our mission as Pixelworks take existing technology
+[59:20] to make it a world class luxury mobility device.
+[59:24] My vision, as clear as it was,
+[59:26] I needed a team of people to help me do it.
+[59:30] We needed someone that valued partnerships as much as we did.
+[59:32] And AWS is so focused on building their partner ecosystem and
+[59:35] having integrators and having partners that come in and provide
+[59:38] value to their end customer.
+[59:39] The partner ecosystem is beyond anything else that
+[59:42] anyone else can provide.
+[59:43] So flash forward nine months later at the 2025 Reinvent conference.
+[59:46] I ran into an old friend of mine, Brandon Kissinger,
+[59:48] who's actually the president and chairman of snapshot.
+[59:50] All the tooling, the services, the data, the AI.
+[59:54] My team is putting all of that together and then making sure
+[59:57] that it connects Jeff from Pixelworks brings the vision.
+[60:00] BMW designworks makes it beautiful. The AWS cloud is the brain.
+[60:06] I contacted BMW Designworks Julia is one of their top designers.
+[60:11] We decided that day that we wanted to create a product that takes this
+[60:15] whole category from something that you need to something that you want.
+[60:19] My name is Robert Wickens. I am a professional race car driver
+[60:24] and also a wheelchair user.
+[60:26] My first thoughts were it's it's about time.
+[60:28] It just takes one person with the right idea.
+[60:30] And I think that's what we got here at Pixelworks.
+[60:32] Being almost exclusively on paved surfaces for the
+[60:36] better part of seven years,
+[60:38] being able to kind of chase my kids through grass,
+[60:41] I think, is something that's going to be really,
+[60:44] are really special for me.
+[60:46] This is the vision. This is the dream. Make it reliable.
+[60:49] Make it cool. Make it go fast. It's not that they need it.
+[60:51] They want it and they want it for the features and functionality
+[60:54] that we've all put together over the last ten full years.
+[60:57] For me and for Matt, it's this is our life, right?
+[61:00] We want to frankly, not only improve ours,
+[61:03] but improve the next generation.
+[61:05] One word that describes the future in my mind is boundless.
+[61:08] We're going to be able to unlock so many opportunities for people they
+[61:11] never even thought was possible.
+[61:13] It doesn't matter how big your dream is,
+[61:14] doesn't matter how big your project is,
+[61:16] it takes all of us to do it.
+[61:17] Which is why I think the partnerships are so invaluable.
+[61:27] What a powerful story.
+[61:28] And also, how cool is it that they started
+[61:30] working on this one year ago at Reinvent?
+[61:32] It's pretty amazing. Each partner brought
+[61:35] the expertise that the others didn't have,
+[61:38] and together they're building something
+[61:39] that none could have created alone.
+[61:41] Now that's not just a vision.
+[61:43] Pixelworks expects the first prototype next year.
+[61:47] I can't wait to see it in action.
+[61:48] That is the kind of work that we are proud to do with our partners,
+[61:53] and there are so many more challenges like this
+[61:55] waiting to be solved,
+[61:56] whether it's nonprofits, education, health, climate.
+[62:00] Many organizations have a mission and they need the right partners.
+[62:05] So today we're announcing partnerships for good.
+[62:09] This is an initiative for partners that matches you
+[62:12] directly to organizations solving these problems.
+[62:15] Funded technical enablement can give you the capability to
+[62:19] deliver the kind of impact that you just saw on that screen,
+[62:22] and help so many others thrive in this world.
+[62:32] Now, moving to a new country taught me that thriving in
+[62:36] this new world isn't just about what you knew before.
+[62:40] It's about how fast you learn, what you can access,
+[62:43] what you can make of it, how effectively you can act,
+[62:46] and who you can connect with.
+[62:48] That's true for individuals,
+[62:50] and that's true for every single organization.
+[62:54] You are all at the edge of something completely new.
+[62:58] The opportunity in front of you has never been bigger,
+[63:01] and it is natural to wonder, how do I find my way?
+[63:05] Well, I'm here to tell you, you are not going to do it alone.
+[63:08] AWS is here with you every step of the way.
+[63:12] Now, I want to thank every single one of you
+[63:15] for the trust and the partnership with AWS.
+[63:18] I want to thank the team that put on this show and
+[63:21] the AWS teams that work so hard every single day.
+[63:25] On behalf of our partners and customers.
+[63:27] It is your hard work that makes all of this possible.
+[63:29] Thank you and enjoy the rest of the week.
