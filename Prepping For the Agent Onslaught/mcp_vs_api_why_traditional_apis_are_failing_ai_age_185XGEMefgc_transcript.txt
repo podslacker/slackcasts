@@ -1,0 +1,237 @@
+﻿[00:04] If you've ever built an app that talks to an AI model,
+[00:09] MCP changes everything.
+[00:11] Because the way AI connects to your tools, data,
+[00:14] and systems is being completely rewritten.
+[00:17] For years, APIs used to be the glue that held everything
+[00:21] together.
+[00:22] But now there's a new standard rising fast,
+[00:25] and that something is called the model context protocol, or MCP.
+[00:30] And it might just be the biggest shift since APIs themselves.
+[00:35] So what exactly is MCP, and why are people
+[00:39] saying it could replace the way we integrate AI
+[00:43] with everything around it.
+[00:45] Let's break it down clearly so that by the end of this video,
+[00:49] you'll understand how MCP actually works
+[00:52] and how it's different from APIs,
+[00:54] and why it's reshaping how we build agents and applications
+[00:59] that use large language models.
+[01:01] For decades, API were the universal handshake
+[01:05] between systems.
+[01:07] You define an endpoint, you send a request
+[01:10] and you got a response back.
+[01:12] It's clean and predictable, and for traditional software,
+[01:15] that is perfect.
+[01:17] But when large language models enter the picture,
+[01:20] everything changed.
+[01:21] Models don't just call one endpoint,
+[01:24] they might talk to 10 endpoints.
+[01:26] They want to chain them together or even interpret
+[01:30] unstructured data and also ask follow up questions.
+[01:34] And that means they don't just need access to a tool,
+[01:37] they also need context.
+[01:39] But here's the problem APIs are built for programs
+[01:44] talking to programs.
+[01:45] They are not built for models.
+[01:47] Reasoning over messy real world data and API
+[01:51] is like a locked cabinet.
+[01:54] You need to know exactly what drawer to open
+[01:58] and what shape the key is.
+[01:59] But a model is trying to understand
+[02:01] what's inside the cabinet without clear labels
+[02:05] so it doesn't know which function to call
+[02:08] or which parameters to pass until you tell it.
+[02:11] And you have to hardcode it sometimes.
+[02:13] And oftentimes have to keep explaining over and over again.
+[02:17] That's where MCP comes in.
+[02:19] It was designed to make models autonomously discover and use
+[02:24] tools without the constant hand-holding
+[02:27] that we've been doing in prompt engineering.
+[02:30] So before we dive deeper, let's define both sides.
+[02:34] Clearly, APIs are the traditional way software
+[02:38] communicates.
+[02:39] They expose specific endpoints.
+[02:41] They accept requests in structured formats like JSON,
+[02:46] and they return predictable outputs.
+[02:48] Developers document them, secure them, and version them.
+[02:52] But they assume one thing that both sides
+[02:55] knows exactly what to expect.
+[02:57] MCP flips that assumption.
+[02:59] Instead of the model needing to be manually thought
+[03:02] about each endpoint, MCP gives the model a standardized way
+[03:07] to discover what a tool can do.
+[03:09] What kind of inputs it expects, and what kind of outputs
+[03:13] it returns all through context.
+[03:16] Think of it like giving a model a live, machine readable
+[03:20] map of your API instead of a static instruction manual.
+[03:25] Now that sounds abstract, so let's make it real.
+[03:28] Imagine you're building an AI agent that
+[03:30] manages support tickets.
+[03:32] You give it access to Gmail, notion, and Jira.
+[03:36] With APIs.
+[03:37] You'd write custom code for each integration,
+[03:40] handle issues like pagination, auth tokens, error cases,
+[03:46] rate limits, and also teach the model through long prompts
+[03:51] like when you want to create a Jira ticket.
+[03:54] Call this endpoint with these fields when
+[03:57] you want to reply to an email, call Gmail with this payload,
+[04:01] but with MCP you don't need to do any of that.
+[04:04] Each service like Gmail, notion, Jira exposes and MCP
+[04:10] compatible interface.
+[04:12] The model discovers these tools automatically
+[04:15] and understands their functions as part of its environment.
+[04:19] You don't tell it how to do it, you give the context
+[04:22] and it figures it out dynamically.
+[04:24] That's the core difference between APIs,
+[04:27] which are code level contracts between two applications,
+[04:31] and MCP, which is a semantic protocol between a model
+[04:36] and its environment.
+[04:37] So you're no longer teaching the model which endpoint to hit,
+[04:40] but you're giving it a structured description of what's
+[04:43] available and letting it reason about which tool to use
+[04:47] and when.
+[04:48] It's like giving the model a toolbox instead
+[04:50] of forcing it to memorize how each tool works.
+[04:54] This shift might sound small, but it's actually
+[04:56] massive for developers building agentic systems with APIs.
+[05:01] The logic of what to call and when to call it
+[05:04] lived in your app code.
+[05:06] With MCP, that logic can actually
+[05:08] move into the model's reasoning layer itself.
+[05:11] You can now build a general purpose agent
+[05:14] that can plug into any tool that supports the protocol,
+[05:18] without having to rewrite code for each integration.
+[05:21] That's the magic here, and it's standardization the same way
+[05:26] HTTP made websites interoperable,
+[05:30] allowing them to share and use data
+[05:32] with each and other systems, and letting them work together
+[05:36] to perform tasks with minimal human intervention.
+[05:39] MCP is trying to make AI environments interoperable.
+[05:44] But let's talk about what's actually
+[05:46] happening under the hood.
+[05:47] And MCP server is a lightweight process that sits next
+[05:51] to your service or data source.
+[05:53] It describes what it can do and what functions it exposes,
+[05:57] all using JSON schemas.
+[06:00] The model connects to this server
+[06:01] through a standardized interface like WebSocket or HTTP,
+[06:06] and receives metadata about the available resources.
+[06:11] Once connected, the model can call these functions directly,
+[06:15] not by guessing, but by using the metadata.
+[06:19] It knows what inputs are required
+[06:21] and what each field means and what type of output to expect.
+[06:25] The beauty is that everything is self-describing.
+[06:28] You don't have to prompt engineer the schema or reformat
+[06:33] responses.
+[06:34] It's all standardized.
+[06:35] Compare that to an API where every single integration
+[06:40] is bespoke.
+[06:42] You need a developer to read the docs, map the payloads,
+[06:45] and manually wrap the endpoints so MCP abstracts that away.
+[06:50] This means instead of building 100 custom integrations,
+[06:53] you build one MCP interface and every compatible model
+[06:57] can use it instantly.
+[06:59] That's why people are calling MCP the plug and play
+[07:02] layer for AI systems.
+[07:04] Now, this doesn't mean APIs are going away.
+[07:07] APIs are still the foundation.
+[07:09] They're how your systems actually function.
+[07:12] But MCP changes how models access those APIs.
+[07:16] Think of it like this.
+[07:18] MCP doesn't replace your backend.
+[07:20] It replaces the middleware between the model and the API.
+[07:25] The MCP server acts like a translator,
+[07:28] converting your existing APIs into a format
+[07:31] that models can understand automatically.
+[07:34] So instead of saying MCP versus API, it's more like MCP
+[07:40] on top of APIs.
+[07:41] This distinction is key.
+[07:44] MCP doesn't compete with APIs.
+[07:47] It actually leverages them, but it changes
+[07:50] who the client is with API.
+[07:52] The client is another program or user with MCP,
+[07:57] the client is the model itself.
+[07:59] And that subtle difference changes
+[08:01] everything about how we design integrations.
+[08:05] Let's Zoom out for a bit.
+[08:06] The rise of MCP is part of a bigger
+[08:09] movement towards model native software architecture.
+[08:13] For decades, we've built systems for humans and for code.
+[08:17] Now we're building systems for models and models
+[08:20] don't consume REST endpoints the way code does.
+[08:24] They consume context, which includes
+[08:26] structured descriptions, schemas, and examples.
+[08:30] They do this so that they can reason, plan and act.
+[08:33] So MCP gives them that in a standardized way.
+[08:37] That's why developers building agent frameworks
+[08:39] are moving in this direction.
+[08:41] They're realizing that connecting
+[08:43] a model to a world of tools isn't about a bigger context
+[08:46] window.
+[08:47] It's about cleaner protocols.
+[08:49] And let's be honest, it's not all magic.
+[08:52] MCP is still pretty new.
+[08:54] The biggest challenge right now is adoption.
+[08:56] For MCP to truly work, the ecosystem
+[08:59] needs servers, clients, and tools
+[09:02] to agree on the same standard.
+[09:04] Another huge challenge is security and control.
+[09:08] When models can directly call tools through a protocol,
+[09:12] you need clear permission layers.
+[09:14] You don't want a model accidentally sending an email,
+[09:17] deleting a file or making a huge database change
+[09:20] that it wasn't supposed to.
+[09:22] APIs handle that through authentication keys and rate
+[09:26] limits.
+[09:27] MCP needs to bring those guardrails
+[09:30] into its protocol layer, which is already happening.
+[09:33] The spec defines capabilities, scopes, and authentication
+[09:37] methods that keep things safe.
+[09:40] But it's still early days, and the final challenge
+[09:44] is the developer mindset.
+[09:45] Most of us grew up in an API world.
+[09:48] We think in terms of endpoints and routes.
+[09:51] MCP asks us to think in terms of capabilities and context
+[09:56] to design systems that describe what they can do,
+[09:59] not just how to do it.
+[10:01] That's a huge paradigm shift, but it's worth learning early.
+[10:05] Here's where it all comes together.
+[10:07] Think about the moment when HTTP unified the internet.
+[10:11] Before that, every service had its own protocol
+[10:15] from FTP, Gopher, Telnet, which are all different internet
+[10:19] protocols.
+[10:20] Once the web standardized on HTTP, suddenly
+[10:24] everything became interoperable.
+[10:26] MCP is doing the same thing for AI agents.
+[10:30] Instead of each company inventing its own plugin format
+[10:33] or integration layer, MCP provides a single open protocol
+[10:38] that any model can understand.
+[10:40] You build your connector once and any compliant model
+[10:43] can use it.
+[10:44] That means the future of AI tools
+[10:46] will look less like custom integrations
+[10:49] and more like a shared ecosystem.
+[10:51] You will have an MCP server for your product and any AI
+[10:56] like Gemini Claude GPT can use it instantly.
+[11:01] That's the world we're heading towards,
+[11:02] one where models, not just humans, become
+[11:05] first class users of software.
+[11:08] So to sum it all up APIs are not dead.
+[11:11] They are just evolving.
+[11:13] APIs were made for deterministic systems.
+[11:16] One program asking another for data,
+[11:18] and MCP is made for probabilistic realistic systems,
+[11:22] a model reasoning about what it can do.
+[11:25] So the next time someone says MCP versus API, just remember
+[11:30] it's not a direct comparison.
+[11:32] It's a foundation being rebuilt. MCP sits one layer above APIs
+[11:37] and turning them from static routes into living interfaces
+[11:42] that models can actually reason about.
+[11:44] And as more frameworks adopt it, you'll
+[11:47] start seeing a new pattern emerge.
+[11:49] Instead of hard coded integrations,
+[11:51] we'll build model aware systems where
+[11:53] context, tools, and reasoning can all live in harmony.
+[11:58] I hope this video was helpful in explaining the differences
+[12:00] between MYC and APIs.
+[12:03] To learn more about the model context
+[12:05] protocol at a deeper level, check out this next video.

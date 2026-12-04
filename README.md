@@ -64,3 +64,9 @@
 |-------|-----------|------------|
 | [Microsoft Build 2026 | Satya Nadella Opening Keynote](https://podslacker.github.io/slackcasts/Microsoft Build 2026/microsoft_build_2026_opening_keynote_FFMm454fxNA_page.html) | 2026-06-02 | [📄 Download](https://podslacker.github.io/slackcasts/Microsoft Build 2026/microsoft_build_2026_opening_keynote_FFMm454fxNA_transcript.txt) |
 
+## Prepping For the Agent Onslaught
+
+| Video | Published | Transcript |
+|-------|-----------|------------|
+| [MCP vs API: Why traditional APIs are failing AI agents](https://podslacker.github.io/slackcasts/Prepping For the Agent Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_page.html) | 2026-12-04 | [📄 Download](https://podslacker.github.io/slackcasts/Prepping For the Agent Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_transcript.txt) |
+

@@ -500,5 +500,27 @@
     "audio_duration_seconds": 1859,
     "episode_summary": "AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS\u2026",
     "episode_number": 26
+  },
+  "Prepping For the Agent Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_page.html": {
+    "title": "MCP vs API: Why traditional APIs are failing AI agents",
+    "video_url": "https://www.youtube.com/watch?v=185XGEMefgc",
+    "published_at": "2026-12-04T19:33:30.3782681+00:00",
+    "hosts": 2,
+    "host1_name": "JORDAN",
+    "host2_name": "MIKE",
+    "num_frames": 12,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "marin",
+    "voice_host2": "cedar",
+    "tts_model": "gpt-4o-mini-tts",
+    "tts_speed": 1,
+    "tts_instructions_host1": "Professional news anchor. Measured pace, clear and authoritative, neutral tone, crisp articulation, a brief pause before each new topic.",
+    "tts_instructions_host2": "Relaxed, friendly co-host in a casual conversation. Natural pace, light humour, curious tone, reacts warmly to what was just said.",
+    "audio_url": "https://podslacker.com/slackcasts/Prepping For the Agent Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_podcast.mp3",
+    "audio_file_size_bytes": 9459072,
+    "audio_duration_seconds": 591,
+    "episode_summary": "An unidentified presenter explains why the Model Context Protocol (MCP) changes how AI agents use tools without replacing the APIs those tools run on. The argument is that an endpoint can be predictable for application code while still leaving a model unsure which function to call, what inputs to\u2026",
+    "episode_number": 27
   }
 }
