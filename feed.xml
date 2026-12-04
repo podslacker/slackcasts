@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:13:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:13:32 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -63,28 +63,28 @@
     <item>
       <title>AWS re:Invent 2026 - Data &amp; AI Keynote</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html</link>
-      <description><![CDATA[AWS’s re:Invent 2026 Data & AI Keynote made the case that getting agents into production is a data infrastructure problem, not just a model or harness problem. Swami Sivasubramanian organized the keynote around databases, analytics, and business context; Andy Warfield and DuckDB creator Hannes…]]></description>
+      <description><![CDATA[At the AWS re:Invent 2026 Data & AI Keynote, Swami Sivasubramanian, Andy Warfield, and Francesca Vazquez argued that getting agents into production is less a model problem than a data infrastructure problem. They organized the keynote around three changes: databases that can keep up with…]]></description>
       <guid isPermaLink="false">ELLEbQ2o83M</guid>
-      <pubDate>Fri, 04 Dec 2026 04:42:03 +0000</pubDate>
-      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_podcast.mp3" length="35025792" type="audio/mpeg" />
+      <pubDate>Fri, 04 Dec 2026 06:13:23 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_podcast.mp3" length="35357184" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>PodSlacker</itunes:author>
-      <itunes:duration>2189</itunes:duration>
+      <itunes:duration>2209</itunes:duration>
       <itunes:episode>23</itunes:episode>
       <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_script.txt" type="text/plain" />
     </item>
     <item>
       <title>AWS re:Invent 2026 - CEO Keynote with Matt Garman</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html</link>
-      <description><![CDATA[In this AWS re:Invent keynote, CEO Matt Garman argued that agents are becoming the heaviest users of cloud infrastructure, data and inference, and that systems designed around human traffic and human approvals won’t handle them well. Peter DeSantis introduced Amazon’s open-weight Ergo model, DuckDB…]]></description>
+      <description><![CDATA[AWS CEO Matt Garman used his re:Invent 2026 keynote to argue that agents are becoming the heaviest users of cloud infrastructure, analytics and inference—and that enterprises won’t give them consequential work without better control over spending and behavior. DoorDash CEO Tony Xu, DuckDB co-creator…]]></description>
       <guid isPermaLink="false">Q4zmoZfJdEs</guid>
-      <pubDate>Fri, 04 Dec 2026 05:13:10 +0000</pubDate>
-      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_podcast.mp3" length="41066112" type="audio/mpeg" />
+      <pubDate>Fri, 04 Dec 2026 06:00:59 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_podcast.mp3" length="42495360" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>PodSlacker</itunes:author>
-      <itunes:duration>2566</itunes:duration>
+      <itunes:duration>2655</itunes:duration>
       <itunes:episode>22</itunes:episode>
       <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_script.txt" type="text/plain" />
     </item>
