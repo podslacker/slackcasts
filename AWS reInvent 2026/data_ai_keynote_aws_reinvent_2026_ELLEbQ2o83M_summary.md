@@ -1,200 +1,203 @@
-﻿# Data & AI Keynote | AWS re:Invent 2026
+﻿# AWS re:Invent 2026 - Data & AI Keynote
 
-**Source:** https://www.youtube.com/watch?v=ELLEbQ2o83M  
-**Video ID:** `ELLEbQ2o83M`
+**Source:** https://www.youtube.com/watch?v=z8R2Bu9C7y8  
+**Video ID:** `z8R2Bu9C7y8`
 
 ---
 
 ## Overview
 
-In the AWS re:Invent 2026 Data & AI keynote, Swami Sivasubramanian, Andy Warfield and Franchesca Vasquez argued that getting agents into production is as much a data infrastructure problem as a model problem. Hannes Mühleisen demonstrated DuckDB on a laptop, while Delta’s Britney Doncaster and Cox Automotive’s Marianne Johnson explained why they put common controls in place before expanding agent use. The most consequential proposal was AWS Context: a shared layer for business definitions, source selection and access checks, rather than teaching every agent the same rules in its prompt. The invoice demo made the case for testing that approach, but it was a single comparison; Delta’s identity, evaluation and shutdown controls were the more immediately reusable example.
+AWS’s re:Invent 2026 Data & AI Keynote made the case that getting agents into production is a data infrastructure problem, not just a model or harness problem. Swami Sivasubramanian organized the keynote around databases, analytics, and business context; Andy Warfield and DuckDB creator Hannes Mühleisen went deeper on analytics, while Brittany Doncaster, Francesca Vazquez, and Marianne Johnson brought examples from Delta, AWS customer engagements, and Cox Automotive. The most consequential proposal was AWS Context: a shared place to define what business terms mean, resolve conflicting rules, and give agents cited answers without giving them broader data access. For practitioners, the useful test is whether it can keep definitions, permissions, and evidence consistent across real workflows—not whether it can reproduce the keynote’s invoice demo.
 
 ## Highlights
 
-### Why agent demos don’t become production systems
+### Why agents stall between demo and production
 
-- **Customer results were the exception, not the baseline.** Swami cited NTT DOCOMO deploying 5G networks 80% faster, the PGA Tour writing tournament coverage up to 10 times faster, and UC San Diego Health saving up to 630 staff hours a week by using agents to answer patient calls. He cautioned that those results were not typical. [31:22]
-- **More use cases did not mean higher success rates.** Swami said Gartner surveyed more than 2,000 CIOs and executives: their companies had roughly quadrupled AI use cases, but success rates had not moved. He pointed to real data breaking demos and unresolved trust models holding up security reviews. [32:56]
-- **Amazon’s internal agent spread to more than 2,700 teams.** An Amazon Stores team built it for recurring work such as triaging tickets and posting morning sprint recaps; Swami said other teams adopted it. [33:27]
-- **AWS Quick task volume.** Swami said users delegated more than 140 million tasks to Quick in 2026 alone. [33:59]
-- **Kiro request volume.** Swami said Kiro had handled nearly 8 billion model requests. [33:59]
-- **The database precedent.** Swami recalled a 2009 strategy memo that questioned single-server assumptions and led first to DynamoDB, which he said now scales up to a billion requests per second. He used that history to frame the keynote’s three areas: databases, analytics and context. [37:10]
+- **Production is harder than the launch posts suggest.** Sivasubramanian cited a Gartner survey of more than 2,000 CIOs and executives: organizations had roughly quadrupled their AI use cases, but success rates had not moved. He pointed to two common failure points: demos that stop working on real data and deployments that stall in security review because the trust model is unresolved. [02:25]
+- **Customer results were presented as exceptions, not typical outcomes.** Sivasubramanian said NTT DOCOMO deploys 5G networks 80% faster with agents. [01:19]
+- **PGA Tour.** Sivasubramanian said it writes tournament coverage up to 10× faster. [01:53]
+- **UC San Diego Health.** Sivasubramanian said agents answering patient calls save up to 630 staff hours a week. [01:53]
+- **Amazon Stores’ internal agent.** An agent that started with recurring work such as ticket triage and morning sprint recaps spread to more than 2,700 teams, according to Sivasubramanian. [03:29]
+- **AWS Quick usage.** Sivasubramanian said users delegated more than 140 million tasks to Quick in 2026 alone. [04:01]
+- **AWS Transform usage.** Sivasubramanian said the modernization service had saved customers the equivalent of 1,674 years; he did not explain the calculation. [04:01]
+- **Kiro usage.** Sivasubramanian said Kiro had handled nearly 8 billion model requests. [04:34]
 
-### Aurora for parallel development and analytics
+### Aurora: branches, small databases, and lake integration
 
-- **Database branching for Aurora PostgreSQL — preview.** Each agent can test against an isolated branch of current production data and schema. The branch inherits cluster and network settings and applies dynamic data masking without moving the data. AWS showed a pull-request workflow using GitHub Actions or AWS CodePipeline, with compute scaling down when idle and branch deletion when the work ends. Swami framed this against a team averaging about 112 commits an hour. [42:56]
-- **Data groups for Amazon Aurora — preview.** Swami said one cluster can hold thousands of data groups, each with its own encryption key and independent backup and restore. A group that outgrows the shared cluster can move to another cluster, he said, typically in seconds. [45:07]
-- **Aurora PostgreSQL integration with S3 Tables — preview.** Aurora continuously replicates selected data into Apache Iceberg tables. Swami said it is queryable within minutes from Athena, EMR, Redshift or another compatible engine, without building a separate pipeline for that feed. [47:14]
+Sivasubramanian recalled a 2009 six-pager with Raju Gulabani that informed DynamoDB, Aurora, and ElastiCache. This time, his example was an internal team averaging about 112 commits an hour: at that pace, waiting for a DBA to copy and scrub a database can dictate how fast the team experiments.
 
-### The catalog as an agent discovery layer
+- **Database Branching for Aurora PostgreSQL.** Announced in **preview**. Each agent gets an isolated branch of current production data and schema. A branch inherits cluster and network settings, applies dynamic data masking without moving the data, and scales compute with test activity. Sivasubramanian described creating and deleting branches with pull requests through GitHub Actions or AWS CodePipeline. [13:12]
+- **Data Groups for Amazon Aurora.** Announced in **preview**. AWS says one cluster can hold thousands of data groups, each with its own encryption key and independent backup and restore. Sivasubramanian said a group can typically move to another cluster in seconds when it outgrows shared capacity. [15:19]
+- **Aurora PostgreSQL integration with S3 Tables.** Announced in **preview**. Aurora continuously replicates selected data into Apache Iceberg tables, which AWS says become queryable within minutes by Athena, EMR, Redshift, or another compatible engine. The mechanism described was Aurora-to-S3 replication; the presentation did not explain a reverse write path. [17:01]
 
-- **Automatic asset registration.** Warfield said AWS had worked across 16 services over the past year to register 57 types of data assets automatically, instead of depending on people to add them to the catalog. [56:01]
-- **System tables.** AWS extended the S3 Metadata pattern to more than 100 system tables across 20 services, with the metadata landing as open Iceberg tables in the customer’s account. In Warfield’s example, joining Athena, Redshift and EMR query histories with S3 inventory surfaced about a petabyte in tables nobody had queried since August. [56:33]
-- **Catalog throughput.** Warfield said the team saw about 10 times the previous transactions per second after moving catalog state to S3 snapshots with a write-ahead log. He also argued that customers should be able to read their metadata without going through the AWS catalog. [59:10]
+### Catalog completeness, system tables, and throughput
 
-### DuckDB on a laptop
+- **Automatic catalog registration.** Warfield said AWS had worked across 16 services over the past year to register 57 kinds of data assets automatically, so agents can see newly created assets without waiting for someone to register them. [26:08]
+- **System tables.** Warfield said AWS extended the S3 Metadata pattern to more than 100 system tables across 20 services this year. Operational metadata lands as open Iceberg tables in the customer’s account. His example joined the catalog’s table list, query histories from Athena, Redshift, and EMR, and S3 inventory to find about a petabyte nobody had queried since August. [26:39]
+- **Catalog rearchitecture.** Warfield cited WarpStream, turbopuffer, SlateDB, and Supabase as examples of the S3 write-ahead-log pattern. AWS rebuilt the catalog around snapshots and a low-latency log and, he said, the team saw about 10× higher transactions per second. He also said the metadata should remain usable without the AWS catalog. [28:14]
 
-- **Vectorized execution.** Mühleisen contrasted PostgreSQL’s tuple-at-a-time model with DuckDB’s parallel, cache-sized batches and pipelined reads. He said the former might use 5–10% of CPU in the comparison he described, while the latter can approach 100%; he did not give benchmark conditions for those figures. [61:47]
-- **Inspect the raw CSVs first.** On about 300 GB of vessel data split into 365 daily files, Mühleisen pointed DuckDB at one CSV without configuring its dialect, inspected the inferred schema, and ran `COUNT(*)` to get about 9 million rows for one day. He then used `SUMMARIZE` for min, max, quantiles and null percentages in one pass. [62:51]
-- **Convert repeat workloads to Parquet.** He grouped one day’s records by vessel name, then converted a month of CSVs to Parquet and reran the aggregation. For the full year he used data converted in advance; the live string aggregation over about 3 billion rows took two seconds on his MacBook, he reported. [64:57]
-- **Join before summarizing.** Mühleisen joined about 3 billion vessel records against US port bounding boxes, filtered for moving vessels meeting a length condition, and counted distinct ships by port and day. He reported 13 seconds for the join and aggregation, versus the terminal’s initial 2.5-minute estimate. [67:06]
-- **Use a window function on the resulting table.** The day-over-day comparison ran in a reported 0.03 seconds and surfaced a drop in New York ship movements that Mühleisen attributed to a blizzard. [68:39]
-- **Claude and DuckDB worked together in a separate demo.** Mühleisen showed an interactive site that he said Claude produced in one prompt using the full year’s data to find the fastest sustained boat trips in US waters. [69:11]
+### DuckDB on a laptop: what the demo actually measured
 
-### DuckDB at Athena scale
+- **Vectorized execution.** Mühleisen contrasted PostgreSQL’s tuple-at-a-time execution with DuckDB’s cache-sized batches, pipelined reads, and parallel execution. He characterized the former as often getting 5–10% CPU utilization and said DuckDB’s approach can get close to 100%; no controlled comparison was shown. [31:56]
+- **CSV inspection.** The live dataset was about 300 GB across 365 daily ship-tracking CSVs. DuckDB inferred the schema without a manually configured CSV dialect; a `COUNT(*)` on one day returned about 9 million rows. [32:59]
+- **Single-pass profiling.** Mühleisen used DuckDB’s summary command to get minima, maxima, quantiles, and null percentages in one pass, then grouped by vessel name. The most frequent name in the one-day file was null. [34:38]
+- **Parquet conversion and aggregation.** Mühleisen converted one month of CSVs to Parquet live. The full year had already been converted before the demo; the string-column aggregation over about 3 billion rows then ran in two seconds on his MacBook. That timing did not include the full-year conversion. [35:43]
+- **Geographic join.** A join against U.S. port bounding boxes, with filters for movement and vessel length and a distinct ship count by port and day, finished in 13 seconds after an initial estimate of 2.5 minutes. [37:22]
+- **Window query.** A day-over-day comparison on the resulting port table took 0.03 seconds. Mühleisen pointed to a New York dip that he attributed to a blizzard. [38:25]
+- **Claude and DuckDB.** Mühleisen showed an interactive site made from a one-shot request to find fast, sustained boat trips in U.S. waters using the full year of data. He showed the result, not a measured evaluation of the agent. [38:56]
 
-- **DuckDB Scales.** Warfield said more than 95% of queries can run on one host, but the remaining queries account for most bytes processed in services such as Athena. DuckDB Scales uses native DuckDB workers and distributed task scheduling, with a shared fleet that can add compute during a scan and release it as the query contracts. [70:44]
-- **DuckDB-powered Athena — public preview as of the prior day.** Warfield said the new Athena version was expected to reach general availability “early next year.” His argument was that the same DuckDB analytics code could run in a notebook, an application or Athena, rather than requiring a rewrite to move between them. [72:49]
-- **DuckDB Scales source release — planned alongside Athena GA.** Warfield said DuckDB Labs would release the code into open source at the same time the new Athena version reaches GA, “early next year.” [72:49]
+### DuckDB Scales and Athena
 
-### Data grants at the storage boundary
+- **DuckDB Scales.** The distributed version of DuckDB was announced in the previous day’s keynote. Warfield described Spark-like task scheduling with native DuckDB workers and a shared fleet that can expand for a scan and give capacity back as a query contracts. DuckDB Labs plans to release the code into open source when the new Athena version goes GA **early next year**. [41:01]
+- **DuckDB-powered Amazon Athena.** The new version was **available in public preview** as of the previous day, with GA planned for **early next year**. Warfield said over 95% of queries can run on one host, but the remaining under 5% account for most of the bytes processed in services such as Athena. The idea is to use the same engine locally and at cloud scale without sizing a cluster for the largest scan. [40:30]
 
-- **Grants, or data permissions — still in development.** Warfield showed a proposal in which an S3 grant stays with a Parquet file rather than in DuckDB. S3 can allow a full-object read directly. For a one-column grant, S3 refuses the raw read and returns the list of trusted engines; DuckDB can route the query to Athena, which reads the file and returns only the allowed column. The trusted filter could instead be customer code in Lambda or an external engine. [77:30]
-- **Grants policy language — planned open-source reference.** Warfield said AWS would open-source the language “early next year” and then gradually roll grants into its services. He did not name a first service or a rollout date. [81:07]
+### Data Grants and storage-level enforcement
+
+- **Data Grants.** Warfield said the feature is **still in development**. In his example, a grant issued from DuckDB is stored at the S3 data, not in DuckDB. A whole-object grant lets S3 serve the Parquet file directly. For a one-column grant, S3 denies the direct read and returns a policy-defined list of trusted engines; DuckDB can route the query to Athena, which reads the file and returns only the permitted column. Warfield said the trusted filter could also be customer code in Lambda or an external engine. [47:18]
+- **Open-source policy language.** AWS plans to open-source the Data Grants policy language **as a reference early next year**, then gradually roll grants into its services. Warfield framed this as separating where a policy is stored and enforced from which engine interprets it. [50:30]
 
 ### Delta’s production checklist
 
-- **Agentic Foundations starts with data readiness.** Chief architect Britney Doncaster compared the platform to Delta’s flight checks: a captain runs through 15 checklists, and Delta repeats the preflight ritual about 5,000 times a day. For agents, the checklist starts with the data and semantic layer so the agent does not automate existing inconsistencies. [82:15]
-- **Carry the human identity through every hop.** Delta uses on-behalf-of token exchange so the downstream booking system authorizes the requesting human and the audit log records who asked for the change. Doncaster said Delta’s agents currently run with human supervision. [84:50]
-- **Put access and deployment behind common controls.** Every agent, MCP tool and knowledge base is reached through Delta’s gateway, which allows only access approved in the enterprise registry. Agents and MCP servers follow one deployment pipeline; tests, coverage, evaluations, observability and security scans are required, and teams cannot override a gate. [85:21]
-- **AWS Greenlight.** Doncaster said Delta was introducing Greenlight alongside AI-as-judge evaluations for deterministic checks. She did not give a release status or specify which checks Greenlight would perform for Delta. [86:22]
-- **Trace, replay and roll back.** Delta traces each session from user to tool and back, replays suspect sessions, and scores a sample of production traffic for correctness, grounding and tool selection. Doncaster said new versions roll out as canaries and traffic rolls back automatically if quality drops. [86:53]
-- **Design the stop path before launch.** Delta built its own gateway kill switch, which Doncaster said can block traffic within seconds. Live evaluations have separate warning and shutdown thresholds; operators can also intervene manually at the tool, agent or gateway level. [87:55]
-- **Make the controls part of provisioning.** Delta’s developer platform provisions agents and MCP servers with tracing, evaluations and the kill switch already in place. Doncaster said Delta took its first agent from plan to production in two months after building those foundations. [88:55]
+- **Data readiness comes first.** Chief Architect Brittany Doncaster compared Delta’s agent release process with roughly 5,000 daily flight check routines and 15 distinct preflight checklists. Delta starts with consistent data and a semantic layer; otherwise, she said, an agent just applies inconsistent rules faster. [52:08]
+- **Delegated identity and supervision.** Delta uses on-behalf-of token exchange to carry the human’s identity through every agent and tool. A downstream booking system authorizes the person who requested the change, and the audit log identifies them. Doncaster said Delta’s agents currently run with a human in the loop. [54:22]
+- **One gateway and registry.** Every Delta agent, MCP tool, and knowledge base is reached through a gateway that only allows access approved in the enterprise registry. Agents and MCP servers use one centrally defined path to production. [54:53]
+- **Build gates and AWS Greenlight.** Builds stop if required evidence—tests, code coverage, evaluations, observability, or security scans—fails. Doncaster said Delta uses AI as a judge in evaluations and is introducing AWS Greenlight for deterministic checks. Teams cannot override a gate. [55:56]
+- **Runtime scoring and rollback.** Delta traces requests from the user to the tool and back, can replay sessions, and continuously scores a sample of production traffic for correctness, grounding, and tool choice. New versions go out as canaries and roll back automatically if quality drops. [56:27]
+- **Gateway kill switch.** Delta built its own two-threshold system: one threshold warns an operator; the other blocks traffic to the agent within seconds. Operators can also stop a single tool, an agent, or the entire gateway manually. [57:31]
+- **Rollout and delivery.** Architects and AI champions proved the approach on real work before coaching peers. Delta’s developer platform provisions agents and MCP servers with tracing, evaluations, and the kill switch already in place. Doncaster said Delta took its first agent from plan to production in two months. [58:34]
 
-### AWS Context and the invoice comparison
+### AWS Context: the invoice comparison
 
-- **AWS Context.** Swami described a shared layer that connects tables, documents and SaaS applications, keeps definitions current using usage and expert corrections, and limits what an agent can see to the requesting person’s access. He did not state a release status for the service. [93:37]
-- **Same question, model and data; different business rule.** In the November invoice demo, the Context-equipped agent found the billing page, table and columns in one API call. It used the correct five-day cutoff and returned nine invoices with a source. The other agent chose a 14-day retry window from Jira and returned eight invoices after 18 tool calls. Swami said the Context run used less than half as many tool calls and less than 25% as many tokens. [94:11]
+- **AWS Context.** Sivasubramanian presented it as a shared layer that connects tables, documents, and SaaS tools to the definitions agents need, carries forward approved expert corrections, and traces answers to sources. He did not state an overall release status. His example of the problem: an agent can find the right customer table and still use the wrong definition of “active.” [62:54]
+- **Same question, model, and data.** In the stage comparison, the agent with AWS Context found the billing page, table, and columns in one API call and cited the five-day overdue cutoff, giving the expected count of nine November invoices. The other agent took 18 calls, chose a conflicting 14-day retry rule from Jira, and returned eight. Sivasubramanian said the Context run used less than half the tool calls overall and less than 25% of the tokens. [63:58]
 
-### How Context builds, retrieves and governs meaning
+### How Context builds, retrieves, updates, and governs meaning
 
-- **Context graph.** It starts with structure in the AWS Glue Data Catalog and infers relationships from documents and business apps. The example linked a billing wiki page to a Jira ticket and flagged their conflicting overdue rules for review. [98:52]
-- **Built-in retriever.** An agent can query through the agent retrieval API or MCP after sources are connected once. The example combined the definition of “active” from a knowledge base, customer records from Aurora and purchases from S3 Tables into a cited answer. [99:23]
-- **Drift checks.** Context scans for duplicate, conflicting, stale or ambiguous definitions and proposes changes for a team to approve. [100:27]
-- **Reusable skills.** If the customer opts in, Context can turn a successful retrieval path into a reusable skill after team approval. Swami said expert corrections carry forward as well. [100:58]
-- **Customer ontologies.** Teams can bring their own ontology graph or have Context draft one for approval. Swami illustrated a finance owner changing the “active” window from 30 to 90 days, with the approved definition then used by agents across teams. [102:01]
-- **Source-level authorization and replay.** Context checks access again at the source before returning data. Swami said teams can replay the path, rules, definitions and sources used for an answer, and that each access is recorded. [102:31]
-- **Account ownership and agent integration.** Swami said business knowledge stays in the customer account, encrypted at rest and in transit, and is not used to improve models. He named Bedrock AgentCore, Strands and Quick among the integrations and said agents could connect through MCP from day one. [103:35]
+- **Context graph.** AWS starts from structure in the Glue Data Catalog and infers relationships from documents and business apps. Sivasubramanian used the billing wiki and Jira ticket to illustrate how the graph can flag competing rules for a human to resolve. [68:19]
+- **Built-in retriever.** Agents call the retrieval API or MCP instead of implementing per-source logic. In the “active customers last quarter” example, Context finds the definition in a knowledge base, customer records in Aurora, and purchases in S3 Tables, then returns a cited answer. [68:50]
+- **Meaning drift checks.** Context scans for duplicates, conflicts, stale definitions, and ambiguous terms, then proposes fixes for team approval. [69:56]
+- **Reusable skills.** With opt-in, Context can turn a successful approach into a reusable skill. A team must approve it before later agents use it; expert corrections carry forward as well. [70:28]
+- **Ontology options.** Teams can start with AWS’s ontology, bring their own graph, or have Context draft one for approval. Sivasubramanian illustrated changing the definition of “active” from 30 to 90 days once and propagating the approved definition to agents. [71:03]
+- **Source-level permission checks and replay.** Context shows agents only what the requesting person can see, rechecks access at the source, and records the sources, rules, and path used to produce an answer. AWS said the business knowledge stays in the customer’s account, is encrypted at rest and in transit, and is not used to improve models. [72:06]
+- **Agent integrations.** Sivasubramanian said Context supports MCP from day one and named agents running on Bedrock, AgentCore, Strands, Claude Code, Kiro, and AWS Quick. [73:07]
 
-### Quick’s industry and productivity applications
+### AWS Quick: industry data, live documents, and proactive work
 
-- **Quick’s existing knowledge graph.** Swami said the QuickSight team began building a graph to disambiguate questions such as “which revenue?” He said Quick handled tens of billions of requests in 2026; that was a separate figure from the 140 million delegated tasks cited earlier. [104:08]
-- **AWS Quick for Industries.** AWS introduced industry expert packages beginning with life sciences, layered under a company’s own definitions. Swami said the life sciences package connects researchers to more than 500 datasets in the AWS Registry of Open Data in one governed workspace. He did not give a formal release status. [105:43]
-- **Quick Docs — preview sign-up open to Quick administrators.** Swami said admins could sign up that day, with preview availability starting in December. [107:17]
-- **Quick Sheets — to follow in early 2027.** In the demo, a sheet pulled columns from Redshift and incorporated information from email and Slack. Swami contrasted it with Amazon finance working from exports that were typically about two days old. [106:45]
-- **Quick Slides — to follow in early 2027.** Swami did not give a separate feature list or eligibility details for Slides. [107:49]
-- **Proactive Quick reports.** Swami recounted Quick sending him a research slide after a late Slack debate about model-specific versus model-neutral agent harnesses, then sending relevant reports daily. It was his own example, not a separate release announcement or a measured customer outcome. [108:20]
+- **Quick’s knowledge graph.** Sivasubramanian traced Context back to QuickSight’s need to resolve questions such as which revenue measure a user meant in a quarter-over-quarter comparison. He said Quick handled tens of billions of requests in 2026 alone, a separate metric from the 140 million delegated tasks cited earlier. [73:41]
+- **AWS Quick for Industries.** Described as added **this week**, with no formal release label stated. The first expert package is life sciences: it connects researchers to more than 500 datasets in the AWS open-data registry and brings partner capabilities into a governed workspace. [74:48]
+- **Quick Docs.** **Quick administrators can start signing up for preview access today, with availability starting in December.** Sivasubramanian introduced Docs as part of Quick’s Context-connected productivity tools. [76:23]
+- **Quick Sheets.** **Will follow in early 2027.** The demo showed spreadsheet updates from email and Slack and columns pulled directly from Redshift. AWS did not label the early-2027 milestone as preview or GA. [76:55]
+- **Quick Slides.** **Will follow in early 2027.** Sivasubramanian described Quick researching an unresolved internal Slack discussion overnight and sending him a slide he could share, followed by relevant reports daily. He did not give a separate release status for proactive reporting. [76:55]
 
-### AWS Ops Agent and Context pricing
+### AWS Ops Agent and free Context graph creation and storage
 
-- **AWS DevOps Agent in production.** Swami said thousands of customers were using the earlier DevOps Agent in production and cited a customer completing disaster recovery in under 40 minutes. He did not give the customer’s prior recovery time. [109:22]
-- **AWS Ops Agent — generally available.** AWS introduced it as the next version of DevOps Agent. It reviews changes before production, proposes fixes for approval and brings networking, architecture, AI workload and FinOps specialists onto shared context, so teams connect their tools once rather than configure each agent independently. [110:56]
-- **Free Context graph creation and storage.** Swami said creating and storing context graphs is free across supported AWS database and analytics services. He did not say that retrieval, source queries or other usage would be free. [111:58]
+- **AWS DevOps Agent adoption.** Sivasubramanian said thousands of customers use the predecessor in production and cited complete disaster recovery in less than 40 minutes, without naming a customer or giving the previous recovery time. [79:03]
+- **AWS Ops Agent.** The successor is **now generally available**. It reviews changes before production, investigates issues and proposes fixes users can approve, and shares context and tool connections across specialists instead of making teams connect the same tool repeatedly. [80:39]
+- **AI workload specialist.** Sivasubramanian named AI workload expertise as part of Ops Agent’s deeper coverage. He did not give it a separate release label. [80:39]
+- **Architecture specialist.** Architecture expertise was also named as part of Ops Agent, without a separate release label. [80:39]
+- **Networking specialist.** Explicitly **in preview** within Ops Agent, despite the parent product being GA. [80:39]
+- **FinOps specialist.** Also explicitly **in preview** within Ops Agent. [80:39]
+- **Free Context graph creation and storage.** AWS said it is making graph creation and storage **free** across supported AWS databases and analytics services. The statement did not extend the free offer to retrieval, connectors, or underlying queries. [81:09]
 
-### What AWS’s field teams learned from customers
+### Customer work from AWS’s field engineering team
 
-- **Map a legacy system before changing it.** Franchesca Vasquez said Rio Tinto used agents to map a 30-year-old mine-to-ship system spanning more than 5,000 tables, 80 schemas and 140 applications. The agent-assisted map took weeks, versus months for a manual map that was still incomplete. Rio Tinto now reuses the map in modernization projects. [113:35]
-- **Define correctness with domain experts.** Vasquez said AWS engineers and the NBA applied basketball logic to live tracking data and reached over 97% accuracy “on all shots.” She did not give the previous accuracy or explain how the result was assessed. [114:38]
-- **Put audit controls in the first build.** Vasquez said Marsh included those controls from the start, reached production on its first use case about two months after work began, and has since extended the work on its own. [115:41]
-- **Forward-deployed engineering.** Vasquez said her AWS team averages more than 5,500 customer engagements a year across over 90 countries. She offered to have engineers build alongside customer teams and leave the resulting patterns, context and skills with them; she did not give terms or eligibility. [113:04]
+- **Scale of the field work.** Francesca Vazquez said her Frontier AI Engineering and Services team averages more than 5,500 customer engagements a year in over 90 countries. She offered forward-deployed engineers to work alongside customer teams and said the resulting patterns, context, and skills stay with the customer. [82:18]
+- **Rio Tinto: map before changing.** Vazquez said agents mapped the dependencies and business rules of a 30-year-old mine-to-ship estate in weeks. Manual mapping had taken months and was still incomplete. The estate included more than 5,000 tables, 80 schemas, and over 140 applications; the resulting map is reusable for modernization projects. [83:20]
+- **NBA: define correctness with domain experts.** Vazquez said AWS engineers and the league applied basketball logic to live tracking data and achieved over 97% accuracy on all shots. She did not provide the scoring definition, baseline, or evaluation period. [84:25]
+- **Marsh: build the audit into the first release.** Vazquez said Marsh included audit controls from the start, reached production on its first use case about two months after work began, and has continued extending it on its own. [84:59]
 
-### Cox Automotive’s pause before wider rollout
+### Cox Automotive: scale the platform, not just the number of agents
 
-- **Unifying data came first.** Marianne Johnson said Cox Automotive began connecting its data about a decade earlier, went all-in on AWS in 2018, and decided to go all-in on agentic AI after re:Invent two years earlier. She put the footprint at 29,000 employees, 13 major brands and 17 billion vehicle valuations a year. [117:48]
-- **Twenty times faster was the goal, not the result.** Johnson said Cox’s 8,000-person engineering team was moving 40% faster, with a similar throughput gain and close to a 50% quality gain. She did not define the metrics or measurement period. Human accountability for production code remained mandatory. [118:52]
-- **Virtual Contact Assistant.** Johnson said it was one of more than 100 AI-powered solutions Cox had in market. More than 1,000 dealers were using it, and she reported a 25-fold speed improvement and a 10% engagement lift, without defining the speed metric or measurement period. [120:25]
-- **Pause to standardize identity and controls.** Cox stopped scaling to build common identity, connections and guardrails. Johnson said Bedrock’s model choice, built-in security and an existing relationship with AWS influenced the decision to expand on AWS Quick. [121:27]
-- **Measure business workflows separately from engineering.** Johnson said Cox teams deployed more than 173 AI-powered processes in 2026 and saved over 20,000 hours. In FP&A, she said AWS Quick reduced preparation of a CFO deck from more than three days to one hour. [123:30]
-- **Context and DuckDB are being explored, not claimed as production wins.** Johnson said Cox was exploring AWS Context and looking at DuckDB. Her 2027 goal was for agentic AI to reach every part of the business. [124:30]
+- **Data groundwork.** EVP and Chief Product Officer Marianne Johnson said Cox began unifying data about a decade ago, moved all-in on AWS in 2018, and decided to pursue agentic AI two years before the keynote. She put the scope at 29,000 employees, 13 major brands, and 17 billion vehicle valuations a year. [87:37]
+- **Engineering went first.** Johnson distinguished the **20× speed goal** from results she said Cox has seen: its 8,000-person engineering team was moving 40% faster, with a comparable throughput gain and close to a 50% quality gain. The first wave built controls inherited by later waves; humans remain accountable for production code. [89:09]
+- **Virtual contact assistant.** Cox has more than 100 AI-powered customer solutions in market, Johnson said. She reported that the contact assistant reached more than 1,000 dealers, was 25× faster, and lifted engagement by 10%. She did not define the speed baseline or measurement period. [89:41]
+- **Pause before company-wide rollout.** Cox stopped scaling temporarily to put identity, connections, and controls into a shared platform. Johnson cited an existing trust relationship with AWS, model choice through Amazon Bedrock, integrated security, and work with AWS Quick as reasons for the platform decision. [90:45]
+- **AWS Quick in finance.** Johnson said teams across functions deployed over 173 AI-powered processes and saved more than 20,000 hours that year. In FP&A, she said Quick cut preparation of a CFO deck from more than three days to one hour. [93:20]
+- **Access without an API.** Johnson said another team used the new approach to ask longstanding questions of a homegrown system that lacked an API. She described AWS Context and DuckDB as products Cox is **exploring**, not as production deployments, and set a goal for agentic AI to reach every part of the business in 2027. [93:51]
 
-### Closing architecture and expo-floor recap
+### The closing architecture
 
-- **AWS’s proposed stack.** Swami put cloud and AI infrastructure beneath databases and analytics, with Context supplying business meaning and agents running above it on services such as AgentCore. He cited Greenlight as part of the trust layer, not as a separately dated launch in this excerpt. [127:40]
-- **Expo-floor interpretation.** AWS principal technologist Nick Walsh returned to Aurora branching, DuckDB in Athena, and Aurora-to-S3 Tables replication as ways to remove provisioning and ETL work. The panel used Cox to explain why query performance alone is not enough: applications also need a shared account of what the data means. It gave no new release dates. [131:06]
+- **Where each layer fits.** Sivasubramanian put Aurora and analytics beside cloud and AI infrastructure, AWS Context above the data to supply business meaning, and agent execution above that through AgentCore or other arrangements. He placed Greenlight in the trust layer and treated governance and security as foundations rather than final review steps. [97:01]
 
 ## Speakers, Guests and Customers
 
-- **Dr. Swami Sivasubramanian, VP of Agentic AI and Emerging Technologies, AWS.** Led the keynote, announced the three Aurora previews and generally available Ops Agent, and presented the AWS Context invoice comparison. The invoice result was a demo, not a production benchmark. [30:50]
-- **Andy Warfield, AWS analytics presenter.** Covered catalog discovery, DuckDB-powered Athena and the proposed storage-level grants design; attributed roughly 10 times the previous catalog throughput to a write-ahead log on S3. [48:17]
-- **Hannes Mühleisen, co-founder of DuckDB Labs and creator of DuckDB.** Ran the vessel-data demo live on a MacBook, reporting two seconds for the prepared Parquet aggregation and 13 seconds for the join and distinct count. [60:46]
-- **Britney Doncaster, chief architect, Delta Air Lines.** Presented Delta’s supervised-agent platform, including delegated identity, a gateway and a kill switch it built itself. She said the first agent went from plan to production in two months. [81:38]
-- **Franchesca Vasquez, VP of Frontier AI Engineering and Services, AWS.** Presented the Rio Tinto, NBA and Marsh cases, described AWS’s field engineering work and interviewed Cox Automotive. [112:29]
-- **Marianne Johnson, EVP and chief product officer, Cox Automotive.** Reported production adoption across engineering and business teams, including more than 20,000 hours saved in 2026; identified AWS Context and DuckDB as areas of exploration. [117:17]
-- **Fiona McCann, solutions architect and livestream host, AWS.** Opened the expo-floor discussion and asked the panel to connect the launches to the Cox and Delta examples. [130:06]
-- **AM Grobelny, principal developer advocate, AWS GameDay.** Co-hosted the expo-floor discussion of Aurora branching, DuckDB and customer adoption. [130:06]
-- **Brooke (name unclear in transcript), senior developer advocate, AWS.** Joined the expo-floor panel and said her work spans agentic AI and automated reasoning. [130:06]
-- **Nick Walsh, principal technologist, AWS keynote team.** Explained why Aurora branching and native Aurora-to-S3 Tables replication matter for provisioning and ETL; did not announce a new release on the panel. [130:36]
-- **NTT DOCOMO.** Swami cited 80% faster 5G deployment with agents; he did not give the previous deployment duration or measurement period. [31:22]
-- **PGA Tour.** Swami cited up to 10 times faster writing of tournament coverage; he did not give the prior turnaround or measurement period. [31:22]
-- **UC San Diego Health.** Swami cited up to 630 staff hours saved per week from agents answering patient calls; he did not give the prior staffing baseline. [31:22]
-- **Amazon Stores.** Swami said an internal agent built for recurring jobs such as ticket triage and sprint recaps spread to more than 2,700 teams. [33:27]
-- **Rio Tinto.** Vasquez said it mapped its legacy supply-chain estate in weeks with agents, versus months for incomplete manual mapping, and now reuses the map in modernization work. [113:35]
-- **National Basketball Association.** Vasquez reported over 97% accuracy on shots after experts and AWS engineers applied basketball logic to live tracking data; she did not give a baseline. [114:38]
-- **Marsh.** Vasquez said it reached production on its first use case about two months after starting, with audit controls built in, and has extended the work itself. [115:41]
+- **Dr. Swami Sivasubramanian, VP of Agentic AI and Emerging Technologies, AWS.** Led the keynote, argued for data infrastructure designed around agents, announced the Aurora previews and Ops Agent, and presented the AWS Context comparison. [00:45]
+- **Andy Warfield, AWS analytics presenter and former UBC professor.** Covered catalog registration and system tables, the roughly 10× catalog throughput result reported by his team, DuckDB-powered Athena, and the design for Data Grants. His AWS title was not stated. [18:38]
+- **Hannes Mühleisen, co-founder of DuckDB Labs and creator of DuckDB.** Ran the live laptop demo: two seconds for an aggregation over roughly 3 billion rows in prepared Parquet, 13 seconds for the geographic join, and 0.03 seconds for a window query on the result. [30:55]
+- **Brittany Doncaster, Chief Architect, Delta Air Lines.** Described supervised agents, delegated identity, shared release gates, canary rollback, and Delta’s own gateway kill switch. She reported two months from plan to production for Delta’s first agent. [51:37]
+- **Francesca Vazquez, VP of Frontier AI Engineering and Services, AWS.** Presented field work with Rio Tinto, the NBA, and Marsh, then interviewed Cox Automotive’s Marianne Johnson. [82:18]
+- **Marianne Johnson, EVP and Chief Product Officer, Cox Automotive.** Reported engineering gains and company-wide workflow savings, explained why Cox paused its rollout, and distinguished production use of AWS Quick from exploration of AWS Context and DuckDB. [86:34]
+- **NTT DOCOMO.** Sivasubramanian cited 80% faster 5G deployment using agents; he did not specify a timeframe. [01:19]
+- **PGA Tour.** Sivasubramanian cited tournament coverage written up to 10× faster; he did not specify a timeframe. [01:53]
+- **UC San Diego Health.** Sivasubramanian cited up to 630 staff hours saved per week by using agents to answer patient calls. [01:53]
+- **Amazon Stores.** Sivasubramanian said an internal agent for ticket triage and sprint recaps was adopted by more than 2,700 teams across Amazon. [03:29]
+- **Rio Tinto.** Vazquez reported a completed mapping project that took weeks versus months for incomplete manual work. She did not say the underlying estate had been modernized. [83:20]
+- **National Basketball Association.** Vazquez reported over 97% accuracy on all shots using basketball logic and live tracking data. She did not establish whether this was a pilot or production metric. [84:25]
+- **Marsh.** Vazquez said its first use case reached production in about two months with audit controls built in from the start. [84:59]
 
 ## Announcements
 
 | Area / Product | Announcement | What it is | Status as stated | Why it matters and what to check |
 | --- | --- | --- | --- | --- |
-| Aurora PostgreSQL | Database branching [42:56] | Isolated production-data branches with dynamic masking and pull-request automation. | Preview | Useful for concurrent schema work. Check masking coverage, branch isolation and idle charges; pricing, regions and preview eligibility were not stated. |
-| Amazon Aurora | Data groups [45:07] | Thousands of groups can share a cluster, with separate keys and independent backup, restore and moves. | Preview | Compare density with your recovery and isolation requirements; pricing, regions and preview eligibility were not stated. |
-| Aurora PostgreSQL / S3 Tables | Native integration [47:14] | Continuously replicates selected data to Iceberg, queryable within minutes according to AWS. | Preview | Test lag and schema changes before retiring ETL; pricing, regions and preview eligibility were not stated. |
-| AWS catalog | Automatic asset registration [56:01] | Automatically registers 57 asset types across 16 services. | Not stated | Ask for the supported asset list and how discovery interacts with permissions; pricing and regional availability were not stated. |
-| AWS catalog | System tables [56:33] | More than 100 tables across 20 services publish metadata as Iceberg in the customer account. | Not stated | Check which services expose the operational history you need, and the retention and query costs; pricing and regions were not stated. |
-| DuckDB Labs | DuckDB Scales [71:16] | A distributed DuckDB version that executes queries across a shared fleet of native workers. | Not stated for standalone use | Check which SQL and connectors behave the same at laptop and fleet scale; standalone availability, pricing and regions were not stated. |
-| Amazon Athena | DuckDB-powered Athena [72:49] | New Athena version backed by DuckDB Scales. | Public preview as of the prior day; GA “early next year” | Replay both routine and scan-heavy queries; pricing, regions and an exact GA date were not stated. |
-| DuckDB Labs | DuckDB Scales open-source release [72:49] | DuckDB Labs plans to publish the code when the new Athena version reaches GA. | Planned for “early next year,” alongside Athena GA | Check the license, what parts of the fleet implementation are included, and whether it can be run independently. |
-| S3 / data permissions | Data grants [77:30] | Grants stay with the data; storage can deny a raw read and direct a client to a trusted engine for filtering. | Still in development | Review how trusted engines are chosen and audited before counting on portability; no service schedule, pricing or regions were stated. |
-| Data grants | Open-source policy language [81:07] | AWS plans to publish the policy language as a reference before gradually rolling grants into services. | Planned for “early next year” | Ask which engines will implement the reference and how conformance will be tested; no first service or exact date was stated. |
-| AWS Greenlight | Introduction into Delta’s build checks [86:22] | Delta said it was adding Greenlight alongside AI-as-judge evaluations for deterministic checks. | Not stated | This was a customer adoption statement, not a dated launch; ask which checks are supported. Pricing and regions were not stated. |
-| AWS Context | Shared business context layer [93:37] | A graph, retriever and approval workflow for definitions and sources, with source access checks and answer replay. | Not stated | Test conflicting definitions, permission changes and reviewer workload; general availability and regions were not stated. |
-| AWS Quick | Quick for Industries [105:43] | Industry expert packages start with life sciences and connect to more than 500 AWS Registry of Open Data datasets. | “This week”; no formal release status stated | Compare the supplied definitions and datasets with the ones your teams actually use; pricing, eligibility and regions were not stated. |
-| AWS Quick | Quick Docs [107:17] | Context-linked documents in Quick. | Preview sign-up open to Quick administrators; availability starting in December | Check which sources are supported and whether sign-up guarantees access; pricing and regions were not stated. |
-| AWS Quick | Quick Sheets [107:49] | Context-connected spreadsheets; the demo pulled from Redshift, email and Slack. | To follow in early 2027 | Test refresh timing and who can read synchronized data; release type, exact date, pricing and regions were not stated. |
-| AWS Quick | Quick Slides [107:49] | Slides join Quick’s productivity apps. | To follow in early 2027 | Ask which Context and refresh features carry over from Docs and Sheets; release type, pricing and regions were not stated. |
-| AWS operations | AWS Ops Agent [110:56] | Successor to DevOps Agent, with pre-production change review, fixes users can approve and shared context across specialists. | Generally available | Check the DevOps Agent transition, integrations and approval boundaries; pricing and regions were not stated. |
-| AWS Context | Free graph creation and storage [111:58] | Graph creation and storage are free across supported AWS databases and analytics services. | “Free to create and store”; no rollout date stated | Confirm the supported sources and what retrieval, connector activity and source queries cost; regions were not stated. |
+| Aurora PostgreSQL | Database Branching [13:12] | Isolated branches of production data and schema with inherited settings, dynamic masking, and compute that scales with test activity. | Preview | Useful for pull-request tests against realistic data. Check masking coverage, branch cleanup, and idle billing. Pricing, regions, and eligibility were not mentioned. |
+| Amazon Aurora | Data Groups [15:19] | Thousands of groups can share a cluster, with separate keys, backup and restore, and group moves AWS says typically take seconds. | Preview | Could avoid one cluster per small app. Ask about noisy neighbors, quotas, move downtime, and supported configurations. Pricing and regions were not mentioned. |
+| Aurora PostgreSQL / S3 Tables | Aurora PostgreSQL integration with S3 Tables [17:01] | Continuous replication of selected Aurora data to Iceberg tables, queryable within minutes according to AWS. | Preview | Test lag, schema changes, and deletes before retiring existing pipelines. Pricing, regions, and supported versions were not mentioned. |
+| AWS catalog | Automatic asset registration expansion [26:08] | AWS reported automatic registration for 57 asset types across 16 services. | Work reported over the past year; no formal release status stated | Check whether it covers your asset types and account boundaries. The full list, regions, and pricing were not mentioned. |
+| AWS analytics metadata | System tables expansion [26:39] | More than 100 operational metadata tables across 20 services, exposed as Iceberg tables in customer accounts. | Extended “this year”; no formal release status stated | Useful for joining query history and storage inventory. Check service coverage, retention, refresh lag, and cost; regions and pricing were not mentioned. |
+| DuckDB Labs | DuckDB Scales [41:01] | Distributed DuckDB with native workers and elastic task scheduling. | Open-source code release planned alongside Athena GA “early next year” | If you want to run it outside Athena, check which components and deployment tooling will be released. Licensing and standalone pricing were not discussed. |
+| Amazon Athena | DuckDB-powered Athena [42:35] | A new Athena version using DuckDB Scales for distributed execution. | Available in public preview as of the previous day; GA planned “early next year” | Compare SQL compatibility, concurrency, and cost on existing workloads before migrating. Pricing and regions were not mentioned. |
+| S3 / data access | Data Grants [47:18] | Policy at the data controls direct reads; a trusted engine can enforce finer filters when storage denies direct access. | Still in development | Promising if different engines must honor one policy. Ask how trusted engines are verified and how revocation works. No service release date, pricing, or regions were given. |
+| Data Grants | Open-source policy language reference [50:30] | AWS plans to publish a reference language before gradually adding grants to services. | Planned “early next year” | Check which semantics will be portable and which services will implement them first. Rollout timing and coverage were not specified. |
+| AWS Context | AWS Context [62:54] | A graph and retriever for business definitions, cross-source queries, citations, approvals, and source-level access checks. | Not stated | Trial it on conflicting definitions and restricted data. Overall availability, regions, and pricing beyond the graph offer were not stated. |
+| AWS Quick | Quick for Industries [74:48] | Industry expert packages starting with life sciences, which connects to more than 500 datasets in the AWS open-data registry. | Added “this week”; no formal release status stated | Check which sources and partner capabilities are included versus separately licensed. Pricing, regions, and other industry schedules were not mentioned. |
+| AWS Quick | Quick Docs [76:55] | Documents in Quick that draw on AWS Context. | Quick administrators can sign up for preview access “today,” with availability “starting in December” | Check eligibility, admin controls, and when enrolled users actually get access. Pricing and regions were not mentioned. |
+| AWS Quick | Quick Sheets [76:55] | Context-connected sheets; the demo used email, Slack, and Redshift. | “Will follow in early 2027” | Test provenance, edit approval, and what happens when sources conflict. AWS did not specify preview versus GA, pricing, or regions. |
+| AWS Quick | Quick Slides [76:55] | Slides in Quick; Sivasubramanian described Quick generating a research slide from an internal Slack discussion. | “Will follow in early 2027” | Ask whether proactive slide creation is included at release and how sharing follows source permissions. Preview versus GA, pricing, and regions were not stated. |
+| AWS operations | AWS Ops Agent [80:39] | Successor to DevOps Agent, with pre-production change review, shared tool connections, and fixes users can approve. | Now generally available | Check the migration path, approval boundaries, connector permissions, and audit logs. Pricing and regions were not mentioned. |
+| AWS Ops Agent | AI workload specialist [80:39] | Domain expertise for AI workloads in Ops Agent. | No separate status stated; Ops Agent is generally available | Verify which AI services and diagnostics are supported. Specialist pricing and regions were not stated. |
+| AWS Ops Agent | Architecture specialist [80:39] | Architecture expertise in Ops Agent. | No separate status stated; Ops Agent is generally available | Ask which checks it runs and whether it can apply changes. Specialist pricing and regions were not stated. |
+| AWS Ops Agent | Networking specialist [80:39] | Networking expertise sharing Ops Agent’s context and connected tools. | In preview | Check supported network services and whether the agent can write or only recommend. Preview eligibility, pricing, and regions were not stated. |
+| AWS Ops Agent | FinOps specialist [80:39] | Cost-management expertise sharing Ops Agent’s context and connected tools. | In preview | Check billing data access, supported recommendations, and approval controls. Preview eligibility, pricing, and regions were not stated. |
+| AWS Context | Free graph creation and storage [81:09] | AWS said graph creation and storage are free across supported AWS databases and analytics services. | AWS said it is “making it free”; no start date stated | Price retrieval, connectors, and source queries separately before budgeting. The supported-service list and regions were not stated. |
 
 *Status is as stated in the video and has not been checked against published release notes.*
 
 ## What Was Missing or Unclear
 
-- The supplied transcript starts at [30:50] and ends at [135:27], although the listed video runtime is 104m 46s. The recap uses the supplied markers; there is no transcript for any material before the opening marker.
-- The Aurora previews did not come with regional lists or prices. For the S3 Tables integration, AWS said data would be ready within minutes but did not specify a lag guarantee or how replication handles deletes and schema changes.
-- The DuckDB numbers came from one live run on one MacBook. The year’s data had already been converted to Parquet, and the transcript did not give cache conditions, hardware specifications or end-to-end conversion time for the year.
-- The Context comparison was one invoice question. AWS did not show results over a suite of tasks, what happens when definitions conflict across teams by design, or the cost of keeping the graph current.
-- The Context graph pricing statement covered creation and storage, not a full workload bill. The supported-service list, retrieval charges and regional availability were not given.
-- Cox’s 40% speed gain and nearly 50% quality gain, and the NBA’s over 97% accuracy, came without metric definitions or evaluation periods. They’re useful leads for follow-up, not planning baselines.
+- **Context’s overall release and costs.** The free offer covered graph creation and storage, but the keynote did not establish the service’s release status, supported regions, or what customers pay for retrieval, external connectors, and underlying queries.
+- **Context’s evidence was one staged comparison.** The nine-versus-eight invoice result did not test multiple definitions that are legitimately valid for different teams, changes in source permissions, or the behavior when no authoritative rule exists.
+- **Aurora’s “both directions” wording was unexplained.** The keynote described selected Aurora data replicating to Iceberg in minutes, but did not show reverse writes, a freshness target, or how schema changes and deletes are handled.
+- **DuckDB’s timings were live demo results, not a benchmark.** The full-year Parquet conversion happened beforehand. The transcript did not give the MacBook configuration, cache state, or repeat-run variance. The catalog’s roughly 10× throughput claim likewise had no absolute TPS or workload profile.
+- **Data Grants still needs enforcement details.** The one-column example explained denial and routing, but not how external engines are verified, how revocation propagates, or how derived results are governed.
+- **Customer metrics used different or unstated baselines.** Cox did not define its near-50% quality gain or 25× assistant speed result; the NBA’s 97% accuracy lacked a scoring definition; and the under-40-minute recovery example did not include a starting point or recovery scope.
 
 ## Key Takeaways
 
-- **Test Aurora branching on a real schema pull request.** Verify which fields are masked and which network settings are inherited, then measure setup and teardown time against your copy-and-restore process.
-- **Use data groups only after testing tenant-level operations.** Restore one group, rotate its key and move it under load before assuming thousands of groups can safely share a cluster.
-- **Split analytics tests by workload size.** Benchmark the same Parquet work locally and in the Athena public preview; use your own queue and bytes scanned, not the keynote’s 95% claim, to decide where distributed execution pays off.
-- **Try system tables on a decision you already need to make.** The 90-day inactivity query is a useful starting point, but verify history coverage before using it to delete or tier data.
-- **Borrow Delta’s stop path now.** Define who an agent acts for, how to replay a session and how to block one tool or agent at the gateway before letting it change a booking, record or production system.
-- **Give a Context pilot an intentionally conflicting rule.** Start with a ticket and a policy page that disagree, as in the five-day versus 14-day invoice demo. Score answers, citations, permissions, tool calls and review effort.
-- **Treat free graph storage as one line item.** Model retrieval, source-query and any connector or third-party charges separately before making Context part of every agent request.
-- **Follow Rio Tinto’s order for modernization.** Use agents to map dependencies and hidden rules before granting write access to a legacy estate; validate that map with system owners before using it to guide a migration.
+- **Choose a Context pilot where the agent can find the right data and still get the answer wrong.** Use conflicting rules like the five-day cutoff and 14-day retry window. Score answer correctness, cited evidence, permission handling, tool calls, and token cost against your current setup.
+- **Test Aurora branches in pull-request CI before treating them as a test-data replacement.** Verify masking on fields and joins agents actually use, and make sure canceled or abandoned runs clean up their branches.
+- **Treat Data Groups and S3 replication as separate decisions.** Independent keys and restores address isolation and lifecycle; Iceberg replication addresses analytical access. Test for noisy neighbors in one case and acceptable lag in the other.
+- **Profile queries by bytes, not just count.** Warfield’s under-5% tail may dominate spend even if most queries fit on a laptop or one worker. Compare local DuckDB and Athena with your own Parquet, joins, concurrency, and biggest scans.
+- **Use system tables for a bounded first project.** Join query history and storage inventory to identify unused datasets, as in Warfield’s 90-day example. Validate coverage and ownership before anyone deletes data.
+- **Copy Delta’s release controls before removing supervision.** Preserve the human’s identity across tools, trace and replay sessions, evaluate canaries, and rehearse a gateway-level stop. Delta built its own kill switch; don’t assume the platform ships one.
+- **Map a legacy system before allowing agents to change it.** Use Rio Tinto’s sequence: inventory dependencies and hidden rules first, have system owners validate the map, and make it reusable across modernization projects.
+- **Separate available products, pilots, and goals in the rollout plan.** Ops Agent is GA, but networking and FinOps are in preview; Data Grants is still in development; and Cox’s 20× ambition is not the reported 40% engineering speed gain.
 
 ## Questions to Follow Up
 
-1. For Aurora branching, which roles can bypass dynamic masking, what state is inherited from production, and what is billed when a branch sits idle?
-2. For Aurora-to-S3 Tables replication, how are deletes, schema changes, backfills and replication interruptions handled, and how can operators measure lag?
-3. What SQL, connector, security and cost differences should an Athena team expect between the current engine and the DuckDB-powered public preview?
-4. For data grants, how will S3 and a trusted external engine prove that the right filter was applied and record that proof for audit?
-5. For AWS Context, what happens when finance and sales intentionally use different definitions of “active,” how quickly do source permission changes take effect, and what is charged outside graph creation and storage?
-6. Which Ops Agent actions always require approval, and what carries over for a team already running DevOps Agent in production?
+- **For AWS Context:** How are conflicting finance and sales definitions scoped and versioned, what happens when a source permission is revoked, and which parts of retrieval or connector usage are billed?
+- **For the Aurora team:** Which versions and regions support the three previews, and what are the documented limits for branch masking, data-group moves, and Iceberg replication lag?
+- **For Athena and DuckDB Labs:** Which SQL features, connectors, and workload controls differ from existing Athena, and which distributed components will become open source at GA?
+- **For the Data Grants team:** How does S3 verify an external engine is still trusted, and what happens to cached or derived data after a column-level grant is revoked?
+- **For the Ops Agent team:** Which actions can the GA agent take without approval, how are DevOps Agent connections migrated, and can specialist permissions be isolated or revoked individually?
+- **For your platform team:** Can you trace a production write to the requesting person, replay it, and stop just the responsible tool or agent within seconds, as Delta described?
 
 ## Notable Quotes
 
-- “Agents always do what people do. Except one big difference. They do it at machine speed.” Swami Sivasubramanian [36:38]
-- “Everything in the catalog, we believe, should be available to you without the catalog.” Andy Warfield [59:41]
-- “The checklist is how we go fast.” Britney Doncaster [82:46]
-- “We designed how to stop an agent before we ever let one start.” Britney Doncaster [87:55]
-- “Agents don’t fail for lack of data. They fail for lack of meaning.” Swami Sivasubramanian [93:07]
-- “The lesson, define right with the people who already do the work before you build for speed.” Franchesca Vasquez [115:10]
+- “If your data infrastructure can't keep up, it becomes the bottleneck for everything you build with agents.” Swami Sivasubramanian [06:40]
+- “Everything in the catalog, we believe, should be available to you without the catalog.” Andy Warfield [29:49]
+- “We designed how to stop an agent before we ever let one start.” Brittany Doncaster [57:31]
+- “Context is now a fundamental building block of your stack.” Swami Sivasubramanian [61:49]
+- “If your agent has to pass an audit, build the audit into it on day one.” Francesca Vazquez [85:31]
 
 ---
 
@@ -202,261 +205,267 @@ In the AWS re:Invent 2026 Data & AI keynote, Swami Sivasubramanian, Andy Warfiel
 
 **MIKE:** Welcome to Episode 23 of SlackCasts by PodSlacker — where AI does the watching so you can do the listening. If you want a richer experience with today's episode, visit PodSlacker dot com slash SlackCasts — you'll find a written summary, key frame moments from the video, and an interactive AI chat to explore the topic as deep as you like. Now let's get into it.
 
-**MIKE:** At the AWS re:Invent twenty twenty-six Data and AI keynote, Swami Sivasubramanian led with databases, Andy Warfield took analytics, and Franchesca Vasquez brought in customer stories. Their argument was that a better model won't rescue an agent whose data breaks the demo or whose identity breaks the security review.
+**JORDAN:** The question I brought to the re:Invent Data and AI keynote was whether AWS could explain why an agent works onstage but fails in production. Did Swami Sivasubramanian have an answer beyond swapping out the model or the harness?
 
-**JORDAN:** That distinction matters if your team can already get an agent to answer questions. Getting it to change a Delta booking under the requesting employee's authority is a different test from getting the wording right in a demo.
+**MIKE:** Sivasubramanian, AWS’s vice president of Agentic AI and Emerging Technologies, made the case that it’s a data infrastructure problem. He organized the keynote around databases, analytics, and business context, with Andy Warfield and DuckDB creator Hannes Mühleisen taking the analytics segment.
 
-**MIKE:** The biggest proposal was AWS Context, a shared layer for business definitions, source selection, and access checks. The pitch was that you shouldn't have to teach every agent, in a separate prompt, which overdue rule the billing team actually uses.
+**JORDAN:** Of those three layers, business context is the one I’d put under the most pressure. You can find the right customer table and still get the answer wrong because you used the wrong definition of active.
 
-**JORDAN:** That's the proposal I'd test, but Delta's gateway is the piece I'd borrow first. AWS Context got one side-by-side invoice demo, while Delta described controls it uses to run supervised agents in production.
+**MIKE:** That’s the problem AWS Context is meant to solve, and it was the most consequential proposal of the keynote. Delta’s Brittany Doncaster and Cox Automotive’s Marianne Johnson gave the production perspective, while AWS’s Francesca Vazquez brought examples from field engineering.
 
-**MIKE:** Swami opened with three customer figures. He said NTT DOCOMO deployed five G networks eighty percent faster, the PGA Tour wrote tournament coverage up to ten times faster, and UC San Diego Health saved up to six hundred thirty staff hours a week by using agents to answer patient calls.
+**JORDAN:** My test for AWS Context is whether two teams can keep their own valid definitions, get answers with citations, and not inherit each other’s permissions. An invoice demo can show why that matters without proving it works across an enterprise.
 
-**JORDAN:** He also said those outcomes weren't typical. Without the old deployment cycle at NTT DOCOMO, the coverage turnaround at the PGA Tour, or the staffing baseline at UC San Diego Health, I wouldn't put any of those figures in a forecast.
+**MIKE:** Sivasubramanian opened with a Gartner survey of more than two thousand CIOs and executives. He said organizations had roughly quadrupled their AI use cases without moving success rates, and he pointed to demos that broke on real data and deployments that stalled in security review.
 
-**MIKE:** His counterweight was a Gartner survey of more than two thousand CIOs and executives. As he told it, their companies had roughly quadrupled their AI use cases without moving the success rate.
+**JORDAN:** That’s a useful distinction: failing on real data and failing security review are different problems. The Gartner result as presented doesn’t tell us how much either one contributed, or which projects the survey counted as successes.
 
-**JORDAN:** That's the tension I'd take back to a portfolio review. If real data breaks one demo and an unsettled trust model stalls another in security review, adding more use cases doesn't address either bottleneck.
+**MIKE:** He put three better outcomes beside that survey and called them atypical. He said NTT DOCOMO deploys five G networks eighty percent faster with agents, the PGA Tour writes tournament coverage up to ten times faster, and UC San Diego Health saves up to six hundred thirty staff hours a week by using agents to answer patient calls.
 
-**MIKE:** Amazon's own example started with one Stores team building an agent to triage tickets and post morning sprint recaps. Swami said more than twenty-seven hundred teams adopted it. Separately, he said users delegated more than a hundred forty million tasks to AWS Quick in twenty twenty-six and that Kiro had handled nearly eight billion model requests.
+**JORDAN:** Those were presented as customer use, not stage demos, but he didn’t spell out rollout scope or a measurement period. And the PGA Tour’s up to ten times faster is a ceiling, not a typical turnaround.
 
-**JORDAN:** The Stores example tells me which recurring jobs people found worth handing off. The Quick task count and the Kiro request count tell me about volume, not whether the results were accepted or whether the work would have taken longer without the agent.
+**MIKE:** Inside Amazon Stores, one team built an agent for recurring work like ticket triage and morning sprint recaps. Sivasubramanian said more than twenty-seven hundred teams across Amazon started adopting it.
 
-**MIKE:** Swami went back to a two thousand nine strategy memo that questioned why cloud databases should inherit single-server assumptions. DynamoDB was the first project out of that memo, he said, and it now scales up to a billion requests per second. He used that precedent to set up databases, analytics, and context as the three things AWS wants to rethink for agents.
+**JORDAN:** That’s an internal adoption story, not a pilot on a slide. It tells me triage and recaps repeat across teams, but it doesn’t tell me how much work those teams handed off or still had to check.
 
-**JORDAN:** The precedent for questioning the architecture is useful. The billion-request DynamoDB figure isn't evidence that the three Aurora features he presented are ready for the same kind of workload.
+**MIKE:** He also said users delegated more than a hundred forty million tasks to AWS Quick in twenty twenty-six, and Kiro handled nearly eight billion model requests. For AWS Transform, the modernization service, he claimed the equivalent of one thousand six hundred seventy-four years saved without explaining the calculation.
 
-**MIKE:** The first of those was database branching for Amazon Aurora PostgreSQL, in preview. Swami said one of his teams averages about a hundred twelve commits an hour, and that an agent testing a schema change could get an isolated branch of current production data and schema instead of waiting on a copy-and-restore ticket.
+**JORDAN:** A Kiro model request, a delegated Quick task, and a year supposedly saved by Transform are three different units. The first two tell you about activity, and I wouldn’t put the third into a business case without seeing the math.
 
-**JORDAN:** I'd try it on a schema pull request that already gives your team trouble. If two branches can test incompatible migrations independently, that's a clearer win than making a clean test database a little faster to provision.
+**MIKE:** For the database section, Sivasubramanian went back to a two thousand nine six-pager he wrote with Raju Gulabani and colleagues that informed DynamoDB, Amazon Aurora, and Amazon ElastiCache. Then he pointed to a team of his averaging about a hundred twelve commits an hour and asked how that team was supposed to wait for a DBA to copy and scrub a database.
 
-**MIKE:** The branching workflow linked a pull request to a database branch through GitHub Actions or AWS CodePipeline. AWS said the branch inherits parent cluster and network settings, applies dynamic data masking without moving the data, scales compute down when idle, and can be deleted when the work ends.
+**JORDAN:** A hundred twelve commits an hour doesn’t mean a hundred twelve databases an hour. But for the changes that do need realistic schema and data, a manual copy-and-scrub queue can set the pace for the whole test cycle.
 
-**JORDAN:** Scaling down isn't the same as costing nothing. I'd check which roles can bypass masking, which network and cluster settings actually carry over, and what happens to the branch if the normal pull-request cleanup doesn't run.
+**MIKE:** Database Branching for Aurora PostgreSQL was announced in preview. AWS says each agent can get an isolated branch of current production data and schema, inherit cluster and network settings, apply dynamic masking without moving the data, and scale compute with test activity.
 
-**MIKE:** The second preview was data groups for Amazon Aurora. Swami said one cluster can hold thousands of groups, each with a separate encryption key and independent backup and restore. He said a group that outgrows the shared cluster can typically move to another cluster in seconds.
+**JORDAN:** Inherited network settings aren’t evidence that masking covers every query a test might run. I’d check sensitive fields in joins and derived outputs, and I’d ask what that scaled-down compute costs when a branch sits idle.
 
-**JORDAN:** I'd make the test about tenant operations, not the number of groups on a slide. Restore one group without disturbing a neighbor, rotate its key, and move it while both groups are serving traffic before you count on that density.
+**MIKE:** The workflow he described ties branch creation and deletion to pull requests through GitHub Actions or AWS CodePipeline. Open a pull request and test with its own database branch, then delete the branch when the work is done.
 
-**MIKE:** The third preview was the Amazon Aurora PostgreSQL integration with Amazon S3 Tables. It continuously replicates selected data into Apache Iceberg tables. AWS said Athena, Amazon EMR, Amazon Redshift, or another compatible engine could query it within minutes without a separate pipeline for that feed.
+**JORDAN:** The happy path is merge and delete. I’d use that preview to test a canceled job, an abandoned pull request, and a failed cleanup, because those are the branches that could be left holding realistic data.
 
-**JORDAN:** The part I'd underline is selected data. Replacing a feed into Iceberg can be valuable, but I'd want operators to measure lag and see what happens to deletes, schema changes, and backfills before turning off the old pipeline.
+**MIKE:** Data Groups for Amazon Aurora is a separate preview. AWS says one cluster can hold thousands of groups, each with its own encryption key and independent backup and restore, and a group can typically move to another cluster in seconds.
 
-**MIKE:** Swami described all three as ways to remove tickets from the development loop. But branching, data groups, and the S3 Tables integration were all previews, and the keynote gave no price, regional list, or preview eligibility for any of them.
+**JORDAN:** Separate keys and restores solve lifecycle problems, not necessarily noisy neighbors. For that seconds claim, I’d ask how much of the move interrupts traffic, which configurations support it, and where the quotas bite.
 
-**JORDAN:** I'd put them on different scorecards. Branching has to beat copy and restore on setup and teardown, data groups have to pass recovery and isolation tests, and the S3 Tables feed has to survive falling behind and catching up.
+**MIKE:** The third preview was Aurora PostgreSQL integration with Amazon S3 Tables. AWS says it continuously replicates selected Aurora data to Apache Iceberg, where Amazon Athena, Amazon EMR, Amazon Redshift, or another compatible engine can query it within minutes.
 
-**MIKE:** Warfield shifted to what agents can discover before they run a query. He said AWS had worked across sixteen services over the past year to register fifty-seven types of data assets automatically, rather than waiting for someone to add them to the catalog. He didn't give a release status for that work.
+**JORDAN:** Sivasubramanian said connected in both directions, but the mechanism he described only went from Aurora to S3 Tables. I wouldn’t retire a pipeline until I’d tested lag, schema changes, and deletes, and I wouldn’t infer a reverse write path.
 
-**JORDAN:** I'd ask for the list of fifty-seven types and compare it with the estate your agents actually touch. I also want to know what an agent can see in discovery when the person behind it can't read the underlying asset.
+**MIKE:** Warfield picked up with discovery, comparing the catalog’s role to DNS. He said AWS had worked across sixteen services over the past year to register fifty-seven kinds of assets automatically, so new assets show up without someone entering them by hand. He didn’t give the expansion a formal release label.
 
-**MIKE:** Warfield said AWS extended the S3 Metadata pattern to more than a hundred system tables across twenty services, publishing open Iceberg metadata in the customer's account. In his example, a ninety-day inactivity query joined the catalog, query histories from Athena, Redshift, and EMR, and S3 inventory. It surfaced about a petabyte in tables nobody had queried since August.
+**JORDAN:** Fifty-seven types is not the same as coverage of your estate. I’d create a representative asset in another account and check what a user can discover, as distinct from what that user can read.
 
-**JORDAN:** That's a useful candidate list for a storage review, not a deletion list. If the system tables miss a query engine or don't retain enough history, ninety days of apparent inactivity might just be ninety days of incomplete evidence.
+**MIKE:** Warfield said AWS also extended the Amazon S3 Metadata pattern this year to more than a hundred system tables across twenty services, again without a formal release label. The operational metadata lands as open Iceberg tables in the customer’s account.
 
-**MIKE:** Warfield also said AWS moved catalog state to snapshots in S3 with a write-ahead log and saw about ten times its old transaction throughput. The other point, in his words, was, “Everything in the catalog, we believe, should be available to you without the catalog.”
+**JORDAN:** That’s useful because the system tables can be joined to other metadata instead of inspected service by service. But before calling the resulting picture complete, I’d check the tables’ retention and refresh lag.
 
-**JORDAN:** I'd separate those claims. The tenfold gain was an internal result without a workload breakdown, but whether you can read and use the Iceberg metadata independently is something you can check for yourself.
+**MIKE:** His example asked which tables hadn’t been queried in more than ninety days and how much storage they used. It joined the catalog’s table list to query histories from Athena, Redshift, and EMR and to S3 inventory, finding about a petabyte nobody had queried since August.
 
-**MIKE:** Hannes Mühleisen, who created DuckDB and co-founded DuckDB Labs, made the case for doing more analytics on one machine. He contrasted PostgreSQL's tuple-at-a-time execution with DuckDB's parallel, cache-sized batches and pipelined reads. He put CPU utilization at five to ten percent on one side and near a hundred percent on the other, without giving benchmark conditions.
+**JORDAN:** I’d use the petabyte example to generate a review queue, not a delete list. No query in those three histories doesn’t mean no consumer, and I’d want an owner to validate each candidate.
 
-**JORDAN:** The execution mechanisms explain what he wanted the demo to show. The utilization percentages don't establish a general comparison with PostgreSQL, and a busy CPU isn't itself a measure of how quickly the query finishes.
+**MIKE:** AWS also rebuilt the catalog core around snapshots and a low-latency write-ahead log, drawing on patterns Warfield sees at WarpStream, turbopuffer, SlateDB, and Supabase. His team reported about ten times the transactions per second, and he said the metadata should be usable without the AWS catalog.
 
-**MIKE:** He had about three hundred gigabytes of vessel tracking data in three hundred sixty-five daily CSV files. He pointed DuckDB at one file without setting the CSV dialect, inspected the inferred schema, and ran a count that came back at about nine million rows for that day.
+**JORDAN:** I’d evaluate those two claims separately. Reading the Iceberg metadata without the catalog is something I can try directly, whereas ten times the throughput tells me very little without absolute transaction rates and the workload mix.
 
-**JORDAN:** I'd keep that schema inspection in the workflow. A clean inference on one CSV gets you started, but with three hundred sixty-five files I'd check whether the inferred types and null handling stay consistent across the year.
+**MIKE:** To show what one machine could do with that data, Warfield brought out Hannes Mühleisen, co-founder of DuckDB Labs and creator of DuckDB. Mühleisen contrasted PostgreSQL’s tuple-at-a-time execution with DuckDB’s cache-sized batches, pipelined reads, and parallel execution.
 
-**MIKE:** He used DuckDB's summarize command for minimums, maximums, quantiles, and null percentages in one pass. Then he grouped the day's records by vessel name and found that the most common name was null. When the same aggregation over a month of CSVs took longer than he wanted to wait, he converted the month to Parquet and reran it.
+**JORDAN:** He characterized PostgreSQL-style execution as often getting five to ten percent CPU utilization and said DuckDB can get close to a hundred percent. That was an explanation of the design, not a controlled comparison, and utilization alone isn’t a latency result.
 
-**JORDAN:** The null result is a good reason to profile before you interpret the ranking. And the switch to Parquet was the turning point: he was trading up-front conversion work for a faster format on repeat queries, not claiming the raw CSVs were just as quick.
+**MIKE:** The live dataset was about three hundred gigabytes across three hundred sixty-five daily ship-tracking CSV files. He pointed DuckDB at one file without manually setting the CSV dialect, showed the inferred schema, and got about nine million rows from a count.
 
-**MIKE:** For the full year, he used Parquet he'd prepared ahead of time. The live string aggregation over about three billion rows took two seconds on his MacBook, he reported.
+**JORDAN:** That first step shows how quickly he could inspect an unfamiliar file. I’d still check the inferred types across all three hundred sixty-five days before trusting the yearly output.
 
-**JORDAN:** So the headline is two seconds for that aggregation on prepared Parquet. It doesn't include a year's conversion time, and we didn't get the MacBook specs or the cache conditions.
+**MIKE:** He used DuckDB’s summary command to get minima, maxima, quantiles, and null percentages in one pass. Then he grouped the one-day file by vessel name, and the most frequent name was null.
 
-**MIKE:** His second big query joined those roughly three billion vessel records to bounding boxes for United States ports. He filtered for moving vessels that met a length condition, then counted distinct ships by port and day. The terminal initially estimated two and a half minutes, but he reported a finish in thirteen seconds.
+**JORDAN:** Null winning that group-by was worth keeping in the demo. If I asked an agent for the most common vessel name, I’d want it to distinguish missing data from an actual name rather than just read back the top row.
 
-**JORDAN:** That tells me more than the string aggregation because he introduced a join, a filter, and a distinct count. I'd still test a representative join of my own and log the file layout and cache state rather than treating thirteen seconds as a planning number.
+**MIKE:** Mühleisen started the same query on a month of CSVs, then switched to converting that month to Parquet live. The full year was already converted, and the string-column aggregation over about three billion rows took two seconds on his MacBook.
 
-**MIKE:** Then he ran a window function over the port-by-day result and got a day-over-day comparison in a reported three hundredths of a second. It surfaced a drop in New York ship movements that he attributed to a blizzard. In a separate demo, he showed an interactive site he said Claude made in one prompt from the year's data to find the fastest sustained boat trips in United States waters.
+**JORDAN:** Two seconds was a query over prepared Parquet, not three hundred gigabytes of CSV ingested and analyzed in two seconds. We didn’t get the MacBook configuration, cache state, or repeated timings.
 
-**JORDAN:** The window timing was on the already summarized table, not on three billion raw records. And the Claude site showed a way to explore the dataset, but not how he validated the rankings or defined sustained speed.
+**MIKE:** Next he joined the tracking data to bounding boxes for United States ports. He filtered by movement and vessel length and counted distinct ships by port and day, finishing in thirteen seconds after an initial estimate of two and a half minutes.
 
-**MIKE:** Warfield said more than ninety-five percent of queries can run on one host, but the remainder account for most bytes processed in services such as Amazon Athena. DuckDB Scales puts native DuckDB workers behind distributed task scheduling, on a shared fleet that can add workers for a wide scan and release capacity as the query contracts.
+**JORDAN:** That was a more involved query than the vessel-name aggregation. I’d still want to see how sensitive those thirteen seconds are to the selectivity of the movement filter and the geometry of the port boxes.
 
-**JORDAN:** That argues for two test suites. Run the routine queries that might be cheaper to leave local, then run the scan-heavy tail where the shared fleet might actually earn its keep.
+**MIKE:** Once the port-by-day table existed, he ran a window query comparing one day with the next in zero point zero three seconds. He pointed out a dip in New York and attributed it to a blizzard.
 
-**MIKE:** DuckDB-powered Athena had entered public preview the day before the keynote. Warfield said he expected general availability early the following year. His pitch was that the DuckDB analytics code you write in a notebook or application could run in Athena without a rewrite.
+**JORDAN:** That timing belongs to the much smaller result table, not another pass over three billion tracking rows. And the New York dip is something the query surfaced, not evidence by itself that the blizzard caused it.
 
-**JORDAN:** I'd take the same Parquet workload into that public preview, but test more than whether the SQL parses. I'd compare connectors, security behavior, queue time, bytes scanned, and cost with the Athena engine the team already uses.
+**MIKE:** Mühleisen finished with an interactive site made from one request to Claude using DuckDB and the full year of data. He asked for fast, sustained boat trips in United States waters and showed the resulting site, not an evaluation of the agent.
 
-**MIKE:** DuckDB Labs plans to release the DuckDB Scales code as open source alongside Athena general availability, also described as early the following year. Warfield didn't state a standalone release status for DuckDB Scales or spell out what's included in the source release.
+**JORDAN:** So we saw what an analyst did live in DuckDB and what Claude produced in one example. I’d want labeled trips before I treated that site as evidence that the agent consistently interpreted fast and sustained correctly.
 
-**JORDAN:** That's a separate milestone from the public preview. Until DuckDB Labs publishes the license and code, I wouldn't assume the full fleet implementation can run independently.
+**MIKE:** Warfield’s argument for distributed execution was that more than ninety-five percent of queries can run on one host. According to him, the remaining less than five percent account for most of the bytes processed in services such as Athena.
 
-**MIKE:** Warfield's next proposal was data grants, also called data permissions, and he said they're still in development. In the design he showed, a grant stays with a Parquet file in Amazon S3 rather than living in DuckDB. If someone is allowed to read the full object, S3 serves it directly and DuckDB processes it locally.
+**JORDAN:** That’s why I’d profile by bytes as well as query count. A workload can look laptop-sized by the number of queries and still be dominated by a handful of big scans.
 
-**JORDAN:** That separates the place where you store the policy from the engine you happen to use. The harder case is a one-column grant, where handing back the raw Parquet file would expose more than the policy allows.
+**MIKE:** DuckDB Scales, announced the previous day, is the distributed version. Warfield described Spark-like task scheduling with native DuckDB workers on a shared fleet, so a query can fan out for a scan and give capacity back when it contracts.
 
-**MIKE:** For that one-column grant, the proposed S3 behavior is to refuse the raw read and return a list of trusted engines. DuckDB routes the query to Athena in the example, and Athena reads the file and returns only the allowed column. Warfield said the filter could instead run as customer code in AWS Lambda or in a trusted external engine.
+**JORDAN:** That design lets you avoid sizing a dedicated cluster for the biggest scan, at least in principle. The fleet’s ability to fan out doesn’t tell us what happens to latency or cost under contention.
 
-**JORDAN:** S3 refusing the direct read is only half the enforcement story. I'd want an auditor to be able to tell which engine handled the request, which policy version it used, and how it proved it applied the right filter.
+**MIKE:** DuckDB-powered Amazon Athena had been available in public preview since the previous day. General availability was planned for early next year, and DuckDB Labs plans to release the DuckDB Scales code into open source at the same time.
 
-**MIKE:** AWS plans to open-source the grants policy language as a reference early the following year, then roll grants into its services gradually. Warfield didn't name a first service or give a rollout date.
+**JORDAN:** I’d use the public preview to run the same Parquet workload locally and in Athena, with joins, concurrent users, and the biggest scans represented. Same engine is the pitch, but I’d check SQL compatibility, workload controls, and which deployment components actually come with the open-source release.
 
-**JORDAN:** A reference policy language doesn't give you portable enforcement by itself. I'd ask which engines will implement it and how AWS plans to test whether they interpret the same grant the same way.
+**MIKE:** Warfield then turned to Data Grants, which he said is still in development. His example starts in DuckDB, but the grant lives at the data in Amazon S3, and a whole-object grant lets S3 serve the Parquet file directly.
 
-**MIKE:** Delta chief architect Britney Doncaster started with the captain's fifteen preflight checklists, a ritual she said Delta repeats about five thousand times a day. Delta calls its equivalent platform Agentic Foundations. The first check is data readiness, including the semantic layer, so an agent doesn't automate inconsistencies the business already has.
+**JORDAN:** The whole-file case is the easy one because S3 can enforce it without understanding Parquet columns. What happens when the user has permission for one column but not the object?
 
-**JORDAN:** That's a useful ordering, especially because the Delta agents she described can do more than answer questions. If a tool can change a booking, an inconsistent definition becomes an action someone has to account for.
+**MIKE:** In that case, S3 denies the direct read and returns the policy-defined list of trusted engines. DuckDB can route the query to Athena, which reads the file and returns only that column, though Warfield said the trusted filter could also be customer code in AWS Lambda or an external engine.
 
-**MIKE:** Delta uses on-behalf-of token exchange to carry the requesting human's identity through every agent and tool in the chain. Doncaster said the downstream booking system authorizes the human and the audit log records who asked for the change. Delta's agents currently run with human supervision.
+**JORDAN:** That keeps the direct read closed, but shifts fine-grained enforcement to the trusted engine. I want to know how S3 verifies that engine is still trusted and what happens to cached or derived results if the column grant is revoked.
 
-**JORDAN:** That means I'd test the downstream authorization, not just the name on the initial request. The booking system should still deny a change the requesting human isn't allowed to make, even if the agent has done that same operation for someone else.
+**MIKE:** AWS plans to open-source the Data Grants policy language as a reference early next year, then gradually roll grants into its services. Warfield’s distinction was that storage can hold and enforce the policy boundary without having to interpret every fine-grained rule itself.
 
-**MIKE:** Delta routes every agent, Model Context Protocol tool, and knowledge base through its gateway. The gateway allows only access approved in the enterprise registry. Agents and Model Context Protocol servers also go through one central deployment pipeline.
+**JORDAN:** A reference language is not a service release or proof that two engines enforce the same semantics. I’d ask which services implement it first and what they do when they can’t interpret a rule.
 
-**JORDAN:** The registry and the pipeline do different jobs. The registry determines what can be reached through the gateway, while the pipeline is where I'd expect Delta to stop a change that doesn't meet its release requirements.
+**MIKE:** Delta Air Lines chief architect Brittany Doncaster brought that trust question down to a release checklist. She compared it to roughly five thousand daily flight check routines and fifteen distinct preflight checklists, and put consistent data and a semantic layer first for agents.
 
-**MIKE:** Doncaster named tests, code coverage, evaluations, observability, and security scans as required evidence, with no team override. Alongside AI-as-judge evaluations, Delta said it was introducing AWS Greenlight for deterministic checks. She didn't identify the checks or give Greenlight a release status.
+**JORDAN:** Starting with the semantic layer matters because supervision doesn’t make an inconsistent rule consistent. And Delta’s booking example made the next question concrete: if the agent changes a booking, whose authority does it use?
 
-**JORDAN:** I'd ask Delta which failures go to a deterministic check and which still go to a judge model. The value of a gate you can't bypass depends on whether it catches failures that would actually matter on a booking workflow.
+**MIKE:** Doncaster said Delta uses on-behalf-of token exchange so the person’s identity travels through every agent and tool. The downstream booking system authorizes the person who asked for the change, the audit log identifies them, and Delta’s agents currently have a human in the loop.
 
-**MIKE:** At runtime, Delta traces a session from the user to the tool and back, then replays sessions when something looks wrong. It scores a sample of production traffic for correctness, grounding, and tool selection. New versions start as canaries, and traffic rolls back automatically if quality drops.
+**JORDAN:** That’s a stronger control than logging the person at the front end while a shared service identity makes the write. I’d test Delta’s pattern by asking the downstream tool to deny a change that the requester isn’t allowed to make.
 
-**JORDAN:** I like that tool selection gets its own score. An answer can look correct even after the agent called the wrong tool, and the trace gives the team a way to see the difference before promoting the canary.
+**MIKE:** Doncaster said Delta reaches every agent, Model Context Protocol tool, and knowledge base through one gateway. The gateway allows only access approved in the enterprise registry, and agents and Model Context Protocol servers take one centrally defined path to production.
 
-**MIKE:** Delta also built its own kill switch at the gateway, which Doncaster said can block traffic within seconds. Live evaluations have a warning threshold and a shutdown threshold, and operators can intervene manually at the tool, agent, or gateway level.
+**JORDAN:** A registry is useful here because the gateway is an enforcement point, not just a list of approved tools. I’d check whether a team can reach the same tool outside that gateway, because that would change what the central policy actually covers.
 
-**JORDAN:** I'd rehearse all three scopes. Blocking one tool can leave the rest of the agent useful, but I'd also test what happens to a booking change that's already in flight when the gateway stops new traffic.
+**MIKE:** Delta’s builds stop if required tests, code coverage, evaluations, observability checks, or security scans fail. Doncaster said teams can’t override a gate, and Delta uses AI as a judge while introducing AWS Greenlight for deterministic checks.
 
-**MIKE:** Delta's developer platform provisions agents and Model Context Protocol servers with tracing, evaluations, and the kill switch already in place. Doncaster said the first agent went from plan to supervised production in two months after the foundations were built.
+**JORDAN:** I’d keep those two kinds of evidence separate. An AI judge can grade a response, but for a required property like identity propagation, I’d want a deterministic check and a build that really stops.
 
-**JORDAN:** So two months isn't the time to build the entire platform. What Delta reported is that once the common controls were in place, the first team could ship without building its own trace, evaluation, and stop path.
+**MIKE:** At runtime, Delta traces requests from the user to the tool and back and can replay sessions. It samples production traffic for correctness, grounding, and tool choice, and canary versions roll back automatically if quality drops.
 
-**MIKE:** Swami then introduced AWS Context as a shared layer across tables, documents, and software-as-a-service applications. He said it uses agent activity and expert corrections to keep definitions current and limits what an agent can see to what the requesting person may access. He didn't state a release status.
+**JORDAN:** That’s more actionable than a single aggregate quality score. If a canary starts selecting the wrong booking tool, I’d want the replay to show which call changed and the evaluation to catch it before wider rollout.
 
-**JORDAN:** The useful part is putting a business rule somewhere other than an agent prompt. But I wouldn't infer that AWS Context is generally available from the level of detail on the slides or from seeing it in an invoice demo.
+**MIKE:** Delta built its own gateway kill switch with two thresholds: one warns an operator, the other blocks traffic to the agent within seconds. Operators can also manually stop a tool, an agent, or the entire gateway. Doncaster said architects and AI champions proved the approach on real work before coaching peers, and the developer platform now provisions agents and servers with tracing, evaluations, and the kill switch built in.
 
-**MIKE:** In that demo, two agents got the same November invoice question, model, and data. The Context agent got the billing page, table, and columns in one application programming interface call, used the five-day overdue cutoff, and returned nine invoices with a source. The other agent saw both rules but chose a fourteen-day retry window from Jira and returned eight invoices after eighteen tool calls.
+**JORDAN:** Doncaster reported two months from plan to production for Delta’s first agent, and that was supervised production. The result I’d copy is the shared release path, not the calendar estimate, and I wouldn’t assume that kill switch comes with Greenlight.
 
-**JORDAN:** The failure wasn't that the second agent couldn't find the policy. It found both rules and picked the wrong one, so I'd compare Context against an agent that's already been told how to rank a billing policy against a Jira ticket.
+**MIKE:** Sivasubramanian then returned to the problem of finding the right data but using the wrong rule. He presented AWS Context as a shared layer connecting tables, documents, and software-as-a-service tools to business definitions, with approved expert corrections that carry forward and answers that trace back to sources. He didn’t state an overall release status.
 
-**MIKE:** Swami said the Context run used less than half as many tool calls and less than a quarter of the tokens. The one call he showed located the page, table, and columns. The other agent spent calls looking for the billing page and later reading emails.
+**JORDAN:** A shared definition can be better than copying the same instruction into every prompt. But legitimate disagreement between sales and finance is different from a stale definition, and I wanted to see whether the demo could tell those apart.
 
-**JORDAN:** The token result is worth measuring, but it's one comparison, not a production benchmark or an invoice for the service. I'd track answer quality and source citations alongside calls, tokens, source queries, and the human work of maintaining the rules.
+**MIKE:** The stage comparison gave two agents the same model, data, and question about November invoices. The Context run found the billing page, table, and columns in one API call and cited the five-day overdue cutoff for the expected answer of nine. The other run made eighteen calls, chose a fourteen-day retry rule from Jira, and returned eight. AWS said the Context run used less than half the tool calls overall and less than a quarter of the tokens.
 
-**MIKE:** Under the hood, the context graph starts with structure in the AWS Glue Data Catalog and infers relationships from documents and business applications. Swami's example linked a billing wiki page and a Jira ticket about the same overdue cutoff and flagged the conflict for review.
+**JORDAN:** The useful part is that the other agent saw both rules and still picked the wrong one. The token result is for that staged comparison, though, and it doesn’t tell us what happens if no authoritative rule exists or both rules are valid in different contexts.
 
-**JORDAN:** Flagging that conflict is different from knowing which rule wins. The graph can bring the right people to the decision, but I'd want to see how it records which rule has authority and where that rule applies.
+**MIKE:** The graph starts with structure from the AWS Glue Data Catalog and infers relationships from documents and business apps. In the invoice example, it can connect the billing wiki and the Jira ticket and flag the conflict for a person to resolve.
 
-**MIKE:** The built-in retriever is meant to let you connect sources once and query them through the agent retrieval interface or Model Context Protocol. For a question about active customers last quarter, Swami showed it combining a knowledge-base definition with customer records in Aurora and purchases in S3 Tables, with citations.
+**JORDAN:** Flagging a conflict is different from deciding which rule wins. I’d want the owner’s approval and the chosen rule’s scope recorded, so the five-day cutoff doesn’t get applied to the fourteen-day retry workflow.
 
-**JORDAN:** That's a more useful integration test than a lookup in one table. I'd rerun the active-customer question with Aurora available but the purchases source unavailable, and check whether the answer clearly says what's missing.
+**MIKE:** Agents can use the built-in retriever through an API or Model Context Protocol rather than implementing retrieval for each source. For active customers last quarter, AWS showed the design finding the definition in a knowledge base, customer records in Aurora, and purchases in S3 Tables, then returning a cited answer.
 
-**MIKE:** Swami said Context continuously looks for duplicate, conflicting, stale, or ambiguous definitions and proposes changes for the team to approve. Separately, if a customer opts in, it can turn a successful retrieval path into a reusable skill after team approval, and carry expert corrections forward.
+**JORDAN:** I’d want citations to distinguish the definition from the inputs to the count. A link to the Aurora table can tell you where the customer records came from without showing that the right activity window was applied.
 
-**JORDAN:** I'd count those proposed changes as work, not assume automation makes them free. For each approved skill, I want someone who can tell me what invalidates that retrieval path if the source changes or the definition is superseded.
+**MIKE:** Sivasubramanian said Context scans for duplicates, conflicts, stale definitions, and ambiguous terms, then proposes fixes for approval. With opt-in, it can also turn a successful approach into a reusable skill after a team approves it, and carry forward expert corrections.
 
-**MIKE:** Teams can bring their own ontology graph or have Context draft one for approval. Swami illustrated a finance owner changing the active window from thirty to ninety days, with an approved change then picked up by agents across teams.
+**JORDAN:** That approval matters as much for a skill as it does for a definition. If an approved skill follows the old billing path, I’d want to know whether a change in the rule invalidates the skill or just changes what retrieval returns.
 
-**JORDAN:** That's convenient if they all mean the same thing by active. If sales and finance intentionally use different windows, I'd want both definitions scoped and named, rather than having a finance approval silently change the sales answer.
+**MIKE:** For the ontology, a team can start with AWS’s, bring its own graph, or have Context draft one for approval. Sivasubramanian showed finance changing active from thirty days to ninety, with an approved edit then propagating to agents.
 
-**MIKE:** Swami said Context checks access again at the source before returning data and records every access. He also said teams can replay the path an answer took, including the definitions, rules, and sources it used.
+**JORDAN:** The example made propagation look simple because everyone was supposed to adopt ninety days. I’d ask how we preserve a valid thirty-day sales metric and still replay a finance answer issued before the change.
 
-**JORDAN:** I'd run the same query before and after revoking a source permission and measure when the change takes effect. Then I'd check the replay to see what an investigator can learn without exposing the restricted content to the wrong person.
+**MIKE:** AWS said Context checks the requester’s permissions again at the source and records the path, rules, and sources for replay. It says business knowledge stays in the customer’s account, encrypted at rest and in transit, and isn’t used to improve models. Sivasubramanian said it supports Model Context Protocol from day one and named Amazon Bedrock, Amazon Bedrock AgentCore, Strands, Claude Code, Kiro, and AWS Quick.
 
-**MIKE:** AWS said the business knowledge stays in the customer account, encrypted at rest and in transit, and isn't used to improve models. Swami named Amazon Bedrock AgentCore, Strands, and AWS Quick as integrations and said agents could connect through Model Context Protocol from day one.
+**JORDAN:** That integration list makes permission consistency more important, not less. I’d revoke source access and test two different clients against both a new retrieval and an old citation or replay.
 
-**JORDAN:** Day one is an integration claim, not a date. I'd verify that identity and audit behavior match when an agent connects through Model Context Protocol versus one of the named AWS integrations.
+**MIKE:** Sivasubramanian said the idea grew out of what Amazon QuickSight had to do when someone asked about quarter-over-quarter revenue without saying which revenue measure. He also said AWS Quick handled tens of billions of requests in twenty twenty-six, separate from the hundred forty million delegated tasks.
 
-**MIKE:** Swami said the QuickSight team started building a knowledge graph because even a question about revenue growth first required the system to work out which revenue the person meant. He said AWS Quick handled tens of billions of requests in twenty twenty-six, a different measure from the hundred forty million delegated tasks he cited earlier.
+**JORDAN:** The revenue example is a better illustration of the need than either usage total. One Quick task might result in multiple requests, but the keynote didn’t define the relationship, so I wouldn’t compare those counts directly.
 
-**JORDAN:** I'd keep those numbers separate. A request count doesn't tell you how many workflows someone delegated to Quick, and neither figure shows how often the graph resolved an ambiguous metric correctly.
+**MIKE:** AWS Quick for Industries was described as added that week, with no formal release label. Its first expert package is life sciences, connecting researchers to more than five hundred datasets in the AWS open-data registry and bringing partner capabilities into a governed workspace.
 
-**MIKE:** AWS introduced AWS Quick for Industries, with industry expert packages underneath a customer's own definitions. The first was for life sciences. Swami said it connects researchers to more than five hundred datasets in the AWS Registry of Open Data in one governed workspace, but he gave no formal release status.
+**JORDAN:** I’d verify which of those datasets are indexed and ready to use versus simply reachable. And I’d ask which partner capabilities are included in the package, which are licensed separately, and what appears in the workspace audit trail.
 
-**JORDAN:** I'd check how many of those five hundred datasets a team actually needs and how the package handles a term your company defines differently from the industry default. He also didn't say who is eligible or what the package costs.
+**MIKE:** Quick administrators could start signing up for Quick Docs preview access that day, with availability starting in December. Quick Sheets will follow in early twenty twenty-seven, with no preview or general availability label for that milestone. The Sheets demo showed updates from email and Slack and columns pulled directly from Redshift.
 
-**MIKE:** For AWS Quick Docs, Swami said Quick administrators could sign up for preview access that day, with availability starting in December. AWS Quick Sheets and AWS Quick Slides were to follow in early twenty twenty-seven. The Sheets demo pulled columns from Redshift, brought in email and Slack updates, and contrasted that with Amazon finance working from exports that were typically two days old.
+**JORDAN:** The Docs announcement is administrator signup, not instant access for every user. For Sheets, I’d want to know which source wins if Slack and Redshift disagree, whether the edit needs approval, and whether the original cell value can be recovered.
 
-**JORDAN:** Docs sign-up isn't the same as guaranteed preview access, and the Sheets demo doesn't tell me what Slides will do. For Sheets I'd test refresh timing and who can read the synchronized Redshift, email, and Slack data once it's in the sheet.
+**MIKE:** Quick Slides will also follow in early twenty twenty-seven, again without a preview or general availability label. Sivasubramanian said Quick researched an unresolved internal Slack discussion overnight, sent him a slide he could share, and then started sending relevant reports daily. He gave no separate release status for proactive reporting.
 
-**MIKE:** Swami also told a personal story about a late Slack debate over model-specific versus model-neutral agent harnesses. He said Quick sent him a research slide the next morning and then sent relevant reports daily. He didn't announce that as a separate release or give a measured outcome.
+**JORDAN:** That’s an internal anecdote, not a promise that proactive slide creation ships with Quick Slides. Before sharing a generated slide, I’d check whether its audience can see the Slack material it draws on and whether the sender has a review step.
 
-**JORDAN:** The Slack thread makes it a concrete example of proactive work. I'd want to see where Quick is allowed to look for a report like that, how the suggestions are grounded, and who controls whether they keep arriving every day.
+**MIKE:** Sivasubramanian then said thousands of customers use AWS DevOps Agent in production and cited complete disaster recovery in less than forty minutes. He didn’t name the customer, say what was recovered, or give the previous recovery time.
 
-**MIKE:** On operations, Swami said thousands of customers were using AWS DevOps Agent in production. He cited one customer completing disaster recovery in under forty minutes, but didn't give the customer's prior recovery time.
+**JORDAN:** Under forty minutes could be meaningful against a defined recovery objective. Without the scope or starting point, I can’t use it to estimate what the successor would do for my estate.
 
-**JORDAN:** Under forty minutes is a duration, not a reduction. I'd ask what was restored, which work the DevOps Agent did, and what the team had already rehearsed before treating that as a comparable recovery result.
+**MIKE:** That successor, AWS Ops Agent, is now generally available. AWS says it reviews changes before production, investigates issues, proposes fixes users can approve, and lets specialists share context and tool connections rather than wiring the same tool up repeatedly.
 
-**MIKE:** The successor, AWS Ops Agent, was announced as generally available. AWS said it reviews changes before production and proposes fixes that users can approve. It also puts networking, architecture, AI workload, and FinOps specialists on shared context so teams connect their tools once.
+**JORDAN:** A common connection can save work, but it also raises the question of who inherits its permissions. I’d want to know how DevOps Agent connections migrate, what Ops Agent can do without approval, and what a fix looks like in the audit log.
 
-**JORDAN:** Fewer integrations to configure is useful, but I want the approval boundary in writing. If a team already runs DevOps Agent, I'd also check which connections, permissions, and procedures carry over to Ops Agent.
+**MIKE:** AWS named AI workload expertise and architecture expertise, with no separate release status for either specialist. The networking specialist and the FinOps specialist were both explicitly in preview, even though AWS Ops Agent itself is generally available.
 
-**MIKE:** Swami said creating and storing context graphs is free across supported AWS database and analytics services. He didn't give the supported-service list or a rollout date for that pricing statement, and he didn't say retrieval or source queries were free.
+**JORDAN:** I’d ask the AI workload specialist team which diagnostics are supported and the architecture team whether it only recommends changes. For the two previews, I’d check network write permissions and access to billing data, then see whether each specialist’s permissions can be revoked independently.
 
-**JORDAN:** I'd put a zero on the graph creation and storage line where the offer applies, not on the whole workload. A cost estimate still has to account for retrieval, connector activity, source queries, and any third-party charges.
+**MIKE:** AWS also said it was making AWS Context graph creation and storage free across supported AWS databases and analytics services. It didn’t give a start date or extend that statement to retrieval, connectors, or underlying queries.
 
-**MIKE:** Franchesca Vasquez, AWS's vice president of Frontier AI Engineering and Services, described Rio Tinto using agents to map a thirty-year-old mine-to-ship system. It spanned more than five thousand tables, eighty schemas, and about a hundred forty applications. She said the agent-assisted map took weeks, versus months for an incomplete manual map, and Rio Tinto now reuses it in modernization projects.
+**JORDAN:** Free graph storage is not free answers. To price one workflow, I’d account for retrieval, any connector charges, and source queries separately from the graph itself.
 
-**JORDAN:** That's a deployed mapping workflow with a reusable output, not a claim that agents migrated the mine-to-ship system. I'd validate the dependency map with the system owners before giving an agent permission to change any of those applications.
+**MIKE:** Francesca Vazquez, AWS’s vice president of Frontier AI Engineering and Services, said her team averages more than fifty-five hundred customer engagements a year across over ninety countries. She offered forward-deployed engineers and said the patterns, context, and skills they build stay with the customer.
 
-**MIKE:** Vasquez said AWS engineers and the National Basketball Association applied basketball logic to live tracking data and reached over ninety-seven percent accuracy on shots. She didn't specify whether that was a production deployment or an evaluation, and she didn't give a previous accuracy figure.
+**JORDAN:** I’d read fifty-five hundred as engagements, not fifty-five hundred production deployments. The useful handoff test is whether a customer team can maintain those patterns without the engineers who built the first version.
 
-**JORDAN:** I'd ask what counted as a correct shot result and who labeled the reference set. The useful lesson is to define correctness with basketball experts, not to treat ninety-seven percent as a benchmark for a different tracking task.
+**MIKE:** At Rio Tinto, Vazquez said agents mapped a thirty-year-old mine-to-ship estate with more than five thousand tables, eighty schemas, and over a hundred forty applications. She said agents mapped the dependencies and business rules in weeks, whereas months of manual work had left the map incomplete.
 
-**MIKE:** At Marsh, Vasquez said audit controls went into the first build rather than being added for review. She said its first use case reached production about two months after work began and Marsh has since extended it on its own.
+**JORDAN:** That’s a completed mapping project, not a completed modernization. I’d have the system owners validate the hidden dependencies, then keep the map reusable before giving an agent any role in changing the estate.
 
-**JORDAN:** That's an explicit production claim, unlike the status of the NBA work. I'd ask which audit evidence Marsh captured from the start and what the first use case was, so I know whether that two-month timeline has any bearing on my project.
+**MIKE:** At the National Basketball Association, AWS engineers worked with league experts to apply basketball logic to live tracking data. Vazquez reported over ninety-seven percent accuracy on all shots but didn’t establish whether it was a pilot or production metric.
 
-**MIKE:** Vasquez said her AWS team averages more than fifty-five hundred customer engagements a year across over ninety countries. She offered forward-deployed engineers who would build alongside customers and leave behind the patterns, context, and skills, without giving eligibility or terms.
+**JORDAN:** Live tracking data doesn’t settle deployment status, and ninety-seven percent is hard to judge without the scoring definition, baseline, and evaluation period. I’d keep the advice to define correctness with league experts and treat the number as unverified.
 
-**JORDAN:** I'd ask exactly what gets handed over and who owns maintenance after AWS leaves. Marsh extending its own work is the outcome I'd want to confirm, rather than using the engagement count as a proxy for it.
+**MIKE:** Marsh put audit controls into its first use case from the start. Vazquez said it reached production about two months after work began and Marsh has kept extending it on its own.
 
-**MIKE:** Vasquez then interviewed Marianne Johnson, Cox Automotive's executive vice president and chief product officer. Johnson said Cox started unifying data about a decade earlier, went all-in on AWS in twenty eighteen, and decided to go all-in on agentic AI after re:Invent two years earlier. She put Cox at twenty-nine thousand employees, thirteen major brands, and seventeen billion vehicle valuations a year.
+**JORDAN:** Marsh is the clearest production result of those three field examples. It also addresses that handoff question, though I’d still ask which audit evidence was generated automatically and which controls Marsh had to maintain itself.
 
-**JORDAN:** That history changes how I'd read Cox's rollout. A company that spent a decade connecting data for thirteen brands didn't start this agent program by connecting its first data sources.
+**MIKE:** Vazquez then interviewed Cox Automotive executive vice president and chief product officer Marianne Johnson. Johnson said Cox began unifying data about a decade ago, went all-in on AWS in twenty eighteen, and decided to pursue agentic AI two years before the keynote. She put the scope at twenty-nine thousand employees, thirteen major brands, and seventeen billion vehicle valuations a year.
 
-**MIKE:** Johnson said twenty times faster was a goal, not a result. For the eight-thousand-person engineering team, she reported forty percent faster work, a comparable throughput gain, and close to a fifty percent quality gain. She also said human accountability for production code remained mandatory.
+**JORDAN:** That decade of data work matters when you compare Cox with a company starting from fragmented systems. Seventeen billion valuations give a sense of scale, but they aren’t a measure of agent adoption.
 
-**JORDAN:** I want definitions and a measurement period before comparing those gains with another engineering team. And I'd ask whether the forty percent includes the human review Cox still requires before code goes into production.
+**MIKE:** Engineering went first, so its controls could carry over to later waves. Johnson called twenty times faster the goal and reported that Cox’s eight-thousand-person engineering team was moving forty percent faster, with a comparable throughput gain and close to a fifty percent quality gain. Humans remain accountable for production code.
 
-**MIKE:** Johnson said the Virtual Contact Assistant was one of more than a hundred AI-powered Cox products already in market. More than a thousand dealers were using it, and she reported a twenty-five-fold speed improvement and a ten percent lift in engagement.
+**JORDAN:** Twenty times was the aspiration, not the result. For the reported near-fifty-percent quality gain, I’d ask what quality meant and whether it was measured on the same work as the throughput gain.
 
-**JORDAN:** A thousand dealers makes it clear this wasn't just a demo. It doesn't tell me what got twenty-five times faster, though, or which engagement measure rose ten percent over what period.
+**MIKE:** Johnson said Cox has more than a hundred AI-powered customer solutions in market. She singled out the virtual contact assistant, which had reached more than a thousand dealers and was, by her account, twenty-five times faster with a ten percent lift in engagement.
 
-**MIKE:** Despite those early results, Cox paused wider rollout to standardize identity, connections, and guardrails. Johnson said model choice through Amazon Bedrock, built-in security, and the existing AWS relationship influenced Cox's decision to expand on AWS Quick.
+**JORDAN:** That’s an in-market example, not a pilot, but she didn’t define faster or give the measurement period. I’d want to know what the assistant was timed against and how Cox defined engagement before using either figure as a target.
 
-**JORDAN:** The pause is the operational lesson I'd take from Cox. It reminds me of Delta's decision to put the gateway and deployment controls in first, but Cox's choice of Quick also reflects an existing vendor relationship that another company might not have.
+**MIKE:** Even with those results, Cox paused scaling to put identity, connections, and controls into a shared platform. Johnson cited its existing trust relationship with AWS, model choice through Bedrock, integrated security, and joint work on AWS Quick.
 
-**MIKE:** For business workflows, Johnson said Cox deployed more than a hundred seventy-three AI-powered processes in twenty twenty-six and saved more than twenty thousand hours. In financial planning and analysis, she said Quick took a CFO deck from more than three days of preparation to one hour. She put AWS Context and DuckDB in the exploration category, with a goal for agentic AI to reach every part of Cox in twenty twenty-seven.
+**JORDAN:** That’s similar to Delta’s choice to make the approved path the easiest one. But Cox’s reasons for choosing AWS reflect its relationship dating back to twenty eighteen, not a head-to-head platform evaluation presented onstage.
 
-**JORDAN:** The CFO deck is a concrete production workflow to ask about, separate from the engineering metrics. It isn't a production win for AWS Context or DuckDB, and the twenty twenty-seven goal isn't a report that the rollout is done.
+**MIKE:** Johnson said teams across functions deployed more than a hundred seventy-three AI-powered processes and saved more than twenty thousand hours that year. In financial planning and analysis, she said AWS Quick cut preparation of a deck for the chief financial officer from more than three days to one hour. Another team could finally ask longstanding questions of a homegrown system with no API.
 
-**MIKE:** Swami closed with cloud and AI infrastructure at the bottom, databases and analytics above that, then Context supplying business meaning and agents running above it on services such as Bedrock AgentCore. He included Greenlight in the trust layer without giving it a separate launch date.
+**JORDAN:** The Quick finance workflow was in use, but the no-API example didn’t establish how access was provided. Johnson said Cox is exploring AWS Context and DuckDB, not running them in production, and reaching every part of the business in twenty twenty-seven is a goal.
 
-**JORDAN:** I'd read the stack as AWS's proposed architecture, not as an all-or-nothing purchase. Delta's supervised production controls included a stop switch it built itself, and you don't have to wait on Greenlight or Context to define how to stop your own agent.
+**MIKE:** Sivasubramanian finished with cloud and AI infrastructure at the base, Aurora and analytics alongside it, and AWS Context above the data to supply business meaning. Agent execution sits above that with AgentCore or other arrangements, Greenlight sits in the trust layer, and governance and security underpin the stack.
 
-**MIKE:** On the expo floor, AWS solutions architect Fiona McCann and AWS GameDay principal developer advocate AM Grobelny hosted Brooke, a senior developer advocate in agentic AI and automated reasoning, and Nick Walsh, a principal technologist on the keynote team. Walsh returned to Aurora branching, DuckDB in Athena, and Aurora-to-S3 Tables replication as ways to reduce provisioning and pipeline work.
+**JORDAN:** I’d read that diagram as a proposed architecture, not a statement that all layers are shipping together. Delta’s own kill switch shows why a trust layer on an AWS slide isn’t the same as having an operational control you can throw.
 
-**JORDAN:** The panel used Cox to explain why faster queries don't settle what the data means. It didn't give a new release date, and I'd temper the idea that native replication removes the implementation work: the Aurora preview still has to meet your recovery and data-quality requirements.
+**MIKE:** The people onstage gave us several different kinds of evidence. Mühleisen ran the laptop queries live, Doncaster described supervised production at Delta, Johnson separated Quick in use from Cox’s exploration of Context and DuckDB, and Vazquez distinguished Rio Tinto’s mapping work from Marsh’s production launch.
 
-**MIKE:** So on the guest evidence, Mühleisen's MacBook timings and Swami's invoices were demos. Doncaster described supervised production at Delta, and Johnson described in-market dealer adoption and deployed business workflows at Cox. McCann's expo panel recapped the announcements rather than adding another customer result.
+**JORDAN:** Keeping those categories straight avoids a lot of false comparisons. A live thirteen-second join can tell me what ran on that laptop, while two months to production at Marsh tells me about one release with audit controls already in scope.
 
-**JORDAN:** And the customer cases Vasquez brought didn't all establish the same thing. Marsh explicitly reached production, Rio Tinto was reusing an agent-built map, and the NBA accuracy claim came without a deployment status. Swami's NTT DOCOMO, PGA Tour, and UC San Diego Health figures were selected customer examples, not a representative success rate.
+**MIKE:** The biggest commercial gap was Context: no overall availability, supported regions, or price for retrieval and external connectors. The three Aurora previews also came without pricing, regions, or a supported-version list, and minutes to Iceberg was a description rather than a documented freshness target.
 
-**MIKE:** One scope note: the supplied transcript starts with Swami's introduction and ends after the expo-floor discussion, so there's no basis here to recap material before that introduction. The release statuses are as spoken, not checked against release notes. That leaves basic gaps on price, regions, and eligibility for the Aurora previews, and on regions and general availability for Context.
+**JORDAN:** Those gaps are enough to change a deployment decision. I’d want idle branch billing, Data Groups move limits, and the replication behavior on deletes nailed down before I put any of the three Aurora previews on a migration timeline.
 
-**JORDAN:** The evidence gaps are just as important. The MacBook run lacked cache and hardware details, the invoice demo lacked a task suite and an estimate of review effort, and the Cox and NBA figures lacked definitions or evaluation periods. Each gives you a question to investigate, not a baseline to carry into planning.
+**MIKE:** There were evidence gaps, too: no absolute transaction rates for the catalog’s tenfold gain, no repeat-run variance for DuckDB, and no scoring definition for the NBA’s accuracy figure. And Data Grants explained denial and routing, not how revocation propagates through trusted engines.
 
-**MIKE:** My first test would be a real Aurora schema pull request: measure setup and teardown against copy and restore, check which roles can bypass masking, and ask what an idle branch costs. For Aurora-to-S3 Tables, I'd make the preview handle deletes, a schema change, a backfill, and an interruption, then verify how operators measure lag.
+**JORDAN:** The missing detail in each case is what lets you reproduce the result or trust it under changed conditions. The Context demo didn’t vary permissions or try two legitimate definitions, and Data Grants didn’t show what happens to data already returned before a grant is revoked.
 
-**JORDAN:** I'd take one routine Parquet workload and one scan-heavy workload into the DuckDB-powered Athena public preview, then compare SQL, connectors, security, and cost with the current engine. And I'd try the system tables on a real storage decision, checking history coverage before tiering anything the ninety-day query flags.
+**MIKE:** My first experiment would be a pull-request run against an Aurora branch, with masking tests and a deliberately canceled job to verify cleanup. I’d ask AWS which versions and regions support all three previews, plus documented limits for masking, group moves, and Iceberg lag. On the analytics side, I’d start with the ninety-day system-table inventory and compare local DuckDB with Athena by bytes scanned, then ask which SQL features, connectors, workload controls, and distributed components differ or will be released.
 
-**MIKE:** The Context test I'd run is the five-day policy against the fourteen-day ticket, plus a case where finance and sales intentionally disagree. Score the answer, citations, calls, and reviewer effort, then revoke a source permission and see how fast the result changes. Ask for the full workload bill rather than assuming graph storage covers it.
+**JORDAN:** My first Context pilot would put the five-day cutoff and fourteen-day retry window beside two definitions that really are valid for different teams. I’d score correctness, citations, permissions, tool calls, and token cost against our current setup. Before budgeting, I’d ask AWS how scope and versioning work, how revocation affects replay, and what retrieval and connectors cost.
 
-**JORDAN:** For any agent that acts, my takeaway is Delta's sequence: carry the human identity, trace a real request, and rehearse stopping one tool at the gateway before launch. For the proposed S3 grants, ask how an external engine proves it applied the filter and where that proof appears in the audit record. For Ops Agent, ask which actions always need approval and what actually carries over from a production DevOps Agent setup.
+**MIKE:** For Ops Agent, I’d ask which actions the generally available product can take without approval, how to migrate DevOps Agent connections, and whether I can cut off one specialist without breaking the others. I’d keep networking and FinOps on a preview track and ask the Data Grants team how it verifies an external engine and handles cached results after revocation.
+
+**JORDAN:** For my platform team, I’d turn Delta’s booking example into a drill: trace a production write to the requesting person, replay it, and stop just the responsible tool or agent within seconds. Until that works, I’d keep the human in the loop, regardless of how well a canary scores.
+
+**MIKE:** I’d also take Rio Tinto’s sequence seriously: map the dependencies and get system owners to validate them before an agent changes anything. And I’d report a pilot the way Johnson separated Cox’s forty percent engineering speed gain from its twenty-times goal, with the measured result and the ambition on different lines.
+
+**JORDAN:** My takeaway is to pick the workflow where the agent already finds the right data and still gets the answer wrong. If Context can handle rule scope, citations, and a permission change there, you’ve learned something you couldn’t get from the nine-versus-eight invoice demo alone.
 
 **MIKE:** That's a wrap on today's SlackCast. Head over to PodSlacker dot com slash SlackCasts for the written summary, visual key moments, and an AI chat to dive even deeper into today's topic. Until next time — slack off smarter.
 
