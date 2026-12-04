@@ -1,4 +1,4 @@
-﻿[00:42] Ten 987654321.
+﻿﻿[00:42] Ten 987654321.
 [02:40] Please welcome the CEO of AWS, Matt Garman.
 [03:01] Hello everybody, and welcome to reinvent.
 [03:08] Now, if this is your first time here, welcome.
