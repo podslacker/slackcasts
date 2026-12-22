@@ -15,6 +15,7 @@
 
 | Video | Published | Transcript |
 |-------|-----------|------------|
+| [Shared Kiro Crew: how to work with shared coding agents on your team](https://podslacker.github.io/slackcasts/AWS reInvent 2026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_page.html) | 2026-12-22 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_transcript.txt) |
 | [AWS re:Invent 2026 - Technical Innovations Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html) | 2026-12-03 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_transcript.txt) |
 | [AWS re:Invent 2026 - AWS Partner Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html) | 2026-12-03 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_transcript.txt) |
 | [AWS re:Invent 2026 - Data & AI Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html) | 2026-12-02 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_transcript.txt) |

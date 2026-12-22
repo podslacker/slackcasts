@@ -1,0 +1,1158 @@
+﻿[00:00] All right. Good morning, everyone.
+[00:01] Or lunch. Thanks for coming out. I'm Kyle.
+[00:05] I'm a product manager with AWS. Been working
+[00:08] DevTools and more recently in Kiro land.
+[00:11] I'm joined here with Molly. Hey, all. I'm Molly
+[00:13] Adair. I'm a principal designer on Crew, Kiro,
+[00:16] and some other... Yes, Kiro and Crew. You do
+[00:20] a lot of things. I do a lot of things. Molly
+[00:21] and I have been working together a long time.
+[00:24] Before we get started, I'm really curious. We're
+[00:26] always going to be talking about Crew. Some of
+[00:27] the themes today are going to be around on remote
+[00:28] development and things like that. I'm curious,
+[00:30] how many of you are thinking about or doing this
+[00:33] today, running agents off of your actual machine?
+[00:35] Like, what's your default? When you click a
+[00:36] new session, is it in the cloud or is it local?
+[00:39] Yeah.
+[00:40] We're seeing this too. I think it's changing and it's
+[00:43] going to change more and more, but that's been a
+[00:44] fun theme. The other theme is, how many of you are doing
+[00:47] this in like a multi-user sense? Are you, I assume,
+[00:50] what I see a lot is, you know, driving a session,
+[00:53] maybe GitHub, GitLab is where you're collaborating.
+[00:55] I assume that's probably the norm here as well.
+[00:58] so what we want to talk about is a little bit what
+[00:59] we've learned around moving to remote first moving to
+[01:02] these shared environments and such so I'm going to
+[01:04] start with a little bit of an intro on what Kuro Crew
+[01:07] is I'll talk a little bit about how we're building
+[01:09] this for teams and Molly will come back up to talk about
+[01:11] a really interesting shift that happened for the
+[01:14] developer tool it's no longer just engineers pushing
+[01:18] this product forward it's product UX and such and so
+[01:20] great kind of look into what we've been building now
+[01:23] So let's start with Kiro Crew. Hopefully
+[01:25] some of you have heard of it. If
+[01:26] not, we launched this back in August.
+[01:29] It's part of the Kiro portfolio.
+[01:31] So Kiro launched August 2025.
+[01:34] Feels like a long time ago, but
+[01:36] a year and a half ago or so.
+[01:37] And we started in the IDE, focused around
+[01:40] spectrum development, bringing in hooks
+[01:42] and steering files. And we liked the IDE
+[01:44] because it was familiar, it was comfortable.
+[01:46] You were still in the same space. Inline completion,
+[01:48] of course, was a nice feature. and then we started
+[01:50] adding sessions on the side and you could drive it.
+[01:53] And to this day, it's still one of our most popular
+[01:55] clients because it's a familiar place to be in to
+[01:58] get started. Everyone's on different kind of points
+[02:00] in the curve of driving sessions and driving work.
+[02:03] So we had the IDE. Then November
+[02:05] last year, we launched the Kiro CLI.
+[02:07] This is a terminal base. You probably use different
+[02:09] versions of kind of terminal interfaces. They're
+[02:11] really nice because you can spin up a session quickly.
+[02:14] You can run them in CI. You can just
+[02:17] kind of script stuff and build stuff
+[02:19] around that with this agent loop running.
+[02:21] And then earlier this year, we launched Kiro Web, which
+[02:23] was the ability to run cloud sessions in a sandbox
+[02:26] that was big enough to do real workload, run Docker
+[02:29] and things like that, and drive your sessions around.
+[02:31] The progression here was driving more and
+[02:34] more sessions, driving more and more
+[02:35] work, helping customers manage all of that.
+[02:38] And so earlier this year, we open
+[02:40] -sourced a product called Kiro Crew,
+[02:42] which we think of as like an agentic
+[02:44] development environment. It's a place where
+[02:46] you can run your sessions on the left,
+[02:49] really see what's going on. Whereas thinking
+[02:51] about the IDE being 80 % code first, this is
+[02:53] really agent workload first. So each session
+[02:56] has kind of two panes. You've got your middle
+[02:58] kind of chat where you're going through.
+[03:00] Really nice things in this case have been working
+[03:01] with the strands team on some UI concepts.
+[03:04] Crew will print that out and work with it. And
+[03:07] on the right, you can see I'm driving multiple,
+[03:09] I think there's dozens of PRs in here, and
+[03:11] it's really easy to check in on the PR,
+[03:13] keeping the developers where they're
+[03:14] working. And so we think of this kind of like
+[03:15] this agentic development environment.
+[03:18] So that launched earlier this year.
+[03:21] What was neat about it is it grew
+[03:22] out of an internal project at Amazon.
+[03:25] We had adopted the ACP agent client protocol, if
+[03:28] you're familiar with it, which made it really easy
+[03:30] to build on top of the Kiro CLI. And we have dozens
+[03:33] and dozens of these projects internally. I'm sure
+[03:35] you see this at your own personal life and work where
+[03:39] you can build experiences on top of the agents.
+[03:41] And this one, Kiro really just took
+[03:43] off. It was built back in February.
+[03:45] One of our engineers, Bolin, and then some friends
+[03:47] got together. They were really interested in
+[03:49] bringing together some things around memory and parallel
+[03:51] work streams and such. And pretty quickly,
+[03:54] within two months, we had 40,000 developers at Amazon
+[03:56] using this. We're now up to about 90,000 internally
+[03:59] using this daily to drive it. And we decided
+[04:01] to acquire them as part of Kiro back in June. So
+[04:05] we brought them in. And earlier this year, as I
+[04:08] mentioned, we open sourced this as a Gentic workspace.
+[04:10] So Crew itself is built mainly around memory.
+[04:15] It's a really powerful thing where you can tell it
+[04:17] once on how you want to do something, and it'll just
+[04:19] remember it. It makes it an interesting onboarding
+[04:21] problem of how it's valuable after your fifth turn. So
+[04:25] we're still working on onboarding, things like that.
+[04:27] The other thing that it does that's really neat is the
+[04:29] self-learning. And we think about that as primarily
+[04:31] skill generation, but also maintaining those skills.
+[04:35] So when things change, Crew will update its skills.
+[04:37] It'll also write scripts. not everything needs
+[04:39] to be an agent loop it can also be a script
+[04:43] as I mentioned kind of at the top it's remote first
+[04:45] so the idea is you can put crew, everyone at
+[04:48] Amazon gets a developer cloud desktop or multiple if
+[04:51] you want them and so crew is built to be running
+[04:53] there whether you're connecting over system manager
+[04:55] or SSH you can connect from your local client to
+[04:58] this remote one making it feel like remote is
+[05:01] local and then of course the parallel work. You can
+[05:04] think of crew as sort of three layers we have in
+[05:07] the middle is kind of where all the fun happens It's
+[05:09] the sessions, it's the memory, it's the skills.
+[05:12] We actually work across multiple harnesses.
+[05:14] At Amazon, we support multiple harnesses. Most
+[05:16] of our customers are running different
+[05:17] harnesses. So we wanted to move this up a click.
+[05:21] And then on the client front, we have more
+[05:23] coming around this. But right now, today, we
+[05:25] have the desktop for Mac, Windows, Linux.
+[05:29] And you can also connect over your browser if you
+[05:31] want to, if you're running this remotely. And then
+[05:34] I'll talk a little bit more about it in the talk.
+[05:36] But we have Slack, a really nice Slack
+[05:38] integration. we've just been working with the team
+[05:39] on, along with Discord, WeChat, WhatsApp,
+[05:42] making it really flexible to work
+[05:44] with your agent no matter where it is.
+[05:46] One important concept is the
+[05:49] gateway is the container.
+[05:51] So customers or our team have
+[05:53] multiple crew gateways running.
+[05:56] Each gateway contains the memories. We don't share
+[05:58] it across that. I think that's an interesting topic
+[06:00] for probably a different day, but how do you, right
+[06:03] now where we've landed is keep the memories there.
+[06:05] The human developers are kind of carrying the
+[06:08] context between, and set these up for projects,
+[06:11] set it up for personal work and the gateway
+[06:13] makes it very clear so especially if you're
+[06:15] dealing with sensitive data or something like
+[06:16] that, you don't have to worry about it leaking.
+[06:19] I've talked about this, I'll continue to talk
+[06:21] about the remote, but the magic of crew became
+[06:24] great, I'm now driving my work, I'm writing, we'll
+[06:26] talk about how we wrote this presentation with crew and
+[06:28] things like that, but you shut your computer down,
+[06:31] there's two issues that are happening. First it was shut
+[06:33] your computer down and my agent stops working. My
+[06:35] bigger issue has been my computer can't keep up with
+[06:38] what the agent's trying to do as more and more work is
+[06:40] shifting left you're running more builds you're testing
+[06:42] you're doing all this stuff like my cpu's pegged
+[06:45] on a pretty good laptop so that's why we love remote we
+[06:48] make this very flexible fully packaged up with a curl
+[06:52] command you can put this on ec2 eks I'll talk a bit
+[06:55] about some of the work we're doing around deeper eks
+[06:57] integrations as well but putting this remotely just
+[07:00] gives you so much flexibility on how you want to work
+[07:03] with this and having it run all the time, especially
+[07:06] when we think about scheduled tasks or event-driven
+[07:09] things. If you're talking with it in Slack, the last
+[07:11] thing you want to do is run the server on your laptop.
+[07:14] So that's kind of the crew idea. You've
+[07:16] got this gateway. You've got these clients.
+[07:18] And now what we're really focusing on, again, because
+[07:20] we work across Harnesses, is what can we do to
+[07:22] help drive better agentic experiences inside of crew?
+[07:25] And so the first was, we launched
+[07:27] this a few weeks ago, was Crew Bots.
+[07:30] I think this trend is pretty exciting from multiple
+[07:32] products, But bots are this idea that you can have
+[07:35] an agent own a long-term goal. I'll talk a little
+[07:37] bit about projects versus bots and things like that.
+[07:39] But a bot tracks a milestone. It works on a schedule.
+[07:44] It can publish its own cool dashboard. So if you
+[07:46] check this out in Crew, tell it to make something
+[07:48] fun. Like this was a telescope astronomer thing.
+[07:51] The bigger the comet, the more issues were
+[07:53] being filed around that topic. So it's
+[07:55] both useful and kind of nice to look at.
+[07:57] I'll give you a quick demo of what these look like. so
+[08:00] inside of your bot you have basically all the workers
+[08:03] it's driving you have it's what it's actually doing
+[08:06] today it has a heartbeat it's checking in in this case
+[08:09] it's my this one's my developer bot so it takes kind of
+[08:12] high high leverage work for me if every one of them
+[08:16] has their own notepad that they're taking things down in
+[08:18] it has its own workspace it has its own memories and
+[08:21] you can see on the side I made this a crt dashboard of
+[08:24] where does it need me what what of all the work it's
+[08:27] driving right now, where might it be blocked on? And then
+[08:30] it's ultimately just a chat that you can work with.
+[08:32] Kind of poke in. In this case, it was an
+[08:34] RFC to expand our OTEL coverage for better
+[08:37] traces, which came out of a customer call.
+[08:39] It had found the issue that the customer
+[08:41] submitted. I handed it off to it.
+[08:43] I can drive it through with that. I have multiple bots,
+[08:45] though. So DevBot is for my special work. I have
+[08:47] this issue radar bot, which gives me a nice visibility.
+[08:50] Crew gets a lot of traffic. We get thousands of
+[08:54] issues a week. This helps me kind of keep a gut check
+[08:57] on how are we looking. It builds me my reports.
+[09:00] The dashboard's updated a couple times a day.
+[09:03] I can see are we trending right or wrong
+[09:04] and then whenever I have a review with a customer
+[09:07] or a review with our leadership team I
+[09:08] can basically have it write me on my report.
+[09:10] But this works because this bot is super focused
+[09:13] on this one thing with its own memory separate
+[09:15] from the broader sort of session memory and it's
+[09:18] able to drive this work together. So that was one
+[09:20] kind of pattern we saw coming in and we made that
+[09:23] bots what's fun about this it's open source you
+[09:25] can check out how we're doing it you can apply
+[09:26] it to kind of your workflows the other one was
+[09:29] conductor mode so we launched this pretty recently
+[09:32] and it builds on what we did with bots where you
+[09:35] have this top level agent one of the biggest things
+[09:38] that's happening is you're seeing developers go
+[09:39] from maybe driving three or five sessions at a time
+[09:42] to then scripting and scheduling now they've got 20
+[09:45] and we're seeing now teams you know on our team
+[09:48] we're doing 20 to 70 sessions in parallel and it's
+[09:50] not because we're managing each session is because
+[09:52] we take a top-level goal, give it to a conductor,
+[09:55] and it breaks out the work.
+[09:57] We've seen that can be a small task,
+[09:59] like, hey, fix this bug, and it'll go and
+[10:00] research, or a broad one, like a rewrite
+[10:03] or some big implementation.
+[10:05] But unlike agents, these are much more focused.
+[10:07] Like, you're probably going to end the
+[10:08] session at the end of the day when you're done.
+[10:10] But the conductor owns the plan.
+[10:11] It drives these works in parallel
+[10:13] and checking every result and pinging you.
+[10:16] And again, you can start to see the goal of crew is
+[10:18] to help it be easier to drive more and more work.
+[10:21] So I'll give you a quick look at what
+[10:22] this looks like. So inside of Crew,
+[10:24] we have these concepts of artifacts.
+[10:25] And so I made an artifact looking at our Discord
+[10:28] versus Slack integration and where the gaps might be.
+[10:31] And this was from an earlier pass.
+[10:33] Got a nice artifact output of that of,
+[10:35] turns out a lot of gaps of different things going on.
+[10:38] And so I published this to the artifact
+[10:40] and kind of kept it in my backlog.
+[10:42] And now from a Crew chat, you can
+[10:44] basically choose conductor mode.
+[10:46] And what that does is it turns on kind
+[10:48] of this mode that it wants to operate in,
+[10:50] And it's going to give you some more UI affordances.
+[10:54] And so here I'm going to say, grab that artifact.
+[10:57] It's self-aware of its world and what it's doing.
+[11:00] And the first thing it'll do is it'll load.
+[11:02] Again, it's cool. You can look at the source
+[11:04] code. These are just skills and tools, so you can
+[11:06] try these out in different harnesses as well.
+[11:08] But it's going to list the artifacts.
+[11:10] One of the big things with
+[11:11] the conductor is this ledger.
+[11:13] So it's writing. Again, we're always
+[11:14] thinking about context management.
+[11:16] The conductor's writing down the work.
+[11:18] We have a nice board where you can see
+[11:20] the work that it's trying to drive.
+[11:21] And the first thing it's going to do is kick off a
+[11:24] subsession, not a subagent, but an actual subsession
+[11:27] to go and actually build a plan based on
+[11:30] that artifact. So if you click into that,
+[11:32] you don't need to, but you can go see it.
+[11:33] The conductor actually messaged
+[11:35] down. It gave it a time budget,
+[11:37] a bunch of instructions, tools to call,
+[11:40] and it's going to drive through. So
+[11:41] this will run, and when that finishes,
+[11:44] the plan review will come back up to the conductor.
+[11:47] It's in charge of everything. One of those things
+[11:48] is you can run a higher -level agent at the
+[11:50] top, have these subsessions run different models.
+[11:54] And in this case, it's going to see that
+[11:56] there's multiple tasks that can be done in
+[11:58] parallel based on the requirement scope.
+[12:00] And so it's going to start pushing these
+[12:02] out. And it's going to end up creating
+[12:03] five of these sessions in parallel,
+[12:06] manage the PRs all the way to merge. And
+[12:08] I'll talk a little bit more about our merge
+[12:10] and kind of code development process at CRU.
+[12:12] But yeah, it owns it. And so instead of me
+[12:15] having to babysit every one of these sessions,
+[12:17] I now work at kind of the conductor
+[12:19] level where I'm talking through it.
+[12:21] So that's conductor mode. And then the last
+[12:23] thing I want to talk about was CuroCrew apps.
+[12:26] And you'll start to see how this all blends
+[12:27] into why we built our shared experience.
+[12:29] But apps grew up. I'm sure a lot of you have seen
+[12:32] this. It's very cheap to build an app. And it's
+[12:34] actually one of the coolest things about AI is
+[12:36] you're building these custom workflows. Maybe
+[12:38] it's a connection between Jira and ServiceNow and
+[12:40] Slack, and you want to build reports and things.
+[12:43] We saw this happening throughout Amazon. People were
+[12:46] creating apps. But then it's like, oh, can I have that
+[12:48] app? And it's actually really hard to distribute apps.
+[12:50] It's really hard to keep them updated, to
+[12:52] package them. If anyone's been dealing
+[12:53] with signing a Mac bundle, that's painful.
+[12:55] And so we created Hero Crew apps to simplify this.
+[12:58] And so they are embedded within the Crew
+[13:01] workspace, and I'll show you some examples of that.
+[13:03] They can contain skills, MCP tools, but
+[13:05] more importantly, they can just render nice
+[13:07] UIs. So I've got some examples of doing
+[13:09] issue tracking or other things like that.
+[13:12] Those run, they don't need to use
+[13:13] tokens, they can just call APIs.
+[13:15] But what's really neat is you can create a custom
+[13:17] registry internally. So if you're on GitHub or GitLab,
+[13:20] you can basically say, hey, here's my registry,
+[13:23] send this out to everyone in the company if they
+[13:25] have access to it, and that will load the app in. So
+[13:27] you can create these kind of custom approval apps,
+[13:29] observability apps, and things like that.
+[13:32] So take a quick look at this. One of our more popular
+[13:34] apps is Issue Radar. So this works across Azure
+[13:37] DevOps, GitLab, GitHub, a bunch of the ticket systems.
+[13:40] It's built in, you can install it. and basically it
+[13:43] pulls in the github ui in this case looking at our crew
+[13:47] backlog it it will do an ai summary but it renders the
+[13:50] whole github issue making it really easy you know
+[13:54] you're driving sessions and then you want to hop over and
+[13:56] check something else out you hop into the app and
+[13:59] see what's going on from here you can easily click
+[14:02] investigate we write sort of a custom prompt around this of
+[14:05] like how to actually investigate it what we expect
+[14:07] from you what you should do and the agent will take over
+[14:10] from that but having the instead of having to go to
+[14:13] a different site and then again as we all use multiple
+[14:16] tools throughout our life bringing it into one place
+[14:19] in a way that you can kind of customize it to you to
+[14:21] you know your heart's desired is great this also knows
+[14:24] how to do issue triaging so it it does first is this
+[14:27] a bug I fast forwarded about two minutes of it but is
+[14:30] this a bug is it working as expected what was the report
+[14:33] for and then it'll actually give you a decision on
+[14:35] whether to proceed or not so apps become the really
+[14:38] powerful way for building workflows in and things like
+[14:41] that and so that gets us to the shared crew experience
+[14:43] so we pretty quickly realized these crews were really
+[14:48] special they were doing a lot of work for individuals
+[14:53] and you know I I have a system that pulls in my meeting
+[14:56] notes and transcripts and all the stuff and builds
+[14:59] up a local knowledge base I have customer calls and
+[15:01] things like that but that's all local to my crew from a
+[15:05] development standpoint we saw this first and foremost
+[15:07] with on-call rotations and you know someone's doing
+[15:10] some cool stuff with their crew fixing bugs fixing
+[15:13] triaging all this stuff you'd expect and then their on
+[15:16] -call ends and the next on -call joins and it's a this
+[15:19] handoff that that is a little awkward there's a lot of the
+[15:23] theme for the team uh is that io is still a bottleneck
+[15:26] and specifically human io so whether that's on
+[15:29] tickets coordination how do you how do you simplify that
+[15:32] so we wanted to think about this and we actually saw
+[15:35] customers getting there before we did. We have multiple
+[15:37] customers now who are running crews on an EC2 or EKS
+[15:42] using System Manager, Tailscale, or SSH to actually
+[15:46] get access to that in like a shared environment.
+[15:49] SSH isn't great. Obviously,
+[15:51] everyone looks the exact same.
+[15:53] A couple weeks ago, we did launch support for
+[15:55] System Manager and Tailscale user identification.
+[15:58] So it's kind of cool. If you're working on,
+[15:59] you've got this running on your Mac Mini and you
+[16:01] want to share it with a friend, you can have
+[16:02] them to your Tailnet. They'll show up as a user.
+[16:04] But this came because we saw customers doing
+[16:07] it. We have multiple, here is a mapping company,
+[16:10] and they're running a whole software factory
+[16:12] for their bug intake to feature development.
+[16:16] And it's really cool to see what happens when you
+[16:18] have this thing always on and not just limited to a
+[16:21] single developer touching it. So we wanted to make
+[16:23] it simpler, of course. But what mattered was, we had
+[16:27] to think about the memory, and this comes back to
+[16:28] what I said at the top, was we've made the decision
+[16:30] that the crew is like it's equal ground anyone who
+[16:33] has access to the crew has access to everything in
+[16:35] that crew we'll be adding more managed capabilities
+[16:39] and things like that over time but for right now
+[16:41] the mental models you've deployed this resource
+[16:43] for your team and we want to keep it simple
+[16:45] that way and the benefit is that this memory is
+[16:47] now shared so when the on-call rotation switches
+[16:51] it's not like where did this issue come from
+[16:53] who did I run into same with code reviews
+[16:55] like we run I'll talk a little bit about how
+[16:56] we're doing code reviews we have these agents
+[16:59] these bots running and doing code reviews,
+[17:01] it's in one shared knowledge base. We do an ops meeting
+[17:05] on Monday and look at what happened and we're updating
+[17:07] a shared crew to get that fixed. So there's some
+[17:10] really powerful things. It's not necessarily for doing
+[17:12] all, like our individual devs still have their own crew
+[17:14] for their own dev work, but the shared spot is for
+[17:17] these kind of where it makes sense to actually share.
+[17:20] So a couple questions came up. As I mentioned, the
+[17:23] customers started messaging me, hey, I put crew on EC2
+[17:27] with SSH and we've got eight users in there. I got
+[17:29] some problems. The first one was, like, what identity?
+[17:31] Like, who does the crew act as? Is it,
+[17:35] like, who's logged in? Who's doing what?
+[17:36] That's just an interesting problem.
+[17:38] The other was, like, who's asking for this?
+[17:41] Like, if it's SSH, you're all the same. And then, like,
+[17:44] how do you simplify team access without sharing keys
+[17:46] and such? And so that's what we announced Monday night
+[17:49] is shared crew, this idea that you can deploy a crew
+[17:53] onto any of your compute where you want,
+[17:56] and it's one shared crew, one shared
+[17:58] set of sessions, memories, and skills.
+[18:01] Everyone signs in as themselves, which is
+[18:04] really powerful and we actually have done a bunch
+[18:06] of work which I'll get into on how the crew
+[18:08] can have its own identity. There's two paths.
+[18:10] One is with a crew API key that you can
+[18:12] create or I'll talk a little bit more about
+[18:14] the recently launched AWS IAM identity work.
+[18:17] So the idea was let's solve this. Let's make it
+[18:20] simpler for these teams to not have to work
+[18:21] around it and again the power of the open source
+[18:23] world is our customers are contributing directly
+[18:26] to this in helping build out this experience.
+[18:28] But now it's, from an identity perspective,
+[18:31] Crew actually has a budget that it can
+[18:33] work against based on that identity.
+[18:35] We have user attribution and threading in the
+[18:37] chats. So you can see if, you know, if Molly and I
+[18:40] are working together, you can see who requested
+[18:42] which. You can see where the agent's coming in.
+[18:44] If I approve an action, that shows up in the UI.
+[18:46] Because again, everyone has the same access. But
+[18:48] everything's audited and logged to the Crew logs
+[18:51] that you can export and put anywhere you want.
+[18:53] And then we've simplified login. Anyone with a Kiro
+[18:56] login, you can still use System Manager and TailScale
+[18:58] and whatever system you'd like. But if you have
+[19:01] a Kiro login, it now just works for you. We automatically
+[19:04] create the tunnel and get you access to that.
+[19:06] So we think that that combination is really powerful
+[19:09] from a make it work. It still runs open source, the
+[19:13] version you want to run. You can pin it. You can
+[19:14] put it wherever you want. One of the big limitations
+[19:17] I've learned is every customer has unique needs,
+[19:19] whether that's a local build or you want it in your
+[19:22] VPC, your own region. There's a lot of flexibility
+[19:24] there. and then our tunnel, basically, we have a European
+[19:26] one and a U.S. one that you can use to connect.
+[19:30] So I talked a little bit about AWS IAM for Agents.
+[19:33] I don't know if anyone saw this announcement
+[19:35] yesterday in Matt's keynote, but basically, this
+[19:38] has been a problem not just for Kru or Kuro,
+[19:41] is what do you do with agent identities?
+[19:45] How do you govern them? How do you
+[19:47] control them? How do you track them?
+[19:48] And so we've been working with this team
+[19:50] for a while. I was really excited to see that
+[19:52] it launched this week. and basically it's
+[19:55] launched with agent core runtime and EKS
+[19:57] and you can basically set up an identity through IM
+[20:01] that is vended at runtime so you can say that this
+[20:04] EKS pod belongs to this agent and so instead of
+[20:06] putting a long lived credential on that pod you now
+[20:09] have kind of at time attestation of an identity
+[20:12] you can create your own identities for it you
+[20:15] can write IM policies against that the benefit
+[20:17] of this of course is all of these show up in
+[20:18] your cloud trail logs, all of your other systems
+[20:21] and it's not just for AWS You can write this for
+[20:23] GitLab, GitHub integrations, Jira integrations. And
+[20:26] so this becomes this agent identity that you can have.
+[20:28] And what we did with crew is that you can give
+[20:33] each crew its own agent identity. And so you can say,
+[20:36] hey, your budget is however many credits a month.
+[20:40] Here's your identity. Here's the resources you
+[20:42] can talk to. And here's where you go through.
+[20:43] So then when your team logs into that crew, it
+[20:46] already has an identity. When it's doing work
+[20:49] on its own, triaging tickets, picking stuff up,
+[20:51] it's using that identity that's been vended.
+[20:53] This is just getting started with this, but I'm
+[20:55] really excited about this pattern. We've been
+[20:57] playing with an internal version of this for a
+[20:59] while, and having the agent have the identity
+[21:01] with attribution of who invoked it I think is a
+[21:04] really powerful concept, and the idea that you
+[21:06] don't have to long-live tokens on the machine,
+[21:10] and as
+[21:11] anyone's from the central teams or DevOps teams, you
+[21:14] can set this up. You can vend this out and create the
+[21:16] crews for all of your users, and because of the Kuro
+[21:18] login, your dev team just has to log in to crew and
+[21:21] they'll see everything. They don't have to worry about any
+[21:23] of this infrastructure, but it's actually the biggest
+[21:25] blocker that I run into when we try to deploy these.
+[21:28] So that came out. The last thing I want to show you on
+[21:30] some of the cool kind of new features around the shared
+[21:33] experience is now that we have this agent identity
+[21:35] and now that we can kind of make a crew with
+[21:37] multiple users in it, I've been working really closely
+[21:39] with the Slack team on our code experience. So
+[21:42] you can create custom Slack apps for each crew.
+[21:45] We'll eventually have a managed version of the app,
+[21:47] but we like the custom apps because you can basically
+[21:49] say team A crew, team B crew or, you know, Kiro A.
+[21:52] And if you haven't played with Slack code, it's
+[21:54] pretty neat. So this is a demo, just a to-do
+[21:57] list. They're demoing it at their booth now.
+[21:59] Very simple, good hello world app. It's
+[22:01] an open repo if you want to check it out.
+[22:04] But basically, we've wired in all the Slack code
+[22:07] capabilities into Crew and into Slack. So we've made a
+[22:11] bot named Kiro Crew. In this case, I'm just asking it
+[22:14] to, you know, let's add dark mode to the task app.
+[22:17] What's neat is with Slack code, there's
+[22:19] a new tool, which creates code channels.
+[22:23] And so Crew detected that. It kicked off a new
+[22:25] code channel. And so these are dedicated threads.
+[22:28] I'm sure you've seen lots of... This
+[22:30] actually pulls it out to a top level where
+[22:33] you can actually modify the instructions,
+[22:35] the agent that's being driven.
+[22:37] It actually has really nice output.
+[22:39] I talked about the conductor mode. This
+[22:41] runs in conductor mode by default.
+[22:43] So it'll tell you what workers are running.
+[22:46] We've onboarded to the Slack canvas. So in this
+[22:49] case, it's just one, but in my Discord example,
+[22:51] there would have been dozens of workers running.
+[22:53] And you can, it's not limited to this. You can
+[22:56] actually see all the work going on. So back in
+[22:57] this main thread, there was another example of
+[22:59] a chat going on that eventually led to a code
+[23:02] decision. You can just ask your crew questions.
+[23:05] It won't spin up that.
+[23:06] And then when you come back, because you're
+[23:08] working with a conductor, you're not going
+[23:09] to interrupt the main session loop. You
+[23:11] can just say, what's up? How are we doing?
+[23:13] And this one, it's a small code base.
+[23:15] This is actually filmed in real time.
+[23:16] It's pretty quick to read the sessions,
+[23:17] looking through what's going on.
+[23:19] And then we started pushing it with the
+[23:21] Slack team. Like, what more can we do?
+[23:22] And so one of the most common patterns that we
+[23:24] do, like Molly and I, we're always looking at the
+[23:26] UX. What does this look like? How do we verify?
+[23:29] So we can now publish artifacts directly into the
+[23:32] Slack. So in this case, it's looking through. It's getting
+[23:34] the PR ready. It's actually getting the evidence
+[23:37] ready. And so what it's going to do is post back an
+[23:39] artifact into this thread. I can actually see the UI,
+[23:43] see what it looks like. It's going to open the PR and
+[23:46] manage it. So without even leaving Slack, I can forward
+[23:49] this message to anyone on the team. We can see the
+[23:51] dark mode, light mode. Again, this is a simple example.
+[23:54] And then you've got nice actions you can
+[23:56] take. You can say, hey, just merge it.
+[23:58] Obviously, actually, a good example here,
+[24:00] this is using an agent identity. So this PR
+[24:02] opened on behalf of this Slack bot, basically,
+[24:06] not the human that invoked it. So the human had
+[24:08] to have access to that shared crew, and then
+[24:10] that crew had its own identity to take actions.
+[24:13] And again, this comes back to trust and what you
+[24:14] think you can do, and we think about the team angle
+[24:16] as a good way to do that. So Slack code, really
+[24:18] nice way to work with this. Of course, we are in
+[24:20] Teams and Discord as well, but these Slack channels
+[24:23] or code channels have been really game-changing.
+[24:27] So with that, Shared Crew has launched.
+[24:30] We've got some cool integrations with this.
+[24:32] I just want to take a few minutes to
+[24:33] talk about, one of the questions I get
+[24:34] asked a lot is, how do you all use Crew?
+[24:37] We're doing probably 2,000 PRs a week.
+[24:40] We have a lot of issues coming through all the time.
+[24:43] We're also working to slow down the change
+[24:45] to the product because it's pretty tempting.
+[24:46] We've got such an efficient system.
+[24:49] One of our biggest challenges now is how to keep
+[24:51] it stable. So you'll see more and more. We announced
+[24:53] the LTS version, which is a off by default
+[24:56] governed version. And the community vision will still
+[24:58] continue to be this wonderful experiment space.
+[25:01] But we run a shared crew called Crew Captain.
+[25:04] And the Crew Captain, you can see on the
+[25:06] left, I don't know if that's rendering fine,
+[25:07] but you can see that it's running crons,
+[25:09] things like assigned slot,
+[25:11] nightly red watch. It's running all the time on
+[25:14] specific jobs using a schedule. and the assigned
+[25:17] slots I'll talk a little bit about but it's
+[25:18] actually load balancing all of our dev team's issues
+[25:22] the on call is who works from here right now, they'll
+[25:24] come in, in this case I pulled a screenshot yesterday
+[25:27] but they were trying to get feedback and a couple
+[25:29] PRs posted that in, everyone on the team has access,
+[25:32] whoever's on call is the one that's actually
+[25:34] using it during that week and so the first
+[25:37] place is that this is the crew, all the memories
+[25:39] in there, everything that's going on, but
+[25:41] then we started to build in some things like
+[25:43] we built apps in here.
+[25:44] So we have the auto builder app.
+[25:47] We, from a crew perspective, have, if you
+[25:50] look at our backlog and our issues on GitHub,
+[25:52] we tag everything as T1, T2, T3, or T4.
+[25:55] T1 means it's a bug and the agent can handle it.
+[25:58] T2 means that it's a feature request that
+[26:00] the agent can probably handle. T3 means an
+[26:02] engineer needs to make the decision and
+[26:04] T4 means we as a group decide to build it.
+[26:07] That's all triaged by our crew. It's running all
+[26:10] the time and ticketing stuff, anything that is higher
+[26:13] than a T2 gets assigned. And so the engineering
+[26:16] team is working from their own crew, from their own
+[26:19] state machine, which is our task board.
+[26:21] But anything that can be fixed, the crew
+[26:23] will fix it. And this is the coolest part.
+[26:25] So this auto builder is always running,
+[26:27] picking up tickets that have
+[26:28] been decided that they're safe.
+[26:29] We have a bunch of stuff on the code review
+[26:31] side. Again, you can see it in the repo, but
+[26:33] we have UX review, first principle review,
+[26:36] quality. We have a bunch of checks. Enough
+[26:38] that we're pretty confident now that we
+[26:39] merge a lot. fully agentically to the end.
+[26:43] I've mentioned this, but operationally, we meet
+[26:45] every Monday to look at last week. Did
+[26:47] anything slip through? What do we need to adjust?
+[26:49] And then every Thursday, we meet to
+[26:52] review the roadmap. What do we need to
+[26:53] actually plan? And what are those T4s?
+[26:56] So this auto builder is just cranking all the time.
+[26:59] We have a bot that we've built that just cuts
+[27:01] releases. So the crew app gets a nightly build
+[27:04] every night. And it gets a weekly insider build. and
+[27:08] then that insider becomes stable the next week.
+[27:11] This bot is,
+[27:12] like, we're very glad we have this
+[27:15] crew. I don't know how we would do this
+[27:15] otherwise. It's constantly monitoring.
+[27:17] Is the pipeline read?
+[27:19] How do we cut the release? How do we write
+[27:21] the release notes? How do we keep this
+[27:22] going? And then it pings the on-call to kind
+[27:24] of verify everything before we post it out.
+[27:26] But that kind of rhythm, this is where you
+[27:28] can kind of see how bots fit in against a
+[27:29] session. Like, these are ongoing all the time,
+[27:32] and it gets better and better over time.
+[27:36] Another, now we have the other version is we've made
+[27:38] a crew captain app so this is from one of our devs um
+[27:42] who's on call they don't even have to go into that
+[27:45] remote machine unless they need to like tweak the bot or
+[27:47] something like that this is just showing them what is
+[27:49] their workload who's been assigned work they're kind
+[27:52] of helping see where they need to get involved and like
+[27:55] the mental model here is they've moved from like
+[27:57] pushing the code through to managing the system that pushes
+[28:00] the code through and some of that is pinging other
+[28:02] people pinging maintainers um if you ever open a pr
+[28:05] against crew and you leave it you'll probably get pinged
+[28:07] in two weeks that says, hey, it looks like this was
+[28:09] a good idea, but you gave up. We'll help take it over
+[28:11] and keep you credited. So we're trying to, everything's
+[28:13] automated, and we're trying to keep that automated.
+[28:15] But you can see here how apps with bots,
+[28:18] with sessions, kind of all comes together.
+[28:21] So as I mentioned, we run basically these daily routines,
+[28:25] which anyone can do. If you check out a shared crew,
+[28:27] I'd recommend this. First is triage. Triage your
+[28:29] issues. What are you seeing? What are you hearing? Can you
+[28:31] tag them? can you get enough confidence to take
+[28:34] something to green at least get a PR open we do have a human
+[28:39] ultimately merge most of our PRs but we're dialing
+[28:42] that gate back so the agent can take more stuff to prod
+[28:45] and prod in this case being our client
+[28:48] we can do that too because we keep watching post
+[28:51] release and that's why we have the nightlies so
+[28:53] we do have, again we talk about that more after
+[28:56] we give a digest out to the team, what the heck
+[28:58] did we build yesterday when you're dealing
+[29:00] with hundreds of PRs a day. It's kind of crazy
+[29:03] to try to keep up, so the digest really helps.
+[29:06] One of the most interesting things we did,
+[29:08] because we still, like the humans in the loop,
+[29:09] we're still curating this experience. We have a
+[29:11] Slack channel, an AWS with 30,000 developers,
+[29:14] and they're asking questions all the time. They're
+[29:16] sharing feedback, and we want to make sure,
+[29:18] you know, it's amazing. Anyone's taking time to
+[29:21] tell us stuff. So we never, we had the agent kind of
+[29:24] always autoresponding. Now we actually have the on
+[29:26] -call handling those messages, because we want it
+[29:29] to be human and stuff, but the agent's helping you
+[29:30] tell where to go respond and then of course the
+[29:34] humans in control when something doesn't look right
+[29:36] we basically think I mentioned the kind of the t1
+[29:39] through 4 which is in the bottom line here from a bug
+[29:42] small feature change behavior new concept urgent is that
+[29:46] doesn't matter we just human gets involved we're on
+[29:49] top of that and then while that's happening sort of
+[29:52] those that triage is balancing getting pushed down to
+[29:55] everyone at the top level we're you know issues come
+[29:58] in all the time. We're getting feedback from Slack,
+[30:00] emails, elsewhere. That gets triaged
+[30:03] by our crew and then it's tracked.
+[30:05] And that loop has been really powerful for us.
+[30:08] We started with the triaging and migrated up
+[30:10] and I think that's something, as you think about
+[30:12] more and more putting agents remotely and
+[30:15] pushing them through, that this becomes valuable.
+[30:18] And as I mentioned this, we are now at the point where
+[30:20] we have enough faith in our multi-agent review cycle
+[30:25] that if it's a T1 and it passes all the tests
+[30:28] and none of our reviewers have feedback,
+[30:30] the agent has the permission to merge that.
+[30:33] That is
+[30:34] ultimately a huge volume of our merged PRs
+[30:37] because it's the little things. Like this input
+[30:39] box background text was the wrong color or
+[30:42] bump a dependency and it didn't break anything.
+[30:45] The bot is owning that.
+[30:48] And this is what we're looking back on. What
+[30:50] got through that shouldn't have got through
+[30:51] and we're always tuning this. But that's
+[30:53] one of the most powerful parts for this.
+[30:56] What's really changed for me, I have
+[30:57] probably 500 PRs merged against
+[30:59] KuroCrew, which is maybe unique as a PM.
+[31:04] But I've shifted now because of our system. It's
+[31:07] actually faster for me to just be opening issues.
+[31:09] So more recently, I've started opening
+[31:11] just issues. I'll be in a customer
+[31:13] call, and I actually have an issue bot.
+[31:15] And my mean time to merge to main is two days now.
+[31:18] No one's talking to me. There's no I.O. Like, if I'm
+[31:20] blocked in some way, it'll come to me and say, your
+[31:22] issue sucked. You should have given more context.
+[31:25] but it's automated and that magic is like we I'll
+[31:29] talk to a customer it's like we want to reach out to
+[31:30] you because we submitted an issue on Monday and you
+[31:32] had it fixed by Wednesday and the nightly like how are
+[31:35] you doing that so it's earning some trust but it's
+[31:36] also helping us go through it so you can kind of see
+[31:39] this evolution crew crew grew into a team world and
+[31:42] now we're trying to figure out what it means to play
+[31:44] as a team so I want to hand it over to Molly who's
+[31:46] going to talk a little bit more about design's role
+[31:48] PM's role and what we're really seeing as you know as
+[31:51] these as crew and these agents change how we work?
+[31:54] Yeah, this is Carla Hutchman.
+[31:57] Design is a part of the team that's building software,
+[32:00] and so it's really critical that we are participating
+[32:02] in the same way as the rest of the team. We are
+[32:05] no longer an upstream sort of checkpoint that engineers
+[32:10] need to get mock-ups from design to then hand off,
+[32:13] but we can play as a part of the team in so much of
+[32:17] the same way. And so we've had to really rethink the
+[32:19] way that designers and research all participate in
+[32:23] the team with crew specifically. So I'm going to talk
+[32:25] a little bit about how we are doing that right now.
+[32:27] So like Kyle and other PMs within our space, designers
+[32:32] and researchers are merging our own PRs. And we
+[32:36] have around 130, 150 that our team has merged in
+[32:40] the past couple of months, which considering that
+[32:42] we're shipping hundreds a day doesn't seem significant,
+[32:46] but we're talking about designers that didn't
+[32:48] know what PR stood for, before they joined the team.
+[32:51] So this is really showing a shift in the way that we
+[32:54] interact. We're not just handing things off. We are
+[32:57] actively participating. And this works super well for, as
+[33:01] we talk about those tiers, those tiers were issues
+[33:05] that have a very clear outcome. Maybe I see something
+[33:09] in the UI that's not functioning the way that I think
+[33:12] it should, has confusing copy, or just something's a
+[33:15] little bit off about the way that it got built. That's
+[33:19] something that if I see it, I can go fix it. And I have
+[33:21] full control to be able to go submit that PR myself.
+[33:24] Which means that PMs and designers
+[33:28] are operating like engineers.
+[33:29] But what makes that safe is the systems we've built
+[33:32] in place. The CI, the tests that we have, and
+[33:35] crew captain being able to triage and make sure
+[33:38] that what we are inputting as designers is actually
+[33:41] going to pass and is built the right way. we have
+[33:46] all these tests so that we can be confident that
+[33:48] we're building safe elements into our code base.
+[33:52] Now, that works really well for some of those smaller
+[33:55] fixes, for things like just kind of pure front-end
+[33:57] changes. I think we're very confident with having designers
+[34:00] do that. But when we talk about much larger features,
+[34:03] things that we want to spend the human time getting
+[34:06] right, those things, we still want to slow down and
+[34:10] take that through a sort of normal design process.
+[34:13] but that normal design process looks very differently.
+[34:16] So how we used to do it is if I can
+[34:20] get his attention long enough to write
+[34:22] a doc about feature requirements,
+[34:25] but we look to RPM to define what
+[34:28] feature we're actually building.
+[34:29] And the Amazon culture, we do a lot of writing
+[34:32] that down, but sometimes that could be for
+[34:34] smaller features as simple as a DM Slack thread
+[34:37] about what it is that we're gonna be building.
+[34:39] For bigger ones, that's maybe a few meetings
+[34:42] where we're talking about what we're building.
+[34:44] From there, in this earlier model,
+[34:48] whenever we have gaps in our knowledge, that's
+[34:50] when we do user research. We want to get in
+[34:52] front of the humans to understand what are their
+[34:54] problems or have them test out some concepts
+[34:57] to see how our idea is resonating with them.
+[34:59] And that's a pretty hands -on, very lengthy process
+[35:03] where we're spending a lot of human hours, very
+[35:05] purposefully, with our users to understand what
+[35:08] they're doing. But then researchers have to spend hours
+[35:11] and hours sifting through those insights. And this
+[35:13] takes days for them to synthesize. And it's such
+[35:16] a manual process. And we're all so eager to get
+[35:18] the insights that it's really hard to wait that long
+[35:21] to find out what did we learn from the research.
+[35:23] But once the research has been done, then that's
+[35:26] usually where a designer comes in to do concept models
+[35:28] or just draw out at a very high level what are our
+[35:31] user flows. That's a really good point in the
+[35:33] process where we are once again as a team, engineering,
+[35:36] PM, and UX, all aligning on what it is we're building
+[35:40] and making sure it's still fits the original
+[35:42] customer problem and is addressing the right things.
+[35:44] And then we move on to static
+[35:46] mock-ups, Figma mock-ups.
+[35:48] Designers are typically in Figma or other tools
+[35:51] designing what that's going to look like. But
+[35:53] even with the best, most robust design system and
+[35:57] tooling to have your Figma look as much like
+[36:00] your actual product, it's still a completely
+[36:02] separate system. And creating a mock-up is a very
+[36:04] manual process in which the designer is having to
+[36:07] go in and move the elements around themselves.
+[36:12] Even with AI, this is still a separate
+[36:14] system from the actual code base.
+[36:16] So finally, after finishing those mock-ups,
+[36:19] designers will hand off the mock-ups to
+[36:21] engineering, and here we have another
+[36:23] point where there's human interpretation.
+[36:26] The engineer has to look at
+[36:28] what the designer has built,
+[36:29] interpret that themselves, and then build
+[36:31] it into the system. So all the way through,
+[36:35] there are a couple of big issues with that existing
+[36:38] process. And the first is that mock-ups take forever.
+[36:41] It's something that can take
+[36:43] weeks and it always feels,
+[36:45] even with teams that trust and value UX, it can
+[36:50] still feel like a slowdown or people get impatient,
+[36:53] that why is this taking weeks or why is this, and
+[36:55] part of that is just that it's a manual process.
+[36:58] And when we have to do mock -ups of those flows, it's
+[37:03] really easy for edge cases to get missed. We prioritize
+[37:06] the most important ones, which means that some things
+[37:09] fall off at the bottom and we don't have time to flow
+[37:11] out exactly what the specific edge case looks like.
+[37:14] Next, when we hand that off to engineers,
+[37:17] it's very possible they read them differently,
+[37:19] that they make shortcuts in their own
+[37:21] understanding, or they just implement it wrong,
+[37:24] has happened in a time or two.
+[37:26] And so that's something that it ends up resulting
+[37:31] in many rounds of iteration where the designer
+[37:33] sees what the engineer end up building and saying,
+[37:36] no, that's not quite right. I need you
+[37:37] to use this component instead of this.
+[37:39] And so this whole model just takes a lot more
+[37:42] wall clock time and especially that iteration
+[37:45] loop can be really unpredictable of you get
+[37:47] towards the end, the mock -ups are done, we know
+[37:49] what we want to build and then you end up with,
+[37:51] oh, it's another day to do that iteration.
+[37:56] So now with agents, we are shifting that model
+[37:59] to tighten up and use agents at every step of
+[38:02] the way. Not speaking to the product definition,
+[38:05] just starting from where UX comes in, we're now
+[38:09] using agents to help with that research synthesis.
+[38:12] So instead of a human having to go through all of
+[38:14] the transcripts of every session that they did,
+[38:16] this is something that AI can do in a few hours.
+[38:20] We're also experimenting with synthetic personas.
+[38:23] So telling an agent to act as a certain type of
+[38:26] user and to crawl through the software to figure out
+[38:30] what are the things that this type of user would
+[38:32] get stuck on or problems that the UI is causing.
+[38:36] And in this way, just giving us more, just amplifying
+[38:39] the amount that we can do with just a few humans.
+[38:43] Now, instead of Figma mockups, and this is my
+[38:46] favorite shift in how we've been working, is we can work
+[38:49] directly from the actual code. So being able to
+[38:51] create our own branches and create prototypes that
+[38:54] are based on the real working software instead of
+[38:57] a visualization in a different format of what that
+[39:01] software looks like. This also means that we can
+[39:04] capture so many more of those edge cases because to
+[39:07] build a prototype is so much less costly than it
+[39:10] was the human wall clock hours of working in Figma.
+[39:14] And so these working prototypes, we can get a
+[39:17] working prototype and talk about it as a team so
+[39:20] much earlier to drive that alignment too. So some
+[39:22] of those iteration loops that used to go all the
+[39:25] way down and take the engineer building it for
+[39:27] us to have a conversation about maybe something we
+[39:30] didn't quite agree on or we wanted to change.
+[39:32] Now we're able to do that way earlier in the flow
+[39:35] as a way at the prototype stage long before we actually
+[39:39] build it. Even though it's actually built in code,
+[39:42] it may be code that we're willing to throw away because
+[39:44] we know it's for alignment rather than for merging.
+[39:48] Another, so I talked about designers actually
+[39:52] pushing their own PRs, but we're also experimenting
+[39:54] with designers creating the issues that
+[39:57] then get handed off to either just directly to
+[40:00] an agent or to an engineer working with agents.
+[40:02] And within these issues, the great thing is that the
+[40:06] handoff can be a lot bigger than the handoff would
+[40:08] be to a human. So yes, humans will read these issues
+[40:11] and see sort of the summary of what is it that we are
+[40:14] trying to solve, but we can pack that with a lot more
+[40:17] mock-ups and prototypes or just create many issues
+[40:19] in order to capture the full breadth of everything
+[40:22] that we want to be building as part of that solution.
+[40:25] And then the handoff there, it also becomes less
+[40:29] about the human trying to take the context that they
+[40:32] have and hand it off to another human who has to
+[40:34] interpret it. And instead, we can have agents prepare
+[40:37] that handoff for another agent or even simplify
+[40:40] that so that it's easy to read for the engineer.
+[40:44] And skipping over the engineer, obviously,
+[40:46] are using agents to actually build. But at the
+[40:50] end of this whole pipeline, we're really
+[40:53] confident in what gets built because we actually
+[40:55] have UX checks built into those automations.
+[40:58] And sometimes these UX checks are
+[41:00] better than UX designer humans,
+[41:02] particularly in things that are little,
+[41:04] that are things like accessibility contrast standards.
+[41:09] That's something that I've had the UX check catch
+[41:12] that in a great way. It's something that maybe I was
+[41:15] just moving fast and didn't think to check that
+[41:16] before when I was working locally. And so we can be
+[41:19] really confident both on all the changes that we made up
+[41:22] to here going through and sort of passing those
+[41:25] checks, but also that if things changed a little bit
+[41:28] when the engineer actually built it, that those might
+[41:30] get caught by those UX checks as well. And if those
+[41:32] UX checks fail, sometimes the engineer will come to
+[41:35] UX design and say, how do I fix this? And so instead
+[41:37] of that big iteration loop, we get tighter and tighter
+[41:40] little loops at the point that just makes it more
+[41:44] effective for us to solve those problems. problems.
+[41:49] So overall, what used to take weeks, and I put about
+[41:55] two weeks here, but truly that's for maybe a small
+[41:57] to moderate sized feature. For some features,
+[42:00] this process used to take months. And so now with using
+[42:04] crew and using agents in the way that we do, we
+[42:07] have been able to shorten that actual life cycle to
+[42:11] a few days, or in some cases, even a few hours. If
+[42:16] I know what I'm building, I can prepare an issue
+[42:18] in just a few hours and hand that off to an engineer
+[42:21] who is able to build it within just a few hours.
+[42:23] Of course, there's always going to be exceptions
+[42:25] to this, but largely that just large amount
+[42:28] of wall clock time has greatly decreased.
+[42:34] And now, as Kyle talked about how we're optimizing
+[42:37] to use shared crews, this is something that is even
+[42:39] tightening that loop because the context is starting
+[42:42] to live in one place. So what used to be the PM working
+[42:46] with their crew, the designer working with their
+[42:48] crew, and the engineer working with their individual
+[42:51] crew, each with their specific context and memories.
+[42:54] Now with a shared crew, that can be one
+[42:58] session, one bot, or just shared memory within
+[43:00] one shared crew. So the product definition,
+[43:04] the concepts and the UI are all built in the same
+[43:06] place. The engineer working with that agent doesn't have
+[43:09] to go access something else in order to see the mock
+[43:12] -ups or see the prototypes, they're able to see it
+[43:14] within that same session because it was built there.
+[43:17] And so, again, those loops are just getting tighter
+[43:20] and tighter because we don't even have to guide them.
+[43:23] The agent is essentially just referring to its own
+[43:25] context rather than having to worry about handoff.
+[43:30] In fact, we actually built
+[43:32] this talk in a shared crew.
+[43:33] And, you know, this is a new process for us. So there
+[43:36] were still some parts that took, that were outside
+[43:40] of the process that we are trying to move towards so
+[43:43] what this started with was that kyle worked with his
+[43:46] crew to write up a quick brief of what it was the
+[43:49] outline of what we were going to talk about he we then
+[43:52] hopped on a call to discuss and while we were on that
+[43:54] call we had an ai summarizer taking a transcript and
+[43:58] also taking away action items from that from that
+[44:01] call we then realized oh let's use a shared crew for
+[44:04] this so we uploaded kyle the context from kyle's crew
+[44:07] had it output a oh this is what I built and this is
+[44:10] what I was working on with Kyle we uploaded that along
+[44:13] with the transcript and the action items from our
+[44:17] call and we put that into shared crew and said hey do
+[44:21] a next version based on all the things that we said
+[44:24] that we would do in this on this call so even getting
+[44:28] just from us talking about what we wanted to change
+[44:31] without the shared crew that might be me going to my
+[44:35] crew saying make these changes or here's this list
+[44:38] of things that I want you to do and again we would
+[44:40] have to do this sort of throw it back and forth over
+[44:42] the wall but with the shared crew that was one
+[44:44] session and we worked in this way that I would make some
+[44:48] changes within that session and then Kyle might
+[44:51] log on a couple hours later and make his changes and
+[44:54] when I returned to it I would say hey what did Kyle
+[44:57] change and it would give me a summary the way that
+[44:59] I wanted it to summarize, because that was how I
+[45:01] prompted it, of what had changed. That saved us from
+[45:05] Kyle, from me bugging Kyle to try and get him to tell
+[45:08] me what he changed, or from us having an alignment
+[45:10] meeting to try and talk about all of those changes.
+[45:15] So this has saved us many hours already, and if
+[45:20] we zoom out from maybe preparing a talk is a light
+[45:23] example but when we think about how we are going
+[45:25] to do this with with a big software um a feature
+[45:29] we are anticipate saving a lot of time on these
+[45:33] continuous alignment meetings because that knowledge
+[45:35] transfer can happen directly with the the
+[45:38] shared crew with that with that agent or bot uh in a
+[45:41] way that I may like to interpret information in
+[45:45] a certain way and I can just prompt the crew to
+[45:47] to give it to me that way uh so the shared crew
+[45:50] really becomes that shared brain across the project
+[45:52] in a way that we didn't have access to before.
+[45:55] We don't have to do the knowledge
+[45:56] transfers. I talked about no throwing it
+[45:58] over the fence to the other discipline.
+[46:00] These handoffs become less about handing off and more
+[46:03] about getting everyone in the same place. So it's
+[46:05] less about like somebody's going to work on something,
+[46:08] move over and give it to somebody else, but
+[46:10] more like we all have a seat at the table and
+[46:12] the work is happening right in front of us.
+[46:15] And version management. We saved a lot of time of
+[46:18] going back and forth on version management. Of course,
+[46:21] they're still versioning within the deck within
+[46:24] crew, but whenever I go to interact with that shared
+[46:26] session, I was fully confident that I was working
+[46:29] on the latest one instead of having to chase down,
+[46:31] okay, which deck was it? Did I download it? Was it on
+[46:34] the shared PowerPoint? Trying to figure that out.
+[46:37] So overall, from a UX and design and research
+[46:40] perspective, we have become a part of the software
+[46:44] team in a way that we haven't before. We've always
+[46:47] contributed to software, but it's had to be in
+[46:50] this sort of cascading or more waterfall approach.
+[46:53] And now we are able to participate by just
+[46:57] using crew in the same way that our engineers are.
+[47:00] Yeah. Thanks, Molly.
+[47:03] So we, as you're seeing, I think the reason Molly and
+[47:07] I, we decided to do this talk together because it wasn't
+[47:09] just the transformation of the engineering. It's
+[47:11] just how we build product has changed. And it's not that
+[47:14] we're not working as much as we ever worked. it's
+[47:16] instead of us like we spent way more time on the content
+[47:19] of today and hopefully it was useful versus actually
+[47:21] making the slides a certain way or something like that
+[47:24] and that the handoff is a big deal the problem is I
+[47:26] see nothing even a problem but the reality is everyone's
+[47:28] at a different point in this kind of phase I think
+[47:32] there's something really powerful and I would recommend
+[47:34] whether it's on a local machine or something like
+[47:36] get an agent to start doing some stuff for you have it
+[47:39] run see how long it can just be on and going that's
+[47:41] what I usually recommend as a starting point for this
+[47:43] stuff and start building it up. Start thinking about how
+[47:46] you move that off your machine. I know we talked a
+[47:48] lot about it on the local work. I think local work is
+[47:50] incredibly powerful. I do a lot of the local work too
+[47:52] but that always on, that review agent, that thing, put
+[47:55] it on your team. Have it like look for stuff. Have it
+[47:58] connected to a Slack or Teams channel and find
+[48:00] feedback from your user groups. That's a really
+[48:03] nice way to start to play with this because
+[48:04] what you're seeing, what we're presenting today took
+[48:06] six months and it's ongoing. We're still learning and
+[48:10] learning. So I don't expect to turn this on right away.
+[48:12] But you'll build this up over time. Like, where do
+[48:14] you want to put this data? Where is your system of
+[48:16] record? What are your decisions? What's great is,
+[48:19] kind of to Molly's point on mock-ups are fine, but
+[48:22] actual prototypes matter. Same was for this workflow.
+[48:25] Like, I mentioned the identity thing.
+[48:27] A year ago, we were pushing out these autonomous
+[48:29] agents, thinking about these web-based things.
+[48:31] And no one had thought about the identity. It made
+[48:35] sense. An agent could do this work. But it's like,
+[48:36] well, how do you sandbox it? How do you do this stuff?
+[48:38] So for your teams, actually building this up and
+[48:41] leveling it up, you're going to run into issues.
+[48:42] you're going to run into access controls I was talking
+[48:44] to a customer yesterday that has 2200 repos for
+[48:48] their platform as a service and I don't understand how
+[48:51] they do it but the agent can't see everything so
+[48:53] like you're going to hit bottlenecks that are just
+[48:54] local to your setup but you progress through it that's
+[48:57] kind of the idea and the end state is ideal you
+[48:59] have agents that have identities that have permissions
+[49:01] that basically can drive the work end to end um
+[49:05] but yeah with that uh if you're curious you can check
+[49:07] it out curio.dev slash crew we're on github as well
+[49:10] would love any issues you have, please file them
+[49:14] or get PR ideas. Happy to get that merged.
+[49:16] But yeah, I really appreciate everyone's time today.
+[49:19] Taking time to hear about our little
+[49:21] journey on building a shared environment.
+[49:23] Yeah, thanks again.
