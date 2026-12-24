@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:07:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:38:20 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -107,12 +107,12 @@
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html</link>
       <description><![CDATA[At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster…]]></description>
       <guid isPermaLink="false">4AiKCcx825g</guid>
-      <pubDate>Wed, 02 Dec 2026 20:16:28 +0000</pubDate>
-      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_podcast.mp3" length="28061568" type="audio/mpeg" />
+      <pubDate>Thu, 24 Dec 2026 05:38:14 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_podcast.mp3" length="13459392" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>PodSlacker</itunes:author>
-      <itunes:duration>1753</itunes:duration>
+      <itunes:duration>1682</itunes:duration>
       <itunes:episode>30</itunes:episode>
       <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_script.txt" type="text/plain" />
     </item>
