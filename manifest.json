@@ -364,19 +364,21 @@
     "title": "Microsoft Build 2026 | Satya Nadella Opening Keynote",
     "video_url": "https://www.youtube.com/watch?v=FFMm454fxNA",
     "published_at": "2026-06-02T23:18:44.2067032+00:00",
-    "last_republished_at": "2026-06-04T01:54:30.6381235+00:00",
+    "last_republished_at": "2026-12-24T05:07:00.2918309+00:00",
     "hosts": 2,
     "host1_name": "MIKE",
     "host2_name": "JORDAN",
     "num_frames": 18,
     "llm_model": "gpt-4o",
     "tts_engine": "openai",
-    "voice_host1": "onyx",
-    "voice_host2": "nova",
+    "voice_host1": "cedar",
+    "voice_host2": "marin",
+    "tts_model": "gpt-realtime-2.1-mini",
+    "tts_speed": 1,
     "audio_url": "https://podslacker.com/slackcasts/Microsoft Build 2026/microsoft_build_2026_opening_keynote_FFMm454fxNA_podcast.mp3",
-    "audio_file_size_bytes": 5403840,
-    "audio_duration_seconds": 270,
-    "episode_summary": "The Microsoft Build 2026 Opening Keynote, hosted by Satya Nadella and accompanied by prominent figures in the tech industry, delves into the latest innovations and strategic directions of Microsoft. The event underscores the expanding role of AI across various platforms like Windows and Azure, and\u2026",
+    "audio_file_size_bytes": 3629376,
+    "audio_duration_seconds": 453,
+    "episode_summary": "The video presents the Microsoft Build 2026 conference, specifically the opening keynote by Satya Nadella, CEO of Microsoft. The focus of the event is on the advancements in AI technology and how developers can harness these technologies to create innovative solutions. Microsoft emphasizes the\u2026",
     "episode_number": 20
   },
   "Google Gemini Webinars/the_gemini_enterprise_roadmap_amer_Kcy2V_XHEh0_page.html": {
@@ -406,7 +408,7 @@
     "tts_engine": "kokoro",
     "voice_host1": "af_heart",
     "voice_host2": "am_michael",
-    "episode_number": 21
+    "episode_number": 29
   },
   "AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html": {
     "title": "AWS re:Invent 2026 - Developer Keynote",
@@ -424,7 +426,7 @@
     "audio_file_size_bytes": 28061568,
     "audio_duration_seconds": 1753,
     "episode_summary": "At the AWS re:Invent 2026 Developer Keynote, AWS\u2019s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster\u2026",
-    "episode_number": 21
+    "episode_number": 30
   },
   "AWS reInvent 2026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html": {
     "title": "AWS re:Invent 2026 - CEO Keynote with Matt Garman",
