@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:38:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:54:17 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -51,7 +51,7 @@
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html</link>
       <description><![CDATA[AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS…]]></description>
       <guid isPermaLink="false">0wajYQ2eZGA</guid>
-      <pubDate>Thu, 03 Dec 2026 22:48:58 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 16:46:57 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_podcast.mp3" length="29751168" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -65,7 +65,7 @@
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html</link>
       <description><![CDATA[At the AWS re:Invent 2026 Partner Keynote, AWS partner chief Ruba Borno used migration, Marriott’s hotel systems overhaul, and Presidio’s internal AI rollout to argue that agents pay off when teams redesign the work, not when they automate the same steps. Marriott’s Drew Pinto and Presidio’s Bob…]]></description>
       <guid isPermaLink="false">lphJhplchWQ</guid>
-      <pubDate>Thu, 03 Dec 2026 13:20:44 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:41:13 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_podcast.mp3" length="30615552" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -115,6 +115,20 @@
       <itunes:duration>1682</itunes:duration>
       <itunes:episode>30</itunes:episode>
       <podcast:transcript url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_script.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Stop over engineering your AI dev setup and just start</title>
+      <link>https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_page.html</link>
+      <description><![CDATA[This is a Next '26 GDE Lounge interview in which Aja Hammerly talks with Richard Seroter about how he actually uses Google's AI developer tooling day to day. Rather than surveying the whole product portfolio, the conversation focuses on Seroter's real workflows: keeping a CLI open for one-off…]]></description>
+      <guid isPermaLink="false">nupw_OHAL9I</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:11 +0000</pubDate>
+      <enclosure url="https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_podcast.mp3" length="6572544" type="audio/mpeg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>PodSlacker</itunes:author>
+      <itunes:duration>821</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <podcast:transcript url="https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_script.txt" type="text/plain" />
     </item>
     <item>
       <title>Microsoft Build 2026 | Satya Nadella Opening Keynote</title>
