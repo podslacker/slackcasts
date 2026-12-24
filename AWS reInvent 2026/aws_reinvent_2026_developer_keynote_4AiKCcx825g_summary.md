@@ -5,6 +5,10 @@
 
 ---
 
+# AWS re:Invent 2026 - Developer Keynote
+
+
+
 ## Overview
 
 At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster ways to check their work, set permissions outside the model, and keep people responsible for what ships. The new Amplify was the most immediate deployment news, but Project C2 was the most consequential announcement: AWS says it used the underlying technique to find nearly 800 reproducible bugs across 22 open-source databases and storage systems. For teams that own concurrent or distributed code, that makes the gated preview worth testing against a known failure class—not treating it as proof that the code is correct.
@@ -162,7 +166,7 @@ At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson,
 
 ## Podcast Script
 
-**MIKE:** Welcome to Episode 21 of SlackCasts by PodSlacker — where AI does the watching so you can do the listening. If you want a richer experience with today's episode, visit PodSlacker dot com slash SlackCasts — you'll find a written summary, key frame moments from the video, and an interactive AI chat to explore the topic as deep as you like. Now let's get into it.
+**MIKE:** Welcome to Episode 30 of SlackCasts by PodSlacker — where AI does the watching so you can do the listening. If you want a richer experience with today's episode, visit PodSlacker dot com slash SlackCasts — you'll find a written summary, key frame moments from the video, and an interactive AI chat to explore the topic as deep as you like. Now let's get into it.
 
 **MIKE:** At the AWS re:Invent twenty twenty-six Developer Keynote, AWS vice president and distinguished engineer Marc Brooker asked, “What can one developer do?” Developer advocates Eric Johnson and Martin Beeby took on deployment and team workflows, and applied sciences director Neha Rungta explained what has to stay outside an agent’s control.
 
