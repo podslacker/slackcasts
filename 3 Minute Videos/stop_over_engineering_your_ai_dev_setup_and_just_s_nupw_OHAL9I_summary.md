@@ -1,9 +1,13 @@
 ﻿# Stop over engineering your AI dev setup and just start
 
 **Source:** https://www.youtube.com/watch?v=nupw_OHAL9I  
-**Video ID:** `nupw_OHAL9I`
+**Video ID:** `OHAL9I`
 
 ---
+
+# Stop over engineering your AI dev setup and just start
+
+
 
 ## Overview
 This is a Next '26 GDE Lounge interview in which Aja Hammerly talks with Richard Seroter about how he actually uses Google's AI developer tooling day to day. Rather than surveying the whole product portfolio, the conversation focuses on Seroter's real workflows: keeping a CLI open for one-off grounded questions, orchestrating Antigravity, a browser, and Stitch together to build frontends he could never hand-write, and using agents to learn unfamiliar frameworks and languages. The through-line is that the tooling's value is trusted, current information plus compressed learning loops, not elaborate harness setups. The video closes with Seroter's advice for beginners: pick one entry point, ship something, and expand your setup only after accumulating wins.
@@ -65,7 +69,7 @@ This is a Next '26 GDE Lounge interview in which Aja Hammerly talks with Richard
 
 ## Podcast Script
 
-**JORDAN:** Welcome to Episode 21 of SlackCasts by PodSlacker — where AI does the watching so you can do the listening. If you want a richer experience with today's episode, visit PodSlacker dot com slash SlackCasts — you'll find a written summary, key frame moments from the video, and an interactive AI chat to explore the topic as deep as you like. Now let's get into it.
+**JORDAN:** Welcome to Episode 29 of SlackCasts by PodSlacker — where AI does the watching so you can do the listening. If you want a richer experience with today's episode, visit PodSlacker dot com slash SlackCasts — you'll find a written summary, key frame moments from the video, and an interactive AI chat to explore the topic as deep as you like. Now let's get into it.
 
 **JORDAN:** So today we've got a short one from the Next '26 GDE Lounge — about nine and a half minutes — where Aja Hammerly sits down with Richard Seroter and asks the question that rarely gets asked at these events: do you actually use this stuff? Not a portfolio tour, an actual workflow confession. And the through-line is genuinely counterintuitive — it's trusted current information and compressed learning loops, not some elaborate multi-harness rig.
 

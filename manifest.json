@@ -400,7 +400,7 @@
     "title": "Stop over engineering your AI dev setup and just start",
     "video_url": "https://www.youtube.com/watch?v=nupw_OHAL9I",
     "published_at": "2026-11-25T05:28:21.2697822+00:00",
-    "last_republished_at": "2026-12-24T05:54:27.412489+00:00",
+    "last_republished_at": "2026-12-24T16:54:11.7877858+00:00",
     "hosts": 2,
     "host1_name": "JORDAN",
     "host2_name": "MIKE",
@@ -409,6 +409,9 @@
     "tts_engine": "kokoro",
     "voice_host1": "af_heart",
     "voice_host2": "am_michael",
+    "audio_url": "https://podslacker.com/slackcasts/3 Minute Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_podcast.mp3",
+    "audio_file_size_bytes": 6572544,
+    "audio_duration_seconds": 821,
     "episode_summary": "This is a Next \u002726 GDE Lounge interview in which Aja Hammerly talks with Richard Seroter about how he actually uses Google\u0027s AI developer tooling day to day. Rather than surveying the whole product portfolio, the conversation focuses on Seroter\u0027s real workflows: keeping a CLI open for one-off\u2026",
     "episode_number": 29
   },
