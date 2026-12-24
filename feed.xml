@@ -5,7 +5,7 @@
     <link>https://podslacker.com/slackcasts/</link>
     <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:56:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:45:05 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -51,7 +51,7 @@
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html</link>
       <description><![CDATA[AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS…]]></description>
       <guid isPermaLink="false">0wajYQ2eZGA</guid>
-      <pubDate>Thu, 24 Dec 2026 16:46:57 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 17:12:34 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_podcast.mp3" length="29751168" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -107,7 +107,7 @@
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html</link>
       <description><![CDATA[At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster…]]></description>
       <guid isPermaLink="false">4AiKCcx825g</guid>
-      <pubDate>Thu, 24 Dec 2026 16:56:48 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 17:44:58 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_podcast.mp3" length="13399104" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
