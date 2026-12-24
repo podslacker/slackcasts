@@ -1,4 +1,4 @@
-﻿[00:00] AJA HAMMERLY: Hi, it's Aja again,
+﻿﻿[00:00] AJA HAMMERLY: Hi, it's Aja again,
 [00:01] and we're here at Next in the GDE Lounge.
 [00:04] We're going to be talking today with Richard Seroter about AI
 [00:07] DevTools.
