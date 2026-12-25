@@ -15,6 +15,7 @@
 
 | Video | Published | Transcript |
 |-------|-----------|------------|
+| [Beyond code generation: accelerating the entire SDLC on AWS](https://podslacker.github.io/slackcasts/AWS reInvent 2026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_page.html) | 2026-12-25 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_transcript.txt) |
 | [AI discipline: UCLA's data foundation and framework for saying no](https://podslacker.github.io/slackcasts/AWS reInvent 2026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_page.html) | 2026-12-25 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_transcript.txt) |
 | [10x or bust: How Amazon's Frontier teams ship with Kiro](https://podslacker.github.io/slackcasts/AWS reInvent 2026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html) | 2026-12-25 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_transcript.txt) |
 | [AWS re:Invent 2026 - Developer Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html) | 2026-12-02 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_transcript.txt) |

@@ -1,0 +1,1080 @@
+﻿[00:00] Hey everyone, how's it going?
+[00:02] Hope you're having an amazing time at reInvent.
+[00:05] Almost there, lots of information
+[00:07] overload I'm pretty sure.
+[00:09] Just curious, how many are going to replay?
+[00:13] Not that many, okay.
+[00:15] But hey, thanks for joining us at DVT307 where we go
+[00:21] ahead and share a little bit about our opinions on how
+[00:25] to leverage AI as you sort of go beyond developer
+[00:29] productivity across the SCLC. Very quickly, my name is Adnan
+[00:33] Bilwani. I am one of the Kiro business leads at AWS.
+[00:38] With me, I've got my colleague, Orion Bachman,
+[00:41] who is a SME and solutions architect for Kiro.
+[00:45] And then really excited to actually have Tony
+[00:47] Patino here as well, who is the principal enterprise
+[00:51] architect at Transamerica to talk a little
+[00:53] bit about how they're doing things, give you
+[00:55] a little bit more of a real-world conversation.
+[00:57] very quickly let's go through the agenda so the idea
+[01:01] is let's go through and just take a minute and
+[01:04] figure out sort of where we are today and as we talk
+[01:07] about what we think the roadmap looks like today
+[01:11] for folks we'd love for you to sort of just think
+[01:13] about where you are as an individual and as your team
+[01:16] and organization as well because it would actually
+[01:19] make this more interesting as we walk through it.
+[01:21] Very quickly,
+[01:23] share an opinion of how we are looking at going beyond
+[01:26] code generation. I am sure this week for you has
+[01:30] been filled with conversations around software
+[01:32] factories and frontier engineering and AI factories. Let's
+[01:35] talk a little bit about how you look at that from
+[01:38] an organization or from a team perspective as well.
+[01:42] Ryan has been working on software factories and getting
+[01:45] all the agents together, so I think he's really
+[01:46] looking forward to deep diving and to showing what he's
+[01:49] got for you and demo it and then with transamerica let's
+[01:52] go through the nitty-gritty details right the the the
+[01:55] important stuff the the context the governance how
+[01:57] do you sort of set that up as you go through some of
+[02:00] this as well okay so if you if you pin a pin in this I'm
+[02:05] sure you've seen variations of this conversation um
+[02:08] this week but 2024 right was the era of sort of the ai
+[02:14] assistants right your unit of work was lines of code
+[02:17] and practically you were the author right as you go
+[02:21] through and it helped you sort of you know do things
+[02:23] faster as you worked in your ide as you worked through
+[02:26] 2025 for all of us who've been sort of playing the ai
+[02:29] game for a little bit right looked at that and it was
+[02:32] all about sort of the agentic ai conversation and unit
+[02:35] of work quickly became a task right or as you walk
+[02:40] through your role changed from literally doing most of
+[02:44] the work to becoming sort of that reviewer and and I
+[02:48] might say as a steer or a guide to that ai as it goes
+[02:51] through as well and in 2026 is all about bin autonomy
+[02:56] right we've been running agents for hours we've been
+[02:59] running agents in parallel as we go through um and the
+[03:02] unit of work has actually kind of change, right? It's
+[03:04] not a task anymore. It's an outcome or a goal that you're
+[03:07] trying to run. It then figures out those tasks for
+[03:10] you. And the idea is that your role is starting to
+[03:13] change from, you know, more of an architect of that system
+[03:18] and keeping that system alive and well and feeding.
+[03:21] So just keeping that in mind, if a lot of the stuff is
+[03:24] all autonomous, we're running these agents for hours
+[03:27] and all, why do we still have the conversations? And I
+[03:31] know I'm sure you've had a bunch of these is like hey
+[03:33] we're not seeing the right amount of productivity just
+[03:36] yet at that moment in time what's going on with that
+[03:39] well the answer is really really simple right and I
+[03:42] think I think hopefully most of you will relate to this
+[03:45] conversation you know on your laptops or on your cool
+[03:49] desktops depending on sort of what you're leveraging
+[03:52] and some of you I'm sure using some of these remote
+[03:54] computes as well as to go through but on your own as you
+[03:59] code or as you sort of run these agents lives you're
+[04:02] going from you know an idea to PR pretty fast and locally
+[04:06] right but the problem is not there the problem is
+[04:09] those human interactions that need to happen for this
+[04:12] to kind of move forward whether it's PR reviews right
+[04:15] architecture decisions all the cross-team handoffs in
+[04:18] terms of compliance and governance and I have to be honest
+[04:21] I've heard a lot today where it's like hey I think
+[04:23] autonomous is I'm gonna get to a commit but going to
+[04:28] release or deploying stuff is still going to be human
+[04:30] -led and that's how I'm seeing it. So a lot of folks are
+[04:32] looking at it and the main reason honestly is trust,
+[04:35] right? How do we do that? And so therefore we now have
+[04:38] this outer loop that we need to sort of work towards
+[04:40] which is across those SCLC phases as we go through.
+[04:44] So if the recipe for success is
+[04:47] going to be autonomy with more trust,
+[04:51] Well, let's define what autonomous looks like. Now,
+[04:55] I'll be honest, this is an opinion, right, in terms
+[04:58] of what levels of autonomy looks like. I'm sure you've
+[05:02] probably seen four levels, three levels, six levels,
+[05:04] right, depending on it. But the idea is to sort of
+[05:06] give you an idea of how to look at it. And honestly,
+[05:10] when I was creating this slide, I struggled a little
+[05:12] bit with adding human lead to the conversation as
+[05:15] that level. But let's be very candid about it, right,
+[05:20] regulated environments deploys you know that human
+[05:23] led is still there but some might argue hey we're
+[05:27] really automated we've got a really great pipeline
+[05:29] it's working well let's be careful their automation
+[05:33] or your fully automated CIC pipeline is not the same
+[05:36] thing as being autonomous and so we need to sort
+[05:39] of work through that but let's quickly walk through
+[05:41] this conversation as we go through so I assisted I
+[05:44] think they've been there for a while right the idea
+[05:47] there was, right, you authored every change, you
+[05:50] changed the code, and the next line was where the
+[05:52] agent was sort of working through that with you. I
+[05:54] think most of us probably are at the point where either
+[05:57] we're on an agent pair or AI orchestrated area.
+[06:01] An agent pair is more about, hey, we gave it a task,
+[06:04] either via CLI or IDE or from a chat interface as
+[06:07] we're working through, but we give it a task and then
+[06:10] it steers, right? And of course, we've all got our
+[06:13] steering files and skills and all the you know the
+[06:15] details working out I'm curious actually uh actually I'll
+[06:18] ask the question in a second um and then comes ai
+[06:20] orchestrated right so the idea being we give the agent
+[06:24] a lot more decisions to handle with ai orchestrated
+[06:28] right I defined it as the fact of let the agent decide
+[06:32] what to pick up next based on potentially your
+[06:35] priorities or your policies and you are there as a sort
+[06:40] of you know approver at defined areas now by the way
+[06:44] how do we get there well I think you still need to
+[06:47] put in triggers and queues in place right you need
+[06:49] specs to be well defined as you work through that and
+[06:53] then of course I actually believe you also need an
+[06:55] independent verifier or an agent that can kind of check
+[06:58] this as you go through if you're gonna give it that
+[07:01] much autonomy I'm curious if I ask how many folks
+[07:05] think they're sort of at the agent pair level just
+[07:09] curious nice I like it what about orchestrated give me
+[07:15] more hands okay I'm seeing an even number are we all
+[07:18] that like all the way there how many are like all the
+[07:21] way to five all right cool awesome so okay so bounded
+[07:28] autonomy right the whole idea there now is you've
+[07:31] allowed the agent to sort of work through your info.
+[07:35] It's picking up tasks and getting them done.
+[07:39] But bounded autonomy is more about can
+[07:41] you take that next phase of the SDLC and
+[07:45] allow it to deploy and get it out there.
+[07:47] But then you got to get all the policies in
+[07:50] place. You got to make sure the A-B testing,
+[07:52] right, the rollbacks are in place. So all of
+[07:54] this stuff needs to get in when it comes to bounded
+[07:57] autonomy. And that's kind of how I define
+[07:58] where we go there. The difference between outcome
+[08:02] driven and bounded autonomy, at least for me,
+[08:05] was you've defined your business goals, you've defined
+[08:09] your strategy, and it's being fed signals so that
+[08:12] it can define what the tasks and the next outcomes
+[08:14] could be, one. Two, it's actually learning from those
+[08:17] outcomes and then potentially feeding that back in to
+[08:20] figure out how to improve as well as we go through.
+[08:24] Cool. So let's quickly move on. So let's take
+[08:29] all those autonomy levels and what if we
+[08:32] actually go ahead and put it as a vertical dimension
+[08:34] next to your SDLC. I'm sure everybody's
+[08:37] kind of familiar with the plan, build, phase,
+[08:39] all that fun stuff as we go through. Well, I think
+[08:41] that helps us provide us a matrix across each phase,
+[08:45] which in other words means you don't have a single
+[08:47] maturity score. You can look at it through phases
+[08:50] and you can now start mapping your application or your
+[08:54] team, depending on how you look at it to figure
+[08:56] out where you stand within those phases the more
+[08:59] important part in this conversation is hey we're not
+[09:02] asking anyone to be all outcome driven and all autonomous
+[09:06] at the same time you can move your phases along
+[09:09] and kind of decide how to make that happen for you
+[09:13] okay well let's take one let's take plan for example
+[09:16] and quickly try be more prescriptive I could
+[09:18] probably spend a lot of time here trying to you know
+[09:21] fill this entire thing out but let's take one and try
+[09:24] and fill it out. Let's say for planning, right? And
+[09:26] the reason planning is kind of interesting, right?
+[09:28] Because lots of people involved, your PMs, your
+[09:32] QAs, your security folks, your devs, right? As you
+[09:35] sort of get all the requirements and conversations
+[09:37] in, there's a lot of human things going on in there.
+[09:39] So L0L1, right? It helps you summarize all the tickets
+[09:43] when you ask. You yourself are triaging the entire
+[09:46] backlog as it goes through. If you're working in agent
+[09:48] pair mode you basically pick the ticket it goes ahead and
+[09:51] works for you you steer it you've got your steering
+[09:54] files and all the details going there as well for ai
+[09:57] orchestrated maybe you approve just the specs it picks
+[10:01] the tickets for you depending on your priorities and
+[10:03] your details and then from there on I think an l4 is where
+[10:07] things really change I'm going to stop talking about
+[10:10] at that point on tickets but maybe start talking about
+[10:13] signals so what if your agent is there it's connected
+[10:16] to your slack or teams your jira issues your customer
+[10:20] support conversations your meeting notes your you know
+[10:24] your planning conversations and it's actually taking
+[10:26] all those signals in and then prioritizing those signals
+[10:30] to say I think this is what you probably need to
+[10:32] work on right if you take that and then it actually goes
+[10:36] ahead it picks a signal it works through it or maybe
+[10:39] it actually prioritizes them depending on your own
+[10:41] maturity where you are and allows you to pick a signal and
+[10:45] let it works through it and it's a task the all the
+[10:48] information underneath it as it goes through adaptive as
+[10:51] we said basically the idea there being right it does
+[10:54] all that but then it actually learns from its outcomes
+[10:56] and then maybe reprioritizes its signals as it goes
+[10:59] through or learns from it okay so mapping this back and
+[11:04] I mapped a couple of them right we mapped the plan and
+[11:06] I put some stuff in operate as well to kind of give
+[11:09] you an idea you can now start sort of mapping out through
+[11:12] right what this potentially might look like per phase
+[11:15] and the idea again is that as you move up the autonomy
+[11:20] well you are your agent is doing more and more so if
+[11:25] I stop here for a second and say hey that's great it
+[11:29] sounds like your agent is actually improving according
+[11:32] to your SDLC phase that's great but can we then take
+[11:37] a step back and say well does that mean that each phase
+[11:41] can be an agent on itself and if we start taking a
+[11:46] look at each phase as an agent itself for an AI agent
+[11:49] itself then can we start looking at what that means so
+[11:54] what if plan becomes sense we talked about the fact that
+[11:58] it's actually basically taking signals and let's be
+[12:00] honest I just came up with some names you guys can you
+[12:03] know come up with whatever that needs to be but let's
+[12:06] say becomes a sense agent it wakes up on new signals it
+[12:09] gets all the details and what it does is it takes all
+[12:12] that information figures out what the intent is and it
+[12:15] passes that intent on to the frame agent or design
+[12:21] agent depending on how you talk about it that agent takes
+[12:24] the approved intent creates the prototypes let's say
+[12:26] you're trying to make changes on your UI or you're
+[12:29] actually trying to fix bugs you're trying to do more it
+[12:31] you know at this point in time technically you could also
+[12:34] be a gate or a reviewer here or if it's internal apps
+[12:37] maybe you let it sort of automate and pick which best
+[12:40] prototype or specs are and it basically creates the
+[12:43] specs and hands them over to your build agent then then
+[12:46] goes ahead and starts creating pull requests or works
+[12:49] on the code gets everything done and creates a pull
+[12:51] request for you pull requests are then tested by your
+[12:56] test agent and I have to be honest for a lot of folks I'm
+[13:00] sure if you've been looking into this this is where
+[13:02] you're sitting back and saying this is very important,
+[13:05] right? Because trust or prove or testing is going to
+[13:10] get very important for you to be able to let it deploy,
+[13:13] come back and figure out what that means. So I think
+[13:16] you're going to, we all are starting to spend a lot
+[13:18] more time in that area to figure out what that means.
+[13:21] And so it would be all about maybe doing
+[13:24] testing from a different model, doing
+[13:27] more scientific based or mathematical.
+[13:30] We recently announced something called AWS Greenlight.
+[13:33] You know, you're leveraging that for more scientific
+[13:36] based testing as we go through. But once it's
+[13:38] done, the evidence is then handed off to the deploy
+[13:41] agent that basically, you know, works on getting
+[13:44] canaries, A to B testing, or has rollback information as
+[13:48] well, which basically goes and stages that rollout.
+[13:50] And then the operate agent is basically a continuous
+[13:53] conversation that looks at the alarms and stuff but
+[13:56] the fun part is it can probably loop that back into
+[13:59] your sense as it goes through now enough conversations
+[14:02] I'll I'll stop I know ryan's been sort of ready
+[14:05] to show you guys what this may look like because
+[14:07] we've been working on it so all right thank you anand
+[14:12] looks like my laptop went to sleep so let me wake
+[14:16] it up and I I assume my microphone is on know I'm
+[14:20] always kind of weirded out by these silent sessions
+[14:22] because I don't awesome that's the feedback I love so
+[14:25] again my name is Ryan Bachman I am a let me let me
+[14:30] bring up my demo not that one and up sorry folks that
+[14:44] says a mirroring here oh perfect awesome
+[14:48] so again my name is Ryan Bachman I'm a
+[14:50] specialist SA focused on agentic AI and SDLC
+[14:52] and on the go-to -market team for Kiro.
+[14:54] So what I'm going to show you today is kind
+[14:57] of a little bit of the art of the possible
+[14:59] with software factories, with autonomous delivery
+[15:02] in a product called Kiro Crew. How many folks
+[15:05] here have heard about Kiro Crew already? Anyone?
+[15:08] Okay, good, good, good amount of people.
+[15:09] What we see from Kiro Crew, and again, just
+[15:12] an introduction of Kiro Crew, Kiro Crew,
+[15:14] you can think of it as a kind of an agentic workspace
+[15:18] to help you orchestrate and manage development
+[15:22] tasks or agentic development tasks kind of at scale.
+[15:25] We've kind of learned or we've kind of seen our frontier
+[15:28] developers kind of move beyond managing one,
+[15:33] two, three simultaneous tasks to now 10, 20, 50, 100.
+[15:39] And what we've learned in that experience is,
+[15:42] right, the IDE or the CLI alone might not be the
+[15:46] right surface area for that. So that is kind of
+[15:48] the origin story of of Kiro Crew. I'm not going
+[15:52] to go through all the features of Kiro Crew, but
+[15:54] what I do want to show you is one of the features
+[15:57] that I like the most is our Kiro Crew apps.
+[16:01] Kiro Crew apps allow you to kind of design your own
+[16:04] experiences, your own rules, your own UI user interface,
+[16:10] and layer that on top of kind of this harness
+[16:14] that Kiro Crew gives you, right? So as we talk about
+[16:17] software factories, and I talk a lot with customers,
+[16:19] every conversation I have about software factories or
+[16:23] autonomous is completely different from individual
+[16:26] to individual to customer to customer. And I think
+[16:29] these Kiro Crew apps is going to be a great surface
+[16:32] area for customers to kind of embrace this evolution.
+[16:36] So what I'm showing you here is a software
+[16:39] factory, and I'm going to show you some
+[16:41] of the capabilities and align that with a
+[16:43] lot of the things that Anand talked about.
+[16:45] But before I go there, I'll kind of start also with
+[16:48] the problem statement. This is a working application.
+[16:51] This is a live application. It is a basic fitness app.
+[16:54] It is a bit contrived. But we're going to see how we
+[16:57] can take a signal that maybe come from defects or
+[17:00] product requests or something like that. And we're going
+[17:03] to see if we can deploy a change in the course of
+[17:05] probably down to 20 minutes. So that's going to be a bit
+[17:09] of a challenge. It might be a bit of a cooking show.
+[17:11] But we'll see.
+[17:13] The thing that I'm going to focus on or the
+[17:14] signal that I want to focus on is really around
+[17:18] a, again, maybe a missing feature or missing
+[17:22] capability of this app. So if I'm in this and I
+[17:24] want to add an exercise, the first thing it's
+[17:26] going to say is, well, you don't have a profile.
+[17:28] Go update your profile. And if I go here, obviously,
+[17:33] I can upload a photo. I can give it a name.
+[17:35] But the thing I want you to pay attention to
+[17:37] here is I don't have a choice to change between
+[17:40] imperial systems and metrics. So, unfortunately,
+[17:43] I was born into this, it's not my fort, I was born
+[17:46] into this world of imperial systems, and I have no
+[17:49] idea how tall I am in centimeters, I have no idea,
+[17:53] probably don't want to know how much I weigh in kilograms,
+[17:55] but I'm sure there's a lot of folks that want to
+[17:58] use the, so that's the signal we're going to work
+[18:00] on. All right. So let's get into the factory itself.
+[18:03] The first thing I'm going to show you again, the
+[18:06] experience is, is this concept of adaptability in this
+[18:10] Kira Crew application. So I'm going to, I'm going to
+[18:13] do that first by starting out. And I'm going to just
+[18:16] walk through creating a new project. Just again,
+[18:19] show you the flexibility or the adaptability that we
+[18:21] see when customers approach building factories. So
+[18:24] I'm going to go ahead and just create a new project.
+[18:28] and for now I'm going to give it foo and just talk
+[18:31] about a couple of these things. So we see factories starting
+[18:35] all different places, right? A lot of the common
+[18:38] conversations right now is I want to start from my
+[18:41] backlog and I want to go to PR, right? And so you have the
+[18:44] ability to link that. So if you have a GitHub repository,
+[18:48] I can go ahead and add the one that I have here
+[18:52] wired up and now I can now this becomes the source of
+[18:57] my project this is the source code that I'm going to
+[18:59] work on or I'm going to add autonomous delivery in this
+[19:03] particular instance so I'll go ahead and to make sure
+[19:07] it goes into a non-competing folder on my clone and
+[19:11] add a workspace and then continue the next thing is this
+[19:19] issues and I'll talk a little bit about signals and
+[19:21] how we see kind of the left -hand side of development
+[19:24] maybe evolving a little bit moving even left of the
+[19:28] traditional backlog I imagine a backlog is going to look
+[19:31] a lot different in two to three years as we achieve you
+[19:35] know 20x 50x of like coding capacity the duration of
+[19:39] a backlog completely shortens right so how can we find
+[19:42] relative work for what our customers need now but here
+[19:47] let's just go ahead and start with what we know and
+[19:49] we'll start with our github issues and we'll Go ahead,
+[19:51] add that repository, and that's going to pull in all
+[19:53] the GitHub issues that are associated with this repo.
+[19:57] Next is this concept of where does the factory
+[19:59] end, right? Again, this adaptability. People are
+[20:02] going to start off with factories that just,
+[20:04] again, start with Jira and with PRs. But we envision
+[20:06] a world of, like, how do you evolve over time?
+[20:09] And this really aligns to kind of Anand's
+[20:11] conversation is find out where your bottlenecks are.
+[20:16] start with what you know, and eventually you'll
+[20:19] see this convergence between kind of the developer
+[20:21] loop and I think even like the CICD, there'll be
+[20:23] a convergence of these like two worlds coming
+[20:25] together to have end-to -end delivery pipelines. So
+[20:28] we're going to keep this at pull request for now.
+[20:32] Other thing is security,
+[20:34] right? Again, what kind of security do you
+[20:37] want to layer into, right? Do I want to have?
+[20:39] And this, again, it shows you some of the
+[20:41] integrations that you'll need when you
+[20:42] start talking about evidence of change.
+[20:46] services like AWS Continuum will provide kind
+[20:49] of surface areas to do pen testing. Again, as
+[20:51] we move more autonomously, what kind of higher
+[20:54] level checks that do we need to run? So AWS
+[20:56] Continuum for pen testing, for vulnerability
+[20:59] testing, all that operate within our pipeline.
+[21:05] And then I would here go ahead and create the
+[21:08] signal index. This would take, realistically, this
+[21:11] would probably take 20, 30 minutes to actually
+[21:13] build the reel because it is using agentic ai processes
+[21:16] so I'm going to do a little cooking show for
+[21:18] you and kind of now move forward to something
+[21:21] that's already prepared just to see you uh just to
+[21:24] show you kind of what that that looks like uh
+[21:26] actually let me go back here I'm gonna I'm gonna skip
+[21:31] the rest and I'm gonna go back into my stage so
+[21:40] just because we have agentic ai and you can start
+[21:43] seeing kind of the signals that exist. And
+[21:45] you'll see here the summary of this signal here.
+[21:49] CareFit is metric only, right? But this is being
+[21:53] sourced for all these different potential classification
+[21:56] or taxonomy of signals, right? So this is,
+[21:58] imagine being able to attach your sense agent or
+[22:02] whatever you want to name that to the different sources
+[22:05] of information or signals that exist for your
+[22:08] product development. Again, start with JIRA, but I
+[22:11] bet you there's conversations that happen in Slack,
+[22:13] happen on through email, through public forums,
+[22:16] if you have a public, right? These are all wealth
+[22:19] of information that you can kind of use, organize,
+[22:23] normalize, right? And that normalization process now
+[22:26] becomes a great index for both the human actors
+[22:29] that are still very involved in this process, but also
+[22:32] for your agents to make deterministic decisions on
+[22:34] when is a signal strong enough for me to work on.
+[22:38] And then I'm going to take one more of these things,
+[22:40] and I'm going to promote this to my delivery loop
+[22:43] and now we're going to kind of see how this progresses
+[22:46] through. So I'm going to go ahead and promote.
+[22:51] Other kind of considerations when you start moving
+[22:54] into have dimensions or classification of these
+[22:57] signals or even your stories, right? So one of the
+[23:00] things that this factory is doing is it's looking at a
+[23:03] couple different dimensions of the signal. It's
+[23:05] trying to evaluate maybe what areas of the code is this
+[23:08] going to touch? What kind of domains? Is this
+[23:11] going to change auth? Is this going to change UI, UX?
+[23:14] And that's going to kind of evaluate or
+[23:16] provide hints for the system or the
+[23:18] factory to decide how risky is this change.
+[23:21] And based on that risk,
+[23:23] and you'll kind of see here, so this
+[23:25] is deemed like this is pretty low
+[23:27] risk. This is just data and experience.
+[23:30] But then we have this who approves
+[23:32] each step, and we have it on notify.
+[23:33] So this different levels of this matrix or
+[23:36] this dimension of risk and what level of autonomy
+[23:40] that you're running at and what domains,
+[23:43] it kind of influences the behavior within the
+[23:46] factory. So now levels of autonomy isn't necessarily
+[23:49] an attribute of the factory. It's not an
+[23:51] attribute of the project, but it is an attribute of
+[23:54] the unit, meaning units can have different levels
+[23:56] of autonomy based on your risk tolerance or the
+[23:59] blast radius or the risk of that actual change.
+[24:03] So one more thing I have to do, and this is, again,
+[24:05] enforced in the factory itself, is I like to align
+[24:09] this to kind of outcomes, right? So one of the things
+[24:13] that my factory implements and enforces and something
+[24:16] that an agent can't necessarily get around is I need
+[24:19] to make sure that, like, I have some measurable
+[24:21] outcome at the output just to make sure that this is
+[24:23] working. And I'll just say something like, reduce trouble
+[24:26] tickets related to metrics, something like that.
+[24:37] And then I'll go ahead and create the unit.
+[24:40] And now if I kind of go into all units and I'll
+[24:43] come back, you already see that it's passing the
+[24:46] senseing. And as you can tell by the UI, the frame
+[24:49] agent is already working on it. the frame. And now
+[24:52] it's going to just, because it's on this notify,
+[24:54] it's going to rush ahead through this, uh,
+[24:59] um, factory and, um,
+[25:01] yeah, make decisions. So with that, I'm going
+[25:03] to go back quickly to slides as this kind of works
+[25:05] its way through. Um, and we'll, we'll get back
+[25:08] to the, the application here in a little bit.
+[25:16] All right. So this first of mine, the Kiro crew
+[25:18] team, I think is the first, uh, at least
+[25:20] internal at Amazon first kind of team that really
+[25:23] coined this concept of frontier in engineering.
+[25:26] And I've seen a pattern like working with customers
+[25:28] and working with our internal developers is,
+[25:30] again, it goes to that like mentality of
+[25:33] those that are pushing the frontier of these
+[25:36] capabilities are very comfortable with using
+[25:40] these agente technologies kind of at scale.
+[25:43] That's where we kind of get the frontier engineering.
+[25:46] And we have kind of 10 principles that are up on
+[25:49] our Cura website if you want to review all 10. But
+[25:52] I want to kind of talk a little bit about four
+[25:55] because I think these are kind of very critical or
+[25:57] very important components to kind of this evolution.
+[26:00] So the first one is, and this is really
+[26:03] a mental model change for individuals,
+[26:07] is kind of stepping back from your deep
+[26:10] relationship with code, right, to really
+[26:12] achieve this. And we can't do this without
+[26:15] evidence. And I realize, like, some things,
+[26:17] agents are good at some things. You know, they're
+[26:19] maybe more difficult to manage in, like, complex
+[26:22] brownfield, but we need to start with that mental
+[26:25] change where we need to stop having, like,
+[26:28] these deep relationships with the implementation of
+[26:30] code and start thinking about how systems work
+[26:32] together, how those systems work together to deliver
+[26:35] business value or outcomes for the customers.
+[26:39] And that's really the only way you can see it.
+[26:42] Like, we have changes that are 60,000 lines
+[26:44] of code in a PR. How can you potentially review
+[26:47] that? how can you know all those details?
+[26:49] As long as you are kind of mature, and we'll kind of
+[26:53] go into like the two, three, and four, as long as you're
+[26:55] working on the foundation of the core, the maturity
+[26:58] of the number two, what's required by these agents to
+[27:02] work in those environments, that becomes the shift. So
+[27:05] the priority isn't the code anymore. It's the prerequisites
+[27:10] for the agents to make sure that, and those are
+[27:12] things like your steering files. Those are things like
+[27:15] your skills. Those are things like your MCP servers. You
+[27:18] should really invest in the time to develop those, to
+[27:23] know what works, to run evaluations. So consider stuff
+[27:26] like agent core evaluations as you're building these
+[27:29] workflows, as you're building these pipelines. Have
+[27:32] some kind of measurable metric to see how you're improving.
+[27:34] But that really should, if you want to get to this
+[27:37] 20x, 30x, 50x, it's an investment
+[27:40] in kind of that new area.
+[27:42] Number three, this is where non-determinism and
+[27:46] determinism, I think, kind of come together, right? And
+[27:49] the example application that I was showing earlier in
+[27:52] the factory, I have a lot of deterministic checks,
+[27:56] right? I trust the agents to write the code. I trust the
+[28:00] agents to make decisions, but I still want determinism
+[28:04] in terms of like, there are prerequisites that have
+[28:06] to be set. As an example of that, one of those things
+[28:09] that I had to enter before the next agent even got
+[28:12] to it was the outcome. If I didn't fill that in my
+[28:15] agent wouldn't right so have these layers of determinism
+[28:18] checks as well as and and make those your boundaries
+[28:21] right like uh this is also where like hero governance
+[28:25] uh and hero governance uh language comes in is
+[28:28] making sure that you are um intentional about providing
+[28:33] boundaries around your agents providing the right
+[28:35] rules to your factories um but then allowing those agents
+[28:38] the freedom to work with inside those boundaries.
+[28:41] And the last one here is don't
+[28:43] wait for this to be perfect.
+[28:46] Hold, right, like, again, work on evidence.
+[28:50] Use things like evaluations or one of the things
+[28:54] that we just had was Kiro releasing open telemetry.
+[28:58] Use that as data to be able to make decisions
+[29:02] and don't wait for everything to be perfect.
+[29:06] Quick on, like, how agents get better.
+[29:08] Very much like I think a human does in a sense. We're
+[29:13] going to learn from our mistakes. And this goes back
+[29:14] to my number four point is experiment, run these
+[29:20] controls, find escape errors. When those escape errors
+[29:23] happen, hopefully you have like automated rollbacks.
+[29:26] Use that as evidence and make sure that you're very
+[29:29] intentional in terms of updating the skills, updating
+[29:32] the prompts, updating the tools that your agents have
+[29:35] access to. In addition to this, There's services built
+[29:38] into KiroCrew around memory and skill generation.
+[29:41] So as you work with KiroCrew and as you provide
+[29:44] feedback to these agents and you guide it,
+[29:47] there'll be memory constructs that will happen that
+[29:50] have kind of the self -feedback loop within that.
+[29:54] Getting to some hard questions.
+[29:57] I know this is a silent session, so I'm going
+[29:58] to ask maybe some questions on your behalf.
+[30:02] So who checks the agent's test?
+[30:05] So this is, again, a couple principles of this
+[30:07] factory is one is kind of the separation of agents.
+[30:10] So whoever's framing, whoever's making the decisions
+[30:14] of frame, whoever's building the code, whoever's
+[30:17] verifying or proving that code, these should all
+[30:19] be different agents. They should have their own
+[30:22] scope in terms of permissions and tools. So that
+[30:24] they should ideally be different families of models
+[30:27] at times, right, to make sure that the builder is
+[30:31] not, you know, the model that builds your code is
+[30:34] not necessarily the model that reviews your code.
+[30:36] And so make sure that you have kind of the
+[30:38] separations of responsibility and scope.
+[30:41] When is a stage ready? Again, use evidence here.
+[30:44] Within this example of the factory, there's a lot of
+[30:47] metrics that we emit. Again, open telemetry metrics that
+[30:51] Kiro emits itself. There's a lot of wealth of data.
+[30:54] Understand escape rates, oversight budgets.
+[30:57] These are all concepts where agents are escalating
+[31:01] to humans when maybe they shouldn't be. And so
+[31:03] kind of use these thresholds and these metrics to
+[31:06] make a decision on when you should elevate. And
+[31:08] then obviously crawl, walk, run. This isn't a goal
+[31:11] to get to next month, even next year, and in
+[31:15] some cases probably never in regulated industries.
+[31:17] But it is something to work towards.
+[31:20] signals and prompt injections again there's layers as
+[31:24] we move to signals or as we kind of expand to like
+[31:27] how we're building our backlogs or our work items
+[31:30] they're just data at the end of the day right so they can
+[31:33] still be evaluated in the same way they can still
+[31:35] go through agents review there's you can still apply
+[31:39] these deterministic checks within your factories or
+[31:42] within the governance language to really control the
+[31:44] behavior there models change monthly do we keep upgrading?
+[31:48] No. Again, just you don't need to go to the latest
+[31:51] model just because the latest model is available.
+[31:53] Be intentional, right?
+[31:55] Use things like, again, I'll say agent core
+[31:58] evaluations here. Agent core evaluations gives you a
+[32:00] great service mechanism to help you kind of do A
+[32:03] -B testing against agents and models. And it'll
+[32:06] give you quantitative data to say, hey, you know,
+[32:10] the kind of this attribute or this use case.
+[32:15] Who's accountable?
+[32:18] You, right? Like just because we're going to autonomous
+[32:22] factories doesn't mean I can shift the blame or
+[32:24] say it's not my fault, it was agentic, right? Your
+[32:27] responsibility, again, going back to my second point, is
+[32:30] the prerequisites of the factory or the delivery
+[32:32] loop or whatever you want to call it. And so
+[32:35] if an agent, it just means that you don't have
+[32:38] the right check, you don't have the right
+[32:39] governance in place. You don't have the right rollback
+[32:42] or automation in place in there. So ultimately,
+[32:45] it's, you know, whoever's the owner here.
+[32:47] What stops agent?
+[32:50] Here again, this is where you can apply.
+[32:53] In Kiro and the governance of Lego, you can apply budgets
+[32:57] to these agents in different ways. You can apply
+[33:00] credit. So if you want to like measure on credit consumption,
+[33:03] if you want to measure on loops, right, like how
+[33:05] many times an agent can loop before it kind of fails
+[33:07] or say, Hey, I've looped 500 times. I still haven't been
+[33:10] able to figure this out. Human come check. Um, and
+[33:13] then time leases as well. Like as units go through the
+[33:16] factory, they shouldn't be stuck on any given stage for
+[33:19] too long. For, for example, like if you're working off
+[33:21] a signal and you want to kind of have a real time,
+[33:24] uh, reaction to that signal, if it's, uh, if it's stuck
+[33:28] in your factory for, you know, two months, that signal
+[33:30] might not be relevant anymore. So concepts like that.
+[33:34] Uh, how do we see what 50 agents are doing?
+[33:37] Um,
+[33:39] yeah. So again, I'll go back to open telemetry. Um,
+[33:43] Kiro, Kiro emits a lot of open telemetry and,
+[33:45] and, and they have, uh, correlation IDs or, um,
+[33:49] transaction IDs in all of those and consider
+[33:52] exporting that to your BI tool of choice. Um, or even
+[33:56] cloud watch, uh, is a great service for that to
+[33:59] help you kind of manage all these agents at scale.
+[34:01] Our legacy code isn't agent ready.
+[34:04] Absolutely. This is intended to be adaptive.
+[34:07] If I were like, hey, my code's not ready. This is
+[34:11] where I would prioritize all those things that
+[34:13] I've been being told for like the last 10 years
+[34:15] about making sure you have tests in place and automation
+[34:19] in place. That's where you start. And once
+[34:21] you have kind of healthy maturity in terms of those
+[34:23] test coverage, that automation, that's when you
+[34:27] know it's a good time to. But I would prioritize
+[34:29] that right like kind of go slow to go fast uh all
+[34:33] right let's see where my agent is real quick so
+[34:43] you can still hear it's uh it's beyond frame
+[34:46] it's now building I'm going to show you a couple
+[34:48] I'll go to another uh kind of staged
+[34:51] environment uh where some of this is already going
+[34:56] go back to my delivery loop actually oh just just a
+[35:01] couple other things too that I show in the factory like
+[35:04] in the frame um you know for for high risk changes
+[35:08] like the one that we're working on is so it's making
+[35:11] decisions along the way but I have another one where
+[35:13] like there's no planner there's no exercise planner if
+[35:16] I like hey I want to do a 30 day plan 60 there's no
+[35:19] feature like that in here but that's a riskier change
+[35:21] so this is an example of a different behavior for a unit
+[35:25] where now it's going to present me three different
+[35:28] options those three different options all come with
+[35:31] their own kind of mock or wireframes for me to decide.
+[35:35] If I go down, it's mapping to kind of
+[35:39] following the spec -driven process where
+[35:41] it's coming up with acceptance criteria.
+[35:44] And now this gives me a wealth of information,
+[35:46] even if I'm like on the design side of things. This
+[35:48] almost gives me a design doc that I can now
+[35:51] record, make a decision, and document, right? So
+[35:54] there's a lot of wealth of information but let's go
+[35:56] back to our one that's staged actually let me go
+[36:06] real quick and I'll look at this one well let me
+[36:09] go sorry I'm gonna jump in I am going to okay so
+[36:28] this is this is the same unit this is the same application.
+[36:31] And as you can see, it's now staged and ready
+[36:35] for release. And a couple, again, new concepts that I
+[36:38] think are introduced here is this concept where, especially
+[36:42] if you're going full autonomous with the factory,
+[36:45] is not every release has to be the same. A lot
+[36:47] of times we have these very static views of
+[36:49] releasing software. It must do X, Y, and Z.
+[36:52] And so moving that to more of a decision based
+[36:55] on risk, maybe an agent is good enough, um,
+[36:59] within those boundaries that I talk
+[37:00] about to make a decision on, um,
+[37:03] maybe it doesn't take as many waves, right?
+[37:05] So if you can, I know there's a, like a wealth
+[37:07] of information, but if I kind of blow this up
+[37:09] a little bit, it's like, Hey, this is such a
+[37:11] low risk change. And I've already proven that
+[37:14] this change is not going to affect anything.
+[37:16] I'm just going to do blue green and I am going to,
+[37:19] um, and I'm going to to go ahead and start this
+[37:21] release is, and so these become like these, this
+[37:24] concept of like dynamic pipelines where based on
+[37:27] risk, I am going to, again, within the boundaries
+[37:30] of what I know and the tools that are available to
+[37:32] me, I'm going to release it in a certain way. So
+[37:34] we'll go ahead and remove that. But let's also
+[37:37] take a step backwards and see how this was proven.
+[37:41] So again, just, just as before is like agents
+[37:44] are making decisions on maybe how to build or what
+[37:47] code, They're also making decisions on how to
+[37:50] verify and how to test. And you can see here that
+[37:54] it has a bunch of different checks that it runs.
+[37:57] And within these checks, we try to align it
+[38:02] to the acceptance criteria. So for every acceptance
+[38:05] criteria, we make sure that we have a check.
+[38:07] And this is also where services like AWS Continuum
+[38:11] or if you've learned about the Greenlight project,
+[38:14] Amazon Greenlight, that was just earlier announced.
+[38:17] This is where those type of services are coming
+[38:19] in and being integrated in kind of this proof step
+[38:21] to make sure and to be able to verify that these
+[38:25] changes are safe to go out before production hits.
+[38:31] And then I'm almost done here. I'm going
+[38:34] to see if I've got to a successful deploy.
+[38:38] It should be running right now.
+[38:48] Oh, sorry. Wrong tab.
+[38:51] And if I go back to releasing, you can
+[39:02] see, let's see if it's already releasing.
+[39:05] It's in the process of releasing. So I don't
+[39:07] know if we're actually going to see it release,
+[39:09] but hopefully you got to see the experience at
+[39:12] end-to-end, the different deterministic checks.
+[39:16] I'll go ahead and see if I can refresh it
+[39:19] while
+[39:24] anyways
+[39:25] so it will release maybe at the end you can stop by
+[39:28] and talk to me and we can see the updated UI in the
+[39:31] application but hopefully you started and got a sense
+[39:33] of the different checks, the different flows the
+[39:36] different way the agents work together in the factory
+[39:39] one final
+[39:42] piece is that example that I just showed that agent
+[39:45] crew and agent factory, it is an application that we're
+[39:49] willing to kind of work with customers and share and
+[39:51] help inspire. It is still very much art of the possible.
+[39:54] We see this as you scale to an enterprise level,
+[39:57] or as you look at a platform at an enterprise scale.
+[40:02] Sure, you're going to have the different agents, but
+[40:04] there are going to be different layers to this. So
+[40:05] this is going to be, you know, this is where your tiers
+[40:09] of governance is going to, your policies that are
+[40:11] applied, uh, your adoption of services like, uh, AI
+[40:14] gateway, uh, and some of the dogwood policies that you
+[40:17] can apply to kind of enforce what your agents can
+[40:20] do. This is also where continuum comes in. And on this
+[40:23] bottom, the shared context layer, uh, services like
+[40:26] AWS context, uh, that helps you kind of manage and
+[40:29] share this context again at an enterprise scale. Um,
+[40:33] but yeah, we're looking for customers to, to work
+[40:35] with that are on this journey and want to kind of
+[40:38] experiment and figure out what your factory looks
+[40:40] like. With that I'm going to turn it over to Tony.
+[40:45] Thank you
+[40:53] Ryan.
+[40:59] So we've talked about context a lot and we've
+[41:02] particularly around enterprise knowledge and
+[41:05] more it's being more in demand than ever and
+[41:07] And at Transamerica we believe this is true.
+[41:11] I'm going to cover some areas that we've
+[41:13] explored, some of the challenges we've
+[41:14] faced, and then where we're headed to next.
+[41:18] But first let me talk about who we are so
+[41:21] you kind of understand some of the unique
+[41:23] constraints we have with our industry.
+[41:24] So we're Transamerica, a financial services
+[41:27] organization providing insurance, investments and
+[41:32] retirement services across the U.S. and Canada.
+[41:36] like many financial services organizations we're trying
+[41:40] to enable engineer ai engineering at enterprise
+[41:43] scale everything that adnan shared earlier we've
+[41:47] discovered firsthand coding gets fast the the weight moves
+[41:51] and the need for an evolved playbook increases is.
+[41:57] Once we start getting past the L1 to L2
+[42:01] kind of levels of engineering, we started to
+[42:06] need a lot more context.
+[42:08] And that context I'm not talking about is the product
+[42:12] documentation or the structure of the application
+[42:16] repository. I'm talking about the security policies,
+[42:19] the audit requirements, all the things that
+[42:23] go and shape how we build our products.
+[42:26] We already had Momentum using Kiro
+[42:29] and Amazon Q at the time, building
+[42:33] using AI tools. And our goal was not to
+[42:37] create context engineers or bring people
+[42:40] into spectrum of development. It was a more
+[42:42] rudimentary need where we wanted to have
+[42:44] the experience that developers had.
+[42:48] Why couldn't an architect be able to leverage skills
+[42:54] and powers and be able to benefit from shaping you
+[43:00] know ambiguous results turning that into dirt good
+[43:04] durable quality context rather than use most of the the
+[43:09] patterns that you know we see within our product space
+[43:11] using AI and our CICD tools and things like that we
+[43:16] actually brought people back into the coding space
+[43:18] to get the benefit of AI assisted engineering skills,
+[43:22] hooks, powers, all that, to help build that context.
+[43:27] Let's see.
+[43:29] So, and then we encouraged the engineering habits
+[43:33] for those now people helping build that knowledge.
+[43:37] We encouraged leveraging skills, creating
+[43:42] powers, making that context reusable.
+[43:47] Building on that, the next challenge we had was
+[43:51] we would see as a perfectly crafted workspace,
+[43:54] an engineer has hooks, powers, skills, everything
+[43:58] all in the right place is working perfectly,
+[44:00] but it's trapped in that team. How do we
+[44:02] replicate that across the organization?
+[44:05] So we kept asking, how does
+[44:09] everybody get that set up?
+[44:11] Maybe it's a new hire that doesn't know the
+[44:13] context yet, it's another product team
+[44:15] that's on a different level of this journey.
+[44:19] From there, so what we did is we created a
+[44:22] community of practice around AI-assisted
+[44:25] engineering so that teams can help identify these
+[44:28] new needed patterns for frontier engineering.
+[44:32] With this, we have our and automated processes
+[44:36] going and finding patterns for these needed skills.
+[44:39] We then generate these skills and then we
+[44:42] drive them through our inner source community.
+[44:45] From there, you can't just leave it there because the
+[44:48] skills tend to be for a specific person. They haven't
+[44:52] reached the expertise of being able to apply
+[44:54] enterprise-level answers across different product teams.
+[45:01] So what we're looking for is to have this
+[45:04] grow, get maturity, get more perspectives,
+[45:07] get expertise from other teams,
+[45:08] get that shared knowledge.
+[45:10] And then what we're doing there is we then let it let
+[45:14] it grow through the community, monitor its quality
+[45:16] and promote it and measure its adoption and quality.
+[45:22] What we're not looking for here is the context that
+[45:25] AI has baked into its models it's learned already
+[45:28] and we're not looking for things that mtp servers
+[45:31] can go grab from jira or other contact systems we're
+[45:34] looking for the the real details in the day-to-day
+[45:37] work that that that are never documented in documentation
+[45:41] it's part of the the real work the real way
+[45:43] that people are actually getting tasks accomplished
+[45:51] that brings us to our next challenge around
+[45:53] consistency so we would hear we would hear
+[45:57] issues like the design system power is not it worked
+[46:02] in react but it's now it's not working angular
+[46:04] or the steering in this project applied only some
+[46:07] of the things we expected and it didn't apply it
+[46:10] to all of the activities by now we know best practices
+[46:14] around around context around you know too much
+[46:20] context being just as bad as not enough context
+[46:23] and we know about progressive disclosure sub-agent
+[46:27] isolation and how each layer builds on the other
+[46:30] Cura already provides optimize these by bringing in
+[46:35] steering through mechanisms and delegating work.
+[46:40] Hooks are available for specific lifecycle events.
+[46:43] What was missing for us was a way to do evaluations
+[46:47] that the model or harness did all of the work that
+[46:49] we expected it to do and do that consistently across
+[46:54] different workspaces that have more skills or less
+[46:56] skills and across different development horizons.
+[46:59] An approach we had success already in was using
+[47:02] policy as code to evaluate adherence rules
+[47:07] specifically to do self -evaluation and give feedback.
+[47:10] The goal here was not to enforce enterprise
+[47:13] governance within the skills. It was more to give give
+[47:17] your harness the ability to get early feedback
+[47:19] and signals that it has completed the work or not.
+[47:26] Practice that this has two modalities. At
+[47:29] authoring time we have skill builder skills
+[47:31] that look for the quality attributes of the
+[47:33] skill itself things that are looking for
+[47:37] progressive disclosure is a front map or is a
+[47:40] description of adequate length and and quality to help
+[47:43] kiro bring it in appropriately our scripts embedded
+[47:48] to help do things deterministically or not and
+[47:51] then the second modality being at runtime where we
+[47:54] have the the author embedding their intent of the
+[47:58] negotiable, non-negotiable, what needs to happen.
+[48:02] As you can see, the rules are fairly simple.
+[48:09] Using AI and policy as code to help give that
+[48:13] early feedback so AI can provide its signal early.
+[48:20] so you may be asking why not leverage why not leverage
+[48:24] hooks or LLM as a judge patterns and the reality
+[48:28] is we do we still want this ability to get early
+[48:34] feedback because hooks and skills happen or sorry hooks
+[48:38] hooks and LLM as a job happen several minutes maybe
+[48:42] even hours later after the context windows moved
+[48:45] on what we're doing here is we're trying to find out
+[48:49] what's been complete or what hasn't been complete
+[48:52] as part of the skill author's desired goals and give
+[48:56] that fast feedback back to the harness so that it
+[48:59] can give it the next goal to actually complete that.
+[49:06] So then the next challenge we run into is how
+[49:09] are we doing the same thing for all of the other
+[49:11] constructs that we have? How are we architecting
+[49:13] these tools in the toolbox the same way.
+[49:16] The constructs tend to arrive in a few
+[49:19] different ways for most people. It's Greenfield,
+[49:22] you've designed it with purpose and intent.
+[49:25] You've learned it through usage or through
+[49:28] automated automated build from KiroCrew or vent from
+[49:34] outside skills or skills repositories or even
+[49:36] other product teams within your organization.
+[49:39] Our approach to architecting them was
+[49:41] really no different than typical software
+[49:44] patterns, separation of concerns,
+[49:47] bounded contexts, putting all the right pieces in
+[49:51] all the right places. So we're using Cura workflows,
+[49:54] MCP servers, skills, and not trying to blend
+[49:58] all those things and try to have it do too much.
+[50:02] As a result,
+[50:06] we generally see higher agent focus and
+[50:09] more more adherence to what the skills and
+[50:13] powers and specs are intended to do then
+[50:21] as we go along this path we end up with kind of a
+[50:25] more more interesting problem these skills tend to
+[50:29] drift they bloat they become obsolete almost to the
+[50:32] point where you're better off not having them at
+[50:34] all in some cases so they become positively and
+[50:39] negatively impacted from the outside world, either
+[50:42] through new models that have arrived, evolving code
+[50:45] bases, pairing with other constructs, the prompts
+[50:49] and specs themselves, or different languages and
+[50:51] frameworks that you may be trying to apply these to.
+[50:55] The results differentiate almost
+[50:57] immediately, and it's not always obvious.
+[50:59] It sometimes slowly erodes until one
+[51:03] day you go and research something.
+[51:05] I've run into this myself where I go in and I go
+[51:08] into another person's code base and I say this is
+[51:11] not how Curo works it doesn't make these kind of
+[51:13] mistakes and you start looking at it and you find out
+[51:16] well there's a lot of steering people have optimized
+[51:18] this it worked at one point but now it doesn't
+[51:22] work the same anymore so what we do here is we've
+[51:29] we create this pipeline optimizing it
+[51:34] What we've done is we'll take Agent Core,
+[51:36] we'll go evaluate the model cards, all the
+[51:41] guidance, the best practice, our previous runs,
+[51:44] and that information, then we create a
+[51:46] hypothesis to test, not implement, but to test.
+[51:50] We then send that off and do A-B testing, get the
+[51:55] values, see if it's produced a measurable results and
+[51:59] we if if it fits the goal the goal here is that
+[52:05] we're testing this in real world scenarios and not
+[52:07] actually just you know hoping that they work because
+[52:10] we've we we need to see this actually have assurance
+[52:15] that it can scale with the previously shared
+[52:19] optimization workflow So we ran into another concern of
+[52:23] how do we implement this in real-world scenarios?
+[52:28] What we needed to do was tie this together
+[52:31] where it works across code bases, across
+[52:34] different AI backends, with different AI
+[52:38] coding harnesses in or outside of Kiro.
+[52:42] We already had a solution in place to go and do
+[52:45] autonomous research, evaluate many different applications,
+[52:49] maybe do a FinOps across all applications or look
+[52:52] across many applications and look for tech debt.
+[52:55] This turned out well for us as an evaluation framework,
+[52:59] because what we could do then is take an actual
+[53:03] Kiro setup, whether it has governance policies applied
+[53:08] from governance, maybe it's skills, a combination
+[53:11] of skills, a combination of MCP servers. We can turn
+[53:15] things on and off and run scenarios against this.
+[53:18] Well, it's kind of like a harness factory of sorts.
+[53:24] So then we can take this and we can say, apply this
+[53:27] developer setup, turn on and off skills, turn on
+[53:30] and off governance, and see how it actually behaves.
+[53:36] We then take that result, measure it, make sure
+[53:39] that it's actually, you know, on task for our attributes
+[53:43] for token usage credit usage the results but
+[53:47] actually look at the resulting code change compare
+[53:50] those things and see if it's what we actually intended
+[53:53] so that turned out really well for us in evaluating
+[53:56] this because we really do believe that you
+[53:59] have to test it and make sure it works because all
+[54:01] these skills are these artifacts people create them
+[54:05] but they create them in their world with their
+[54:07] governance policies their enterprise standards all of
+[54:09] those things that are different from likely yours.
+[54:13] Let me wrap with where we're
+[54:15] headed and where we see this going.
+[54:18] With the enterprise factory approach that
+[54:20] we've been talking about, continuous assurance
+[54:23] and universal access to context, we're exploring
+[54:26] ways to safely progress the autonomy levels.
+[54:30] What we're working towards is a more unified
+[54:32] experience where we're leveraging Kiro apps, enterprise
+[54:36] knowledge standards decisions and evidence that
+[54:39] follow the code and follow the application where where
+[54:43] it's working regardless of who you are in the
+[54:46] product life cycle or which task you need to perform
+[54:49] the new definition of software factory with the
+[54:52] new definition of software factory the intent has
+[54:54] really never been to have autonomy that just replaces
+[54:57] human intervention it's and it's also not putting
+[55:01] ai in classic sdlc tools and calling it frontier
+[55:05] It is how are we discovering which decisions
+[55:11] we can safely delegate to agents to do
+[55:15] autonomous work and how do we prove it at scale.
+[55:17] We're not just measuring agents
+[55:19] and how they can perform.
+[55:22] We're looking at outcomes and measuring that to make
+[55:25] sure that we can safely change the dial on autonomy.
+[55:30] With the new product announcements within AWS
+[55:33] over the last few weeks, with AWS Context,
+[55:38] AWS Assurance, and then with Kiro, we're seeing a
+[55:44] lot of ways that reproduce some of the challenges
+[55:47] we've had, or solve some of the challenges we've
+[55:49] had, and we're really excited to move forward and
+[55:52] see how we can integrate those with our products.
+[55:54] Thank you.
+[56:01] Thanks, Tony. Really appreciate it. so
+[56:03] very quickly um how do you want to start
+[56:07] this right on your side of the house so
+[56:09] a few sort of just um our view of the conversation
+[56:13] right um take one workload as you're sort of working
+[56:16] through this automate it look at where the friction lies
+[56:19] today is it a conversation of hey taking a step back
+[56:23] for getting out contacts you're sharing your information
+[56:25] is it more about sort of figuring out what those
+[56:27] human workloads or human phases are in terms of
+[56:30] handoffs right take a look at all that stuff set things
+[56:33] up first go forward build that context and stuff and
+[56:38] then you don't have to obviously run it like hey we're
+[56:41] on we're going with the shipping right you can run it
+[56:43] in shadow mode as well right see how it works if it
+[56:46] works well or not and if it's actually doing well then
+[56:48] go ahead and let's promote it and start leveraging
+[56:50] it as you go through as well right a few artifacts
+[56:54] basically that I wanted to sort of share really quickly
+[56:56] we do have some of the frontier engineering
+[56:58] concepts that are available now on
+[57:00] the web that you can take a look at it.
+[57:02] We have started looking at setting up some
+[57:04] workshops that you can leverage to sort of look at
+[57:07] what Ryan was showing you as well. And of course,
+[57:10] as you start looking at it, right, not everything might
+[57:12] be something you build. You may be adding other
+[57:15] agents that, you know, that are out there, like the DevOps
+[57:17] agent, Continuum. You may have third-party agents
+[57:20] that you're looking at and that you're integrating in
+[57:22] within for security, testing purposes as well. So
+[57:24] think through all those conversations as we go through,
+[57:29] and basically start small, start slow, build it
+[57:33] with a team, and I think you'll find that it's
+[57:36] actually not as difficult as you may have seemed.
+[57:39] I think the big conversation is, right,
+[57:41] whether you think of it from
+[57:42] an org level or a team level.
+[57:44] First, start from that team
+[57:46] level, and then let's grow on.
+[57:48] But thank you very much for your time. Really
+[57:50] appreciate it. We'll be around for a while
+[57:52] if you need anything, please. Thank you.
