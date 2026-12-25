@@ -15,6 +15,7 @@
 
 | Video | Published | Transcript |
 |-------|-----------|------------|
+| [10x or bust: How Amazon's Frontier teams ship with Kiro](https://podslacker.github.io/slackcasts/AWS reInvent 2026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html) | 2026-12-25 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_transcript.txt) |
 | [AWS re:Invent 2026 - Developer Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html) | 2026-12-02 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_transcript.txt) |
 | [Shared Kiro Crew: how to work with shared coding agents on your team](https://podslacker.github.io/slackcasts/AWS reInvent 2026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_page.html) | 2026-12-22 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_transcript.txt) |
 | [AWS re:Invent 2026 - Technical Innovations Keynote](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html) | 2026-12-03 | [📄 Download](https://podslacker.github.io/slackcasts/AWS reInvent 2026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_transcript.txt) |

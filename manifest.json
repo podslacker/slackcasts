@@ -554,5 +554,25 @@
     "audio_duration_seconds": 1323,
     "episode_summary": "AWS product manager Kyle and Kiro principal designer Molly Adair explain how Kiro Crew went from a personal coding workspace to an always-on environment that engineering, product, and design can use together. Kyle shows how the team handles identity, issue triage, reviews, and releases; Adair shows\u2026",
     "episode_number": 28
+  },
+  "AWS reInvent 2026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html": {
+    "title": "10x or bust: How Amazon\u0027s Frontier teams ship with Kiro",
+    "video_url": "https://www.youtube.com/watch?v=DITWhh2-k48",
+    "published_at": "2026-12-25T04:57:12.8591933+00:00",
+    "hosts": 2,
+    "host1_name": "JORDAN",
+    "host2_name": "MIKE",
+    "num_frames": 12,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "marin",
+    "voice_host2": "cedar",
+    "tts_model": "gpt-realtime-2.1-mini",
+    "tts_speed": 1,
+    "audio_url": "https://podslacker.com/slackcasts/AWS reInvent 2026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_podcast.mp3",
+    "audio_file_size_bytes": 9759936,
+    "audio_duration_seconds": 1219,
+    "episode_summary": "At re:Invent 2026, Eva Knight from Amazon\u2019s Next Generation Developer Experience team and McLaren Stanley, a senior principal engineer in Amazon Stores, explained why some teams shipped substantially more with Kiro while others abandoned it. Their argument was that the gains came from changing the\u2026",
+    "episode_number": 31
   }
 }
