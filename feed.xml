@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>PodSlacker Podcast</title>
     <link>https://podslacker.com/slackcasts/</link>
-    <description>AI does the watching. You do the listening. One URL. One podcast. Zero effort. Your YouTube backlog, podcasted. Slack off smarter — let AI listen for you.</description>
+    <description>AI does the watching. You do the listening. Every episode is an AI-generated summary and discussion of a YouTube talk, keynote or tutorial, with a link to the original video. Slack off smarter — let AI listen for you.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:41:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:46:53 +0000</lastBuildDate>
     <atom:link href="https://podslacker.com/slackcasts/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>PodSlacker</itunes:author>
     <itunes:type>episodic</itunes:type>
@@ -21,9 +21,14 @@
     <item>
       <title>Beyond code generation: accelerating the entire SDLC on AWS</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_page.html</link>
-      <description><![CDATA[In this AWS re:Invent session, Kiro business lead Adnan Bilwani argued that AI can get developers from idea to pull request faster without speeding up architecture decisions, reviews, compliance handoffs, or releases. AWS specialist solutions architect Ryan Bachman demonstrated a Kiro Crew software…]]></description>
+      <description><![CDATA[In this AWS re:Invent session, Kiro business lead Adnan Bilwani argued that AI can get developers from idea to pull request faster without speeding up architecture decisions, reviews, compliance handoffs, or releases. AWS specialist solutions architect Ryan Bachman demonstrated a Kiro Crew software…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=6U9lfMqU3U4
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_page.html]]></description>
+      <content:encoded><![CDATA[<p>In this AWS re:Invent session, Kiro business lead Adnan Bilwani argued that AI can get developers from idea to pull request faster without speeding up architecture decisions, reviews, compliance handoffs, or releases. AWS specialist solutions architect Ryan Bachman demonstrated a Kiro Crew software…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=6U9lfMqU3U4">https://www.youtube.com/watch?v=6U9lfMqU3U4</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">6U9lfMqU3U4</guid>
-      <pubDate>Fri, 25 Dec 2026 05:40:58 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 17:46:46 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/beyond_code_generation_accelerating_the_entire_sdl_6U9lfMqU3U4_podcast.mp3" length="11317440" type="audio/mpeg" />
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -35,7 +40,12 @@
     <item>
       <title>AI discipline: UCLA's data foundation and framework for saying no</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_page.html</link>
-      <description><![CDATA[AWS’s Mary Strain and Aditya Singh joined UCLA Deputy CIO Veronica Garcia for a conference session on building a data foundation for AI and deciding which projects deserve to go into production. Singh showed why an agent needs a map of institutional data, definitions, and permissions rather than…]]></description>
+      <description><![CDATA[AWS’s Mary Strain and Aditya Singh joined UCLA Deputy CIO Veronica Garcia for a conference session on building a data foundation for AI and deciding which projects deserve to go into production. Singh showed why an agent needs a map of institutional data, definitions, and permissions rather than…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=nHM9tQUzJDc
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_page.html]]></description>
+      <content:encoded><![CDATA[<p>AWS’s Mary Strain and Aditya Singh joined UCLA Deputy CIO Veronica Garcia for a conference session on building a data foundation for AI and deciding which projects deserve to go into production. Singh showed why an agent needs a map of institutional data, definitions, and permissions rather than…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=nHM9tQUzJDc">https://www.youtube.com/watch?v=nHM9tQUzJDc</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">nHM9tQUzJDc</guid>
       <pubDate>Fri, 25 Dec 2026 05:24:29 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_podcast.mp3" length="10360704" type="audio/mpeg" />
@@ -49,7 +59,12 @@
     <item>
       <title>10x or bust: How Amazon's Frontier teams ship with Kiro</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html</link>
-      <description><![CDATA[At re:Invent 2026, Eva Knight from Amazon’s Next Generation Developer Experience team and McLaren Stanley, a senior principal engineer in Amazon Stores, explained why some teams shipped substantially more with Kiro while others abandoned it. Their argument was that the gains came from changing the…]]></description>
+      <description><![CDATA[At re:Invent 2026, Eva Knight from Amazon’s Next Generation Developer Experience team and McLaren Stanley, a senior principal engineer in Amazon Stores, explained why some teams shipped substantially more with Kiro while others abandoned it. Their argument was that the gains came from changing the…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=DITWhh2-k48
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html]]></description>
+      <content:encoded><![CDATA[<p>At re:Invent 2026, Eva Knight from Amazon’s Next Generation Developer Experience team and McLaren Stanley, a senior principal engineer in Amazon Stores, explained why some teams shipped substantially more with Kiro while others abandoned it. Their argument was that the gains came from changing the…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=DITWhh2-k48">https://www.youtube.com/watch?v=DITWhh2-k48</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">DITWhh2-k48</guid>
       <pubDate>Fri, 25 Dec 2026 04:57:12 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/10x_or_bust_how_amazons_frontier_teams_ship_with_k_DITWhh2-k48_podcast.mp3" length="9759936" type="audio/mpeg" />
@@ -63,7 +78,12 @@
     <item>
       <title>Shared Kiro Crew: how to work with shared coding agents on your team</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_page.html</link>
-      <description><![CDATA[AWS product manager Kyle and Kiro principal designer Molly Adair explain how Kiro Crew went from a personal coding workspace to an always-on environment that engineering, product, and design can use together. Kyle shows how the team handles identity, issue triage, reviews, and releases; Adair shows…]]></description>
+      <description><![CDATA[AWS product manager Kyle and Kiro principal designer Molly Adair explain how Kiro Crew went from a personal coding workspace to an always-on environment that engineering, product, and design can use together. Kyle shows how the team handles identity, issue triage, reviews, and releases; Adair shows…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=D3C7jnD1QpE
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_page.html]]></description>
+      <content:encoded><![CDATA[<p>AWS product manager Kyle and Kiro principal designer Molly Adair explain how Kiro Crew went from a personal coding workspace to an always-on environment that engineering, product, and design can use together. Kyle shows how the team handles identity, issue triage, reviews, and releases; Adair shows…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=D3C7jnD1QpE">https://www.youtube.com/watch?v=D3C7jnD1QpE</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">D3C7jnD1QpE</guid>
       <pubDate>Tue, 22 Dec 2026 05:32:06 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/shared_kiro_crew_how_to_work_with_shared_coding_ag_D3C7jnD1QpE_podcast.mp3" length="10584576" type="audio/mpeg" />
@@ -77,7 +97,12 @@
     <item>
       <title>MCP vs API: Why traditional APIs are failing AI agents</title>
       <link>https://podslacker.com/slackcasts/Prepping%20For%20the%20Agent%20Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_page.html</link>
-      <description><![CDATA[An unidentified presenter explains why the Model Context Protocol (MCP) changes how AI agents use tools without replacing the APIs those tools run on. The argument is that an endpoint can be predictable for application code while still leaving a model unsure which function to call, what inputs to…]]></description>
+      <description><![CDATA[An unidentified presenter explains why the Model Context Protocol (MCP) changes how AI agents use tools without replacing the APIs those tools run on. The argument is that an endpoint can be predictable for application code while still leaving a model unsure which function to call, what inputs to…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=185XGEMefgc
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Prepping%20For%20the%20Agent%20Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_page.html]]></description>
+      <content:encoded><![CDATA[<p>An unidentified presenter explains why the Model Context Protocol (MCP) changes how AI agents use tools without replacing the APIs those tools run on. The argument is that an endpoint can be predictable for application code while still leaving a model unsure which function to call, what inputs to…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=185XGEMefgc">https://www.youtube.com/watch?v=185XGEMefgc</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Prepping%20For%20the%20Agent%20Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_page.html">https://podslacker.com/slackcasts/Prepping%20For%20the%20Agent%20Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">185XGEMefgc</guid>
       <pubDate>Fri, 04 Dec 2026 19:33:30 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Prepping%20For%20the%20Agent%20Onslaught/mcp_vs_api_why_traditional_apis_are_failing_ai_age_185XGEMefgc_podcast.mp3" length="9459072" type="audio/mpeg" />
@@ -91,7 +116,12 @@
     <item>
       <title>AWS re:Invent 2026 - Technical Innovations Keynote</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html</link>
-      <description><![CDATA[AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS…]]></description>
+      <description><![CDATA[AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=0wajYQ2eZGA
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html]]></description>
+      <content:encoded><![CDATA[<p>AWS chief AI and technology officer Matt Wood closed re:Invent 2026 with a technical keynote on how AWS brings capacity online, gets more work out of existing infrastructure, and builds for agents that can check their work and retry. Ron from the Trainium team, Odyssey CEO Oliver Cameron, AWS…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=0wajYQ2eZGA">https://www.youtube.com/watch?v=0wajYQ2eZGA</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">0wajYQ2eZGA</guid>
       <pubDate>Thu, 24 Dec 2026 17:12:34 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_podcast.mp3" length="29751168" type="audio/mpeg" />
@@ -105,7 +135,12 @@
     <item>
       <title>AWS re:Invent 2026 - AWS Partner Keynote</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html</link>
-      <description><![CDATA[At the AWS re:Invent 2026 Partner Keynote, AWS partner chief Ruba Borno used migration, Marriott’s hotel systems overhaul, and Presidio’s internal AI rollout to argue that agents pay off when teams redesign the work, not when they automate the same steps. Marriott’s Drew Pinto and Presidio’s Bob…]]></description>
+      <description><![CDATA[At the AWS re:Invent 2026 Partner Keynote, AWS partner chief Ruba Borno used migration, Marriott’s hotel systems overhaul, and Presidio’s internal AI rollout to argue that agents pay off when teams redesign the work, not when they automate the same steps. Marriott’s Drew Pinto and Presidio’s Bob…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=lphJhplchWQ
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html]]></description>
+      <content:encoded><![CDATA[<p>At the AWS re:Invent 2026 Partner Keynote, AWS partner chief Ruba Borno used migration, Marriott’s hotel systems overhaul, and Presidio’s internal AI rollout to argue that agents pay off when teams redesign the work, not when they automate the same steps. Marriott’s Drew Pinto and Presidio’s Bob…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=lphJhplchWQ">https://www.youtube.com/watch?v=lphJhplchWQ</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">lphJhplchWQ</guid>
       <pubDate>Thu, 24 Dec 2026 05:41:13 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_podcast.mp3" length="30615552" type="audio/mpeg" />
@@ -119,7 +154,12 @@
     <item>
       <title>AWS re:Invent 2026 - Data &amp; AI Keynote</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html</link>
-      <description><![CDATA[At the AWS re:Invent 2026 Data & AI Keynote, Swami Sivasubramanian, Andy Warfield, and Francesca Vazquez argued that getting agents into production is less a model problem than a data infrastructure problem. They organized the keynote around three changes: databases that can keep up with…]]></description>
+      <description><![CDATA[At the AWS re:Invent 2026 Data & AI Keynote, Swami Sivasubramanian, Andy Warfield, and Francesca Vazquez argued that getting agents into production is less a model problem than a data infrastructure problem. They organized the keynote around three changes: databases that can keep up with…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=z8R2Bu9C7y8
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html]]></description>
+      <content:encoded><![CDATA[<p>At the AWS re:Invent 2026 Data &amp; AI Keynote, Swami Sivasubramanian, Andy Warfield, and Francesca Vazquez argued that getting agents into production is less a model problem than a data infrastructure problem. They organized the keynote around three changes: databases that can keep up with…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=z8R2Bu9C7y8">https://www.youtube.com/watch?v=z8R2Bu9C7y8</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">ELLEbQ2o83M</guid>
       <pubDate>Fri, 04 Dec 2026 06:13:23 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_podcast.mp3" length="35357184" type="audio/mpeg" />
@@ -133,7 +173,12 @@
     <item>
       <title>AWS re:Invent 2026 - CEO Keynote with Matt Garman</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html</link>
-      <description><![CDATA[AWS CEO Matt Garman used his re:Invent 2026 keynote to argue that agents are becoming the heaviest users of cloud infrastructure, analytics and inference—and that enterprises won’t give them consequential work without better control over spending and behavior. DoorDash CEO Tony Xu, DuckDB co-creator…]]></description>
+      <description><![CDATA[AWS CEO Matt Garman used his re:Invent 2026 keynote to argue that agents are becoming the heaviest users of cloud infrastructure, analytics and inference—and that enterprises won’t give them consequential work without better control over spending and behavior. DoorDash CEO Tony Xu, DuckDB co-creator…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=Q4zmoZfJdEs
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html]]></description>
+      <content:encoded><![CDATA[<p>AWS CEO Matt Garman used his re:Invent 2026 keynote to argue that agents are becoming the heaviest users of cloud infrastructure, analytics and inference—and that enterprises won’t give them consequential work without better control over spending and behavior. DoorDash CEO Tony Xu, DuckDB co-creator…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=Q4zmoZfJdEs">https://www.youtube.com/watch?v=Q4zmoZfJdEs</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">Q4zmoZfJdEs</guid>
       <pubDate>Fri, 04 Dec 2026 06:00:59 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_podcast.mp3" length="42495360" type="audio/mpeg" />
@@ -147,7 +192,12 @@
     <item>
       <title>AWS re:Invent 2026 - Developer Keynote</title>
       <link>https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html</link>
-      <description><![CDATA[At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster…]]></description>
+      <description><![CDATA[At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=4AiKCcx825g
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html]]></description>
+      <content:encoded><![CDATA[<p>At the AWS re:Invent 2026 Developer Keynote, AWS’s Marc Brooker, Eric Johnson, Martin Beeby and Neha Rungta asked what one developer can build once agents can work without constant supervision; Werner Vogels joined at the end to present the Now Go Build Award. Their answer was to give agents faster…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=4AiKCcx825g">https://www.youtube.com/watch?v=4AiKCcx825g</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html">https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">4AiKCcx825g</guid>
       <pubDate>Thu, 24 Dec 2026 17:44:58 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_podcast.mp3" length="13399104" type="audio/mpeg" />
@@ -161,7 +211,12 @@
     <item>
       <title>Stop over engineering your AI dev setup and just start</title>
       <link>https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_page.html</link>
-      <description><![CDATA[This is a Next '26 GDE Lounge interview in which Aja Hammerly talks with Richard Seroter about how he actually uses Google's AI developer tooling day to day. Rather than surveying the whole product portfolio, the conversation focuses on Seroter's real workflows: keeping a CLI open for one-off…]]></description>
+      <description><![CDATA[This is a Next '26 GDE Lounge interview in which Aja Hammerly talks with Richard Seroter about how he actually uses Google's AI developer tooling day to day. Rather than surveying the whole product portfolio, the conversation focuses on Seroter's real workflows: keeping a CLI open for one-off…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=nupw_OHAL9I
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_page.html]]></description>
+      <content:encoded><![CDATA[<p>This is a Next &#39;26 GDE Lounge interview in which Aja Hammerly talks with Richard Seroter about how he actually uses Google&#39;s AI developer tooling day to day. Rather than surveying the whole product portfolio, the conversation focuses on Seroter&#39;s real workflows: keeping a CLI open for one-off…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=nupw_OHAL9I">https://www.youtube.com/watch?v=nupw_OHAL9I</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_page.html">https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">nupw_OHAL9I</guid>
       <pubDate>Thu, 24 Dec 2026 16:54:11 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/3%20Minute%20Videos/stop_over_engineering_your_ai_dev_setup_and_just_s_nupw_OHAL9I_podcast.mp3" length="6572544" type="audio/mpeg" />
@@ -175,7 +230,12 @@
     <item>
       <title>Microsoft Build 2026 | Satya Nadella Opening Keynote</title>
       <link>https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_page.html</link>
-      <description><![CDATA[The video presents the Microsoft Build 2026 conference, specifically the opening keynote by Satya Nadella, CEO of Microsoft. The focus of the event is on the advancements in AI technology and how developers can harness these technologies to create innovative solutions. Microsoft emphasizes the…]]></description>
+      <description><![CDATA[The video presents the Microsoft Build 2026 conference, specifically the opening keynote by Satya Nadella, CEO of Microsoft. The focus of the event is on the advancements in AI technology and how developers can harness these technologies to create innovative solutions. Microsoft emphasizes the…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=FFMm454fxNA
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video presents the Microsoft Build 2026 conference, specifically the opening keynote by Satya Nadella, CEO of Microsoft. The focus of the event is on the advancements in AI technology and how developers can harness these technologies to create innovative solutions. Microsoft emphasizes the…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=FFMm454fxNA">https://www.youtube.com/watch?v=FFMm454fxNA</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_page.html">https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">FFMm454fxNA</guid>
       <pubDate>Thu, 24 Dec 2026 05:07:00 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Microsoft%20Build%202026/microsoft_build_2026_opening_keynote_FFMm454fxNA_podcast.mp3" length="3629376" type="audio/mpeg" />
@@ -189,7 +249,12 @@
     <item>
       <title>7 Cool Metronome Games [ AN's Bass Lessons #5 ]</title>
       <link>https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/7_cool_metronome_games_ans_bass_lessons_5_u6hg8GcLc-4_page.html</link>
-      <description><![CDATA[In this lesson Adam Neil shows how to turn a simple metronome into a powerful practice tool for bass players. By shifting where the click lands—onto “ands,” beats 2 & 4, or even only once per measure—learners can train their internal pulse, improve subdivision awareness, and expose timing…]]></description>
+      <description><![CDATA[In this lesson Adam Neil shows how to turn a simple metronome into a powerful practice tool for bass players. By shifting where the click lands—onto “ands,” beats 2 & 4, or even only once per measure—learners can train their internal pulse, improve subdivision awareness, and expose timing…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=u6hg8GcLc-4
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/7_cool_metronome_games_ans_bass_lessons_5_u6hg8GcLc-4_page.html]]></description>
+      <content:encoded><![CDATA[<p>In this lesson Adam Neil shows how to turn a simple metronome into a powerful practice tool for bass players. By shifting where the click lands—onto “ands,” beats 2 &amp; 4, or even only once per measure—learners can train their internal pulse, improve subdivision awareness, and expose timing…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=u6hg8GcLc-4">https://www.youtube.com/watch?v=u6hg8GcLc-4</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/7_cool_metronome_games_ans_bass_lessons_5_u6hg8GcLc-4_page.html">https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/7_cool_metronome_games_ans_bass_lessons_5_u6hg8GcLc-4_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">u6hg8GcLc-4</guid>
       <pubDate>Tue, 26 May 2026 19:18:47 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/7_cool_metronome_games_ans_bass_lessons_5_u6hg8GcLc-4_podcast.mp3" length="3034728" type="audio/mpeg" />
@@ -203,7 +268,12 @@
     <item>
       <title>Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)</title>
       <link>https://podslacker.com/slackcasts/3%20Minute%20Videos/rick_astley_never_gonna_give_you_up_official_video_dQw4w9WgXcQ_page.html</link>
-      <description><![CDATA[The video is the official 4K remaster of Rick Astley’s classic 1987 pop hit “Never Gonna Give You Up.” It features the original lyrics performed by Astley, accompanied by the iconic music‑video visuals that have become synonymous with internet “Rickrolling.” The purpose of the upload is to present…]]></description>
+      <description><![CDATA[The video is the official 4K remaster of Rick Astley’s classic 1987 pop hit “Never Gonna Give You Up.” It features the original lyrics performed by Astley, accompanied by the iconic music‑video visuals that have become synonymous with internet “Rickrolling.” The purpose of the upload is to present…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/3%20Minute%20Videos/rick_astley_never_gonna_give_you_up_official_video_dQw4w9WgXcQ_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video is the official 4K remaster of Rick Astley’s classic 1987 pop hit “Never Gonna Give You Up.” It features the original lyrics performed by Astley, accompanied by the iconic music‑video visuals that have become synonymous with internet “Rickrolling.” The purpose of the upload is to present…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">https://www.youtube.com/watch?v=dQw4w9WgXcQ</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/3%20Minute%20Videos/rick_astley_never_gonna_give_you_up_official_video_dQw4w9WgXcQ_page.html">https://podslacker.com/slackcasts/3%20Minute%20Videos/rick_astley_never_gonna_give_you_up_official_video_dQw4w9WgXcQ_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">dQw4w9WgXcQ</guid>
       <pubDate>Tue, 26 May 2026 19:13:44 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/3%20Minute%20Videos/rick_astley_never_gonna_give_you_up_official_video_dQw4w9WgXcQ_podcast.mp3" length="2202744" type="audio/mpeg" />
@@ -217,7 +287,12 @@
     <item>
       <title>Google I/O '26 Keynote</title>
       <link>https://podslacker.com/slackcasts/Google%20IO%202026/google_io_26_keynote_wYSncx9zLIU_page.html</link>
-      <description><![CDATA[Google’s 2026 I/O keynote, led by Sundar Pichai and featuring DeepMind’s Demis Hassabis, showcased the company’s AI‑first strategy and the rapid expansion of its Gemini models across products. Highlights included staggering growth in AI usage, new Gemini Omni capabilities, major hardware upgrades…]]></description>
+      <description><![CDATA[Google’s 2026 I/O keynote, led by Sundar Pichai and featuring DeepMind’s Demis Hassabis, showcased the company’s AI‑first strategy and the rapid expansion of its Gemini models across products. Highlights included staggering growth in AI usage, new Gemini Omni capabilities, major hardware upgrades…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=wYSncx9zLIU
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20IO%202026/google_io_26_keynote_wYSncx9zLIU_page.html]]></description>
+      <content:encoded><![CDATA[<p>Google’s 2026 I/O keynote, led by Sundar Pichai and featuring DeepMind’s Demis Hassabis, showcased the company’s AI‑first strategy and the rapid expansion of its Gemini models across products. Highlights included staggering growth in AI usage, new Gemini Omni capabilities, major hardware upgrades…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=wYSncx9zLIU">https://www.youtube.com/watch?v=wYSncx9zLIU</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20IO%202026/google_io_26_keynote_wYSncx9zLIU_page.html">https://podslacker.com/slackcasts/Google%20IO%202026/google_io_26_keynote_wYSncx9zLIU_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">wYSncx9zLIU</guid>
       <pubDate>Tue, 26 May 2026 17:18:28 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20IO%202026/google_io_26_keynote_wYSncx9zLIU_podcast.mp3" length="5591472" type="audio/mpeg" />
@@ -231,7 +306,12 @@
     <item>
       <title>Junior Kimbrough Guitar Lesson - Meet Me In The City Tutorial With Tabs</title>
       <link>https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/junior_kimbrough_guitar_lesson_meet_me_in_the_city_q7MwP9qbsOo_page.html</link>
-      <description><![CDATA[This tutorial breaks down Junior Kimbrough’s blues‑rock classic “Meet Me In The City.” The instructor focuses on mastering the song’s 18‑bar intro—with its monotonic bass‑drone pattern and call‑and‑response melody—before quickly covering the verse, chorus, bridge (shuffle), and ending tag. Emphasis…]]></description>
+      <description><![CDATA[This tutorial breaks down Junior Kimbrough’s blues‑rock classic “Meet Me In The City.” The instructor focuses on mastering the song’s 18‑bar intro—with its monotonic bass‑drone pattern and call‑and‑response melody—before quickly covering the verse, chorus, bridge (shuffle), and ending tag. Emphasis…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=q7MwP9qbsOo
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/junior_kimbrough_guitar_lesson_meet_me_in_the_city_q7MwP9qbsOo_page.html]]></description>
+      <content:encoded><![CDATA[<p>This tutorial breaks down Junior Kimbrough’s blues‑rock classic “Meet Me In The City.” The instructor focuses on mastering the song’s 18‑bar intro—with its monotonic bass‑drone pattern and call‑and‑response melody—before quickly covering the verse, chorus, bridge (shuffle), and ending tag. Emphasis…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=q7MwP9qbsOo">https://www.youtube.com/watch?v=q7MwP9qbsOo</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/junior_kimbrough_guitar_lesson_meet_me_in_the_city_q7MwP9qbsOo_page.html">https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/junior_kimbrough_guitar_lesson_meet_me_in_the_city_q7MwP9qbsOo_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">q7MwP9qbsOo</guid>
       <pubDate>Tue, 26 May 2026 19:08:37 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/junior_kimbrough_guitar_lesson_meet_me_in_the_city_q7MwP9qbsOo_podcast.mp3" length="2767992" type="audio/mpeg" />
@@ -245,7 +325,12 @@
     <item>
       <title>The Hypnotic Sound of Hill Country Blues - A Guitar Lesson with a Guitar Teacher</title>
       <link>https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/the_hypnotic_sound_of_hill_country_blues_a_guitar_a0z-2s5BRBs_page.html</link>
-      <description><![CDATA[The video introduces Hill Country blues, a rhythm‑driven, upbeat offshoot of Mississippi blues that developed for dancing in juke‑joints. The instructor explains the two main sub‑styles—Delta Drone and Hypnotic Boogie—and demonstrates the distinctive percussive right‑hand technique that gives the…]]></description>
+      <description><![CDATA[The video introduces Hill Country blues, a rhythm‑driven, upbeat offshoot of Mississippi blues that developed for dancing in juke‑joints. The instructor explains the two main sub‑styles—Delta Drone and Hypnotic Boogie—and demonstrates the distinctive percussive right‑hand technique that gives the…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=a0z-2s5BRBs
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/the_hypnotic_sound_of_hill_country_blues_a_guitar_a0z-2s5BRBs_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video introduces Hill Country blues, a rhythm‑driven, upbeat offshoot of Mississippi blues that developed for dancing in juke‑joints. The instructor explains the two main sub‑styles—Delta Drone and Hypnotic Boogie—and demonstrates the distinctive percussive right‑hand technique that gives the…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=a0z-2s5BRBs">https://www.youtube.com/watch?v=a0z-2s5BRBs</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/the_hypnotic_sound_of_hill_country_blues_a_guitar_a0z-2s5BRBs_page.html">https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/the_hypnotic_sound_of_hill_country_blues_a_guitar_a0z-2s5BRBs_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">a0z-2s5BRBs</guid>
       <pubDate>Tue, 26 May 2026 19:03:20 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/the_hypnotic_sound_of_hill_country_blues_a_guitar_a0z-2s5BRBs_podcast.mp3" length="3483384" type="audio/mpeg" />
@@ -259,7 +344,12 @@
     <item>
       <title>Goin Down South (RL Burnside, Black Keys) Guitar Lesson with tabs</title>
       <link>https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/goin_down_south_rl_burnside_black_keys_guitar_less_wAAPcsR0waU_page.html</link>
-      <description><![CDATA[In this lesson the instructor breaks down the hill‑country blues tune “Goin’ Down South” (made famous by R.L. Burnside and covered by The Black Keys). He explains the style’s riff‑based, groove‑focused nature, then teaches the main eight‑bar riff in two parts and demonstrates two different…]]></description>
+      <description><![CDATA[In this lesson the instructor breaks down the hill‑country blues tune “Goin’ Down South” (made famous by R.L. Burnside and covered by The Black Keys). He explains the style’s riff‑based, groove‑focused nature, then teaches the main eight‑bar riff in two parts and demonstrates two different…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=wAAPcsR0waU
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/goin_down_south_rl_burnside_black_keys_guitar_less_wAAPcsR0waU_page.html]]></description>
+      <content:encoded><![CDATA[<p>In this lesson the instructor breaks down the hill‑country blues tune “Goin’ Down South” (made famous by R.L. Burnside and covered by The Black Keys). He explains the style’s riff‑based, groove‑focused nature, then teaches the main eight‑bar riff in two parts and demonstrates two different…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=wAAPcsR0waU">https://www.youtube.com/watch?v=wAAPcsR0waU</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/goin_down_south_rl_burnside_black_keys_guitar_less_wAAPcsR0waU_page.html">https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/goin_down_south_rl_burnside_black_keys_guitar_less_wAAPcsR0waU_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">wAAPcsR0waU</guid>
       <pubDate>Tue, 26 May 2026 18:57:17 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Hill%20Country%20Guitar%20Lessons/goin_down_south_rl_burnside_black_keys_guitar_less_wAAPcsR0waU_podcast.mp3" length="3234456" type="audio/mpeg" />
@@ -273,7 +363,12 @@
     <item>
       <title>Developer Keynote (Google I/O '26)</title>
       <link>https://podslacker.com/slackcasts/Google%20IO%202026/developer_keynote_google_io_26_aqmpZocmR8o_page.html</link>
-      <description><![CDATA[In this keynote, Google announced a suite of new tools that push AI from simple assistance toward fully‑featured, autonomous agents. Building on recent model releases—Gemini 3.5, Gemini Spark and the open‑source Gemma 4—Google introduced Google Antigravity, an agent‑centric development platform, and…]]></description>
+      <description><![CDATA[In this keynote, Google announced a suite of new tools that push AI from simple assistance toward fully‑featured, autonomous agents. Building on recent model releases—Gemini 3.5, Gemini Spark and the open‑source Gemma 4—Google introduced Google Antigravity, an agent‑centric development platform, and…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=aqmpZocmR8o
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20IO%202026/developer_keynote_google_io_26_aqmpZocmR8o_page.html]]></description>
+      <content:encoded><![CDATA[<p>In this keynote, Google announced a suite of new tools that push AI from simple assistance toward fully‑featured, autonomous agents. Building on recent model releases—Gemini 3.5, Gemini Spark and the open‑source Gemma 4—Google introduced Google Antigravity, an agent‑centric development platform, and…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=aqmpZocmR8o">https://www.youtube.com/watch?v=aqmpZocmR8o</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20IO%202026/developer_keynote_google_io_26_aqmpZocmR8o_page.html">https://podslacker.com/slackcasts/Google%20IO%202026/developer_keynote_google_io_26_aqmpZocmR8o_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">aqmpZocmR8o</guid>
       <pubDate>Tue, 26 May 2026 18:51:44 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20IO%202026/developer_keynote_google_io_26_aqmpZocmR8o_podcast.mp3" length="5114160" type="audio/mpeg" />
@@ -287,7 +382,12 @@
     <item>
       <title>What's new with Gemini Enterprise app</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_with_gemini_enterprise_app_Tc3IiGNmXHc_page.html</link>
-      <description><![CDATA[The session, presented by Jamie Deggeer and joined by engineering lead Dave Teggart plus customers from KPMG and Signal Iduna, details the latest advancements in Gemini Enterprise—Google Cloud’s AI platform for the workplace. It introduces the new Gemini Enterprise Agent platform, explains how the…]]></description>
+      <description><![CDATA[The session, presented by Jamie Deggeer and joined by engineering lead Dave Teggart plus customers from KPMG and Signal Iduna, details the latest advancements in Gemini Enterprise—Google Cloud’s AI platform for the workplace. It introduces the new Gemini Enterprise Agent platform, explains how the…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=Tc3IiGNmXHc
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_with_gemini_enterprise_app_Tc3IiGNmXHc_page.html]]></description>
+      <content:encoded><![CDATA[<p>The session, presented by Jamie Deggeer and joined by engineering lead Dave Teggart plus customers from KPMG and Signal Iduna, details the latest advancements in Gemini Enterprise—Google Cloud’s AI platform for the workplace. It introduces the new Gemini Enterprise Agent platform, explains how the…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=Tc3IiGNmXHc">https://www.youtube.com/watch?v=Tc3IiGNmXHc</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_with_gemini_enterprise_app_Tc3IiGNmXHc_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_with_gemini_enterprise_app_Tc3IiGNmXHc_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">Tc3IiGNmXHc</guid>
       <pubDate>Tue, 26 May 2026 18:43:54 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_with_gemini_enterprise_app_Tc3IiGNmXHc_podcast.mp3" length="4988088" type="audio/mpeg" />
@@ -301,7 +401,12 @@
     <item>
       <title>What's new in Google Cloud's agent platform</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_in_google_clouds_agent_platform_FxnjRYo3fpU_page.html</link>
-      <description><![CDATA[The session walks through the latest evolution of Google Cloud’s Agent Platform, explaining how it moves from prototype‑level chatbots to production‑grade, autonomous agents that can run at scale across an enterprise. Aman Khan (product manager) and Lavi (DevRel) outline new capabilities, showcase…]]></description>
+      <description><![CDATA[The session walks through the latest evolution of Google Cloud’s Agent Platform, explaining how it moves from prototype‑level chatbots to production‑grade, autonomous agents that can run at scale across an enterprise. Aman Khan (product manager) and Lavi (DevRel) outline new capabilities, showcase…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=FxnjRYo3fpU
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_in_google_clouds_agent_platform_FxnjRYo3fpU_page.html]]></description>
+      <content:encoded><![CDATA[<p>The session walks through the latest evolution of Google Cloud’s Agent Platform, explaining how it moves from prototype‑level chatbots to production‑grade, autonomous agents that can run at scale across an enterprise. Aman Khan (product manager) and Lavi (DevRel) outline new capabilities, showcase…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=FxnjRYo3fpU">https://www.youtube.com/watch?v=FxnjRYo3fpU</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_in_google_clouds_agent_platform_FxnjRYo3fpU_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_in_google_clouds_agent_platform_FxnjRYo3fpU_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">FxnjRYo3fpU</guid>
       <pubDate>Tue, 26 May 2026 18:36:12 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/whats_new_in_google_clouds_agent_platform_FxnjRYo3fpU_podcast.mp3" length="6136416" type="audio/mpeg" />
@@ -315,7 +420,12 @@
     <item>
       <title>The agentic shift in software development life cycle</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_shift_in_software_development_life_cyc_161TA9Z0vxk_page.html</link>
-      <description><![CDATA[The session explores the agentic shift in the software development life‑cycle, focusing on how AI agents are increasingly used to write, review, and manage code. The speakers discuss adoption trends, the challenges of coordinating multiple agents, and a new open‑source framework—Cyan—that acts as a…]]></description>
+      <description><![CDATA[The session explores the agentic shift in the software development life‑cycle, focusing on how AI agents are increasingly used to write, review, and manage code. The speakers discuss adoption trends, the challenges of coordinating multiple agents, and a new open‑source framework—Cyan—that acts as a…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=161TA9Z0vxk
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_shift_in_software_development_life_cyc_161TA9Z0vxk_page.html]]></description>
+      <content:encoded><![CDATA[<p>The session explores the agentic shift in the software development life‑cycle, focusing on how AI agents are increasingly used to write, review, and manage code. The speakers discuss adoption trends, the challenges of coordinating multiple agents, and a new open‑source framework—Cyan—that acts as a…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=161TA9Z0vxk">https://www.youtube.com/watch?v=161TA9Z0vxk</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_shift_in_software_development_life_cyc_161TA9Z0vxk_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_shift_in_software_development_life_cyc_161TA9Z0vxk_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">161TA9Z0vxk</guid>
       <pubDate>Tue, 26 May 2026 18:26:40 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_shift_in_software_development_life_cyc_161TA9Z0vxk_podcast.mp3" length="4545504" type="audio/mpeg" />
@@ -329,7 +439,12 @@
     <item>
       <title>The agentic ROI framework for lean teams</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_roi_framework_for_lean_teams_GcQs3qf-AAE_page.html</link>
-      <description><![CDATA[The video introduces the Agentic ROI Framework, a structured approach for lean teams to turn AI hype into measurable business value.  Through a mix of theory, a real‑world case study from One United Bank, and a demo of AI agents managing cloud spend, the presenters show how to identify high‑friction…]]></description>
+      <description><![CDATA[The video introduces the Agentic ROI Framework, a structured approach for lean teams to turn AI hype into measurable business value.  Through a mix of theory, a real‑world case study from One United Bank, and a demo of AI agents managing cloud spend, the presenters show how to identify high‑friction…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=GcQs3qf-AAE
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_roi_framework_for_lean_teams_GcQs3qf-AAE_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video introduces the Agentic ROI Framework, a structured approach for lean teams to turn AI hype into measurable business value.  Through a mix of theory, a real‑world case study from One United Bank, and a demo of AI agents managing cloud spend, the presenters show how to identify high‑friction…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=GcQs3qf-AAE">https://www.youtube.com/watch?v=GcQs3qf-AAE</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_roi_framework_for_lean_teams_GcQs3qf-AAE_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_roi_framework_for_lean_teams_GcQs3qf-AAE_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">GcQs3qf-AAE</guid>
       <pubDate>Tue, 26 May 2026 18:19:35 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/the_agentic_roi_framework_for_lean_teams_GcQs3qf-AAE_podcast.mp3" length="5010264" type="audio/mpeg" />
@@ -343,7 +458,12 @@
     <item>
       <title>Google Cloud Next '26 Opening Keynote</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/google_cloud_next_26_opening_keynote_11PBno-cJ1g_page.html</link>
-      <description><![CDATA[The opening keynote at Google Cloud Next ’26 highlighted Google’s transition from AI pilots to enterprise‑wide production. Sundar Pichai and Thomas Kurian charted massive capital investments, showcased how Google uses AI internally, and announced the Gemini Enterprise Agent Platform—a unified stack…]]></description>
+      <description><![CDATA[The opening keynote at Google Cloud Next ’26 highlighted Google’s transition from AI pilots to enterprise‑wide production. Sundar Pichai and Thomas Kurian charted massive capital investments, showcased how Google uses AI internally, and announced the Gemini Enterprise Agent Platform—a unified stack…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=11PBno-cJ1g
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/google_cloud_next_26_opening_keynote_11PBno-cJ1g_page.html]]></description>
+      <content:encoded><![CDATA[<p>The opening keynote at Google Cloud Next ’26 highlighted Google’s transition from AI pilots to enterprise‑wide production. Sundar Pichai and Thomas Kurian charted massive capital investments, showcased how Google uses AI internally, and announced the Gemini Enterprise Agent Platform—a unified stack…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=11PBno-cJ1g">https://www.youtube.com/watch?v=11PBno-cJ1g</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/google_cloud_next_26_opening_keynote_11PBno-cJ1g_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/google_cloud_next_26_opening_keynote_11PBno-cJ1g_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">11PBno-cJ1g</guid>
       <pubDate>Tue, 26 May 2026 18:12:03 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/google_cloud_next_26_opening_keynote_11PBno-cJ1g_podcast.mp3" length="5555208" type="audio/mpeg" />
@@ -357,7 +477,12 @@
     <item>
       <title>Gemini Enterprise app: Building the connected enterprise</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/gemini_enterprise_app_building_the_connected_enter_tBw7IVlnwdY_page.html</link>
-      <description><![CDATA[The video introduces Gemini Enterprise, a unified AI platform designed to eliminate the fragmentation caused by multiple AI tools, siloed data, and governance headaches in modern enterprises. Demetri, Sammy, and Dimitri walk through the three core pillars of the product—creative “ask and create,”…]]></description>
+      <description><![CDATA[The video introduces Gemini Enterprise, a unified AI platform designed to eliminate the fragmentation caused by multiple AI tools, siloed data, and governance headaches in modern enterprises. Demetri, Sammy, and Dimitri walk through the three core pillars of the product—creative “ask and create,”…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=tBw7IVlnwdY
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/gemini_enterprise_app_building_the_connected_enter_tBw7IVlnwdY_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video introduces Gemini Enterprise, a unified AI platform designed to eliminate the fragmentation caused by multiple AI tools, siloed data, and governance headaches in modern enterprises. Demetri, Sammy, and Dimitri walk through the three core pillars of the product—creative “ask and create,”…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=tBw7IVlnwdY">https://www.youtube.com/watch?v=tBw7IVlnwdY</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/gemini_enterprise_app_building_the_connected_enter_tBw7IVlnwdY_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/gemini_enterprise_app_building_the_connected_enter_tBw7IVlnwdY_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">tBw7IVlnwdY</guid>
       <pubDate>Tue, 26 May 2026 18:03:46 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/gemini_enterprise_app_building_the_connected_enter_tBw7IVlnwdY_podcast.mp3" length="5557776" type="audio/mpeg" />
@@ -371,7 +496,12 @@
     <item>
       <title>From prototype to production: 45 minutes to a reliable Gemini Enterprise Agent Platform agent</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_prototype_to_production_45_minutes_to_a_relia_fkCTifAqVGg_page.html</link>
-      <description><![CDATA[In this session Booking.com engineers explain how they turned experimental Gen AI prototypes into reliable, production‑grade agents using Google’s Gemini models and Vertex AI. They walk through the evolution of Booking.com’s AI platform, showcase four real‑world use cases (customer‑facing, internal…]]></description>
+      <description><![CDATA[In this session Booking.com engineers explain how they turned experimental Gen AI prototypes into reliable, production‑grade agents using Google’s Gemini models and Vertex AI. They walk through the evolution of Booking.com’s AI platform, showcase four real‑world use cases (customer‑facing, internal…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=fkCTifAqVGg
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_prototype_to_production_45_minutes_to_a_relia_fkCTifAqVGg_page.html]]></description>
+      <content:encoded><![CDATA[<p>In this session Booking.com engineers explain how they turned experimental Gen AI prototypes into reliable, production‑grade agents using Google’s Gemini models and Vertex AI. They walk through the evolution of Booking.com’s AI platform, showcase four real‑world use cases (customer‑facing, internal…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=fkCTifAqVGg">https://www.youtube.com/watch?v=fkCTifAqVGg</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_prototype_to_production_45_minutes_to_a_relia_fkCTifAqVGg_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_prototype_to_production_45_minutes_to_a_relia_fkCTifAqVGg_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">fkCTifAqVGg</guid>
       <pubDate>Tue, 26 May 2026 17:55:29 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_prototype_to_production_45_minutes_to_a_relia_fkCTifAqVGg_podcast.mp3" length="6046992" type="audio/mpeg" />
@@ -385,7 +515,12 @@
     <item>
       <title>From pilot to production: Scaling Gemini with proven practices</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_pilot_to_production_scaling_gemini_with_prove_dBRPi41nrJw_page.html</link>
-      <description><![CDATA[The panel, moderated by Google Applied AI leader Donna, explored how three organizations—DeepMind, JetBrains, and Roblox—have moved Gemini from experimental pilots to production‑grade systems. Each speaker described their company’s mission, the specific Gemini models they use, and the real‑world…]]></description>
+      <description><![CDATA[The panel, moderated by Google Applied AI leader Donna, explored how three organizations—DeepMind, JetBrains, and Roblox—have moved Gemini from experimental pilots to production‑grade systems. Each speaker described their company’s mission, the specific Gemini models they use, and the real‑world…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=dBRPi41nrJw
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_pilot_to_production_scaling_gemini_with_prove_dBRPi41nrJw_page.html]]></description>
+      <content:encoded><![CDATA[<p>The panel, moderated by Google Applied AI leader Donna, explored how three organizations—DeepMind, JetBrains, and Roblox—have moved Gemini from experimental pilots to production‑grade systems. Each speaker described their company’s mission, the specific Gemini models they use, and the real‑world…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=dBRPi41nrJw">https://www.youtube.com/watch?v=dBRPi41nrJw</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_pilot_to_production_scaling_gemini_with_prove_dBRPi41nrJw_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_pilot_to_production_scaling_gemini_with_prove_dBRPi41nrJw_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">dBRPi41nrJw</guid>
       <pubDate>Tue, 26 May 2026 17:46:50 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/from_pilot_to_production_scaling_gemini_with_prove_dBRPi41nrJw_podcast.mp3" length="5359344" type="audio/mpeg" />
@@ -399,7 +534,12 @@
     <item>
       <title>Build production-ready agents on Google Cloud: A guide for architects and CTOs</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/build_production_ready_agents_on_google_cloud_a_gu_Mq4ZY3eE5dI_page.html</link>
-      <description><![CDATA[This session walks architects and CTOs through building production‑ready AI agents on Google Cloud. The speakers outline a four‑stage lifecycle—build, scale, govern, and optimize—and share concrete tools, patterns, and best‑practice principles for each stage. Real‑world experience from Ford Credit…]]></description>
+      <description><![CDATA[This session walks architects and CTOs through building production‑ready AI agents on Google Cloud. The speakers outline a four‑stage lifecycle—build, scale, govern, and optimize—and share concrete tools, patterns, and best‑practice principles for each stage. Real‑world experience from Ford Credit…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=Mq4ZY3eE5dI
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/build_production_ready_agents_on_google_cloud_a_gu_Mq4ZY3eE5dI_page.html]]></description>
+      <content:encoded><![CDATA[<p>This session walks architects and CTOs through building production‑ready AI agents on Google Cloud. The speakers outline a four‑stage lifecycle—build, scale, govern, and optimize—and share concrete tools, patterns, and best‑practice principles for each stage. Real‑world experience from Ford Credit…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=Mq4ZY3eE5dI">https://www.youtube.com/watch?v=Mq4ZY3eE5dI</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/build_production_ready_agents_on_google_cloud_a_gu_Mq4ZY3eE5dI_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/build_production_ready_agents_on_google_cloud_a_gu_Mq4ZY3eE5dI_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">Mq4ZY3eE5dI</guid>
       <pubDate>Tue, 26 May 2026 17:38:38 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/build_production_ready_agents_on_google_cloud_a_gu_Mq4ZY3eE5dI_podcast.mp3" length="4259880" type="audio/mpeg" />
@@ -413,7 +553,12 @@
     <item>
       <title>Agentic commerce: Transform the shopping experience with Google agents and open standards</title>
       <link>https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/agentic_commerce_transform_the_shopping_experience_GNlWClpVtcQ_page.html</link>
-      <description><![CDATA[The session introduces Agentic Commerce, a new way for retailers and payment providers to sell through AI agents using Google Cloud’s open‑source protocols. Jesse (AI incubation lead) explains the market opportunity, showcases Google’s shopping‑agent toolkit, and walks through the Universal Commerce…]]></description>
+      <description><![CDATA[The session introduces Agentic Commerce, a new way for retailers and payment providers to sell through AI agents using Google Cloud’s open‑source protocols. Jesse (AI incubation lead) explains the market opportunity, showcases Google’s shopping‑agent toolkit, and walks through the Universal Commerce…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=GNlWClpVtcQ
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/agentic_commerce_transform_the_shopping_experience_GNlWClpVtcQ_page.html]]></description>
+      <content:encoded><![CDATA[<p>The session introduces Agentic Commerce, a new way for retailers and payment providers to sell through AI agents using Google Cloud’s open‑source protocols. Jesse (AI incubation lead) explains the market opportunity, showcases Google’s shopping‑agent toolkit, and walks through the Universal Commerce…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=GNlWClpVtcQ">https://www.youtube.com/watch?v=GNlWClpVtcQ</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/agentic_commerce_transform_the_shopping_experience_GNlWClpVtcQ_page.html">https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/agentic_commerce_transform_the_shopping_experience_GNlWClpVtcQ_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">GNlWClpVtcQ</guid>
       <pubDate>Tue, 26 May 2026 17:31:57 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/Google%20Cloud%20Next%202026/agentic_commerce_transform_the_shopping_experience_GNlWClpVtcQ_podcast.mp3" length="5812296" type="audio/mpeg" />
@@ -427,7 +572,12 @@
     <item>
       <title>3min Vlog - 5 things you can do to improve yourself</title>
       <link>https://podslacker.com/slackcasts/3%20Minute%20Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_page.html</link>
-      <description><![CDATA[The video presents a quick, three‑minute motivational vlog that highlights five simple habits to help anyone feeling stuck improve their well‑being. The creator urges viewers to make small, consistent changes—better sleep, hydration, exercise, personal time, and open communication—to build “1 %…]]></description>
+      <description><![CDATA[The video presents a quick, three‑minute motivational vlog that highlights five simple habits to help anyone feeling stuck improve their well‑being. The creator urges viewers to make small, consistent changes—better sleep, hydration, exercise, personal time, and open communication—to build “1 %…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=CYEPf7Zk2dw
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/3%20Minute%20Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video presents a quick, three‑minute motivational vlog that highlights five simple habits to help anyone feeling stuck improve their well‑being. The creator urges viewers to make small, consistent changes—better sleep, hydration, exercise, personal time, and open communication—to build “1 %…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=CYEPf7Zk2dw">https://www.youtube.com/watch?v=CYEPf7Zk2dw</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/3%20Minute%20Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_page.html">https://podslacker.com/slackcasts/3%20Minute%20Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">CYEPf7Zk2dw</guid>
       <pubDate>Tue, 26 May 2026 17:24:01 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/3%20Minute%20Videos/3min_vlog_5_things_you_can_do_to_improve_yourself_CYEPf7Zk2dw_podcast.mp3" length="2973600" type="audio/mpeg" />
@@ -441,7 +591,12 @@
     <item>
       <title>How to Reduce Client Churn Insurance: Tips for Renewing Policies Effectively</title>
       <link>https://podslacker.com/slackcasts/3%20Minute%20Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_page.html</link>
-      <description><![CDATA[The video shares practical tactics for insurance agencies to reduce client churn and boost revenue during policy renewals. It emphasizes proactive outreach, handling cancellations thoughtfully, and turning agents into “retention rockstars.” Throughout, the host invites viewers to use their training…]]></description>
+      <description><![CDATA[The video shares practical tactics for insurance agencies to reduce client churn and boost revenue during policy renewals. It emphasizes proactive outreach, handling cancellations thoughtfully, and turning agents into “retention rockstars.” Throughout, the host invites viewers to use their training…
+
+This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.
+Original video: https://www.youtube.com/watch?v=3TKSVb7VOcQ
+Episode page, with the transcript and key moments: https://podslacker.com/slackcasts/3%20Minute%20Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_page.html]]></description>
+      <content:encoded><![CDATA[<p>The video shares practical tactics for insurance agencies to reduce client churn and boost revenue during policy renewals. It emphasizes proactive outreach, handling cancellations thoughtfully, and turning agents into “retention rockstars.” Throughout, the host invites viewers to use their training…</p><p>This episode is an AI-generated summary and discussion of a YouTube video, made with PodSlacker.<br>Original video: <a href="https://www.youtube.com/watch?v=3TKSVb7VOcQ">https://www.youtube.com/watch?v=3TKSVb7VOcQ</a><br>Episode page, with the transcript and key moments: <a href="https://podslacker.com/slackcasts/3%20Minute%20Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_page.html">https://podslacker.com/slackcasts/3%20Minute%20Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_page.html</a></p>]]></content:encoded>
       <guid isPermaLink="false">3TKSVb7VOcQ</guid>
       <pubDate>Tue, 26 May 2026 16:44:50 +0000</pubDate>
       <enclosure url="https://podslacker.com/slackcasts/3%20Minute%20Videos/how_to_reduce_client_churn_insurance_tips_for_rene_3TKSVb7VOcQ_podcast.mp3" length="3285072" type="audio/mpeg" />
