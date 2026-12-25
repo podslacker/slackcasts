@@ -574,5 +574,25 @@
     "audio_duration_seconds": 1219,
     "episode_summary": "At re:Invent 2026, Eva Knight from Amazon\u2019s Next Generation Developer Experience team and McLaren Stanley, a senior principal engineer in Amazon Stores, explained why some teams shipped substantially more with Kiro while others abandoned it. Their argument was that the gains came from changing the\u2026",
     "episode_number": 31
+  },
+  "AWS reInvent 2026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_page.html": {
+    "title": "AI discipline: UCLA\u0027s data foundation and framework for saying no",
+    "video_url": "https://www.youtube.com/watch?v=nHM9tQUzJDc",
+    "published_at": "2026-12-25T05:24:29.3261205+00:00",
+    "hosts": 2,
+    "host1_name": "JORDAN",
+    "host2_name": "MIKE",
+    "num_frames": 12,
+    "llm_model": "gpt-6.2-sol",
+    "tts_engine": "openai",
+    "voice_host1": "marin",
+    "voice_host2": "cedar",
+    "tts_model": "gpt-realtime-2.1-mini",
+    "tts_speed": 1,
+    "audio_url": "https://podslacker.com/slackcasts/AWS reInvent 2026/ai_discipline_uclas_data_foundation_and_framework_nHM9tQUzJDc_podcast.mp3",
+    "audio_file_size_bytes": 10360704,
+    "audio_duration_seconds": 1295,
+    "episode_summary": "AWS\u2019s Mary Strain and Aditya Singh joined UCLA Deputy CIO Veronica Garcia for a conference session on building a data foundation for AI and deciding which projects deserve to go into production. Singh showed why an agent needs a map of institutional data, definitions, and permissions rather than\u2026",
+    "episode_number": 32
   }
 }
